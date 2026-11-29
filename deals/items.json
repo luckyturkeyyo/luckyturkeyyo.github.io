@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:45:01+09:00",
+ "updated": "2026-11-30T01:12:01+09:00",
  "items": [
   {
    "id": "c20ff1dcca",
@@ -718,40 +718,6 @@
    "program": "affiliate",
    "changed": false,
    "day": "11/23 01:34",
-   "channels": [
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "ebd564e7ae",
-   "name": "명이나물 장아찌 절임 1kg",
-   "price": 9100,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4908833216",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/23 01:06",
-   "channels": [
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "46bdc1eb65",
-   "name": "1+1 무타공 LED 마그네틱 라이트바 1200mah",
-   "price": 9890,
-   "label": "",
-   "was": null,
-   "mall": "옥션",
-   "url": "https://click.linkprice.com/click.php?m=auction&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3Fitemno%3DF672180539",
-   "button": "옥션에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/23 01:03",
    "channels": [
     "threads",
     "x"
