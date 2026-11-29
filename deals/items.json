@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:59:34+09:00",
+ "updated": "2026-11-29T09:28:31+09:00",
  "items": [
   {
    "id": "2180b5a448",
@@ -33,6 +33,24 @@
     "blog",
     "threads",
     "x"
+   ]
+  },
+  {
+   "id": "3899a5b02b",
+   "name": "스프라이트 제로 사이다, 350ml, 24개 (11,950원) ...",
+   "price": 11950,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": null,
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "11/28 18:41",
+   "channels": [
+    "fb",
+    "ig",
+    "yt"
    ]
   },
   {
