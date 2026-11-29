@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:45:00+09:00",
+ "updated": "2026-11-29T17:12:18+09:00",
  "items": [
   {
    "id": "3899a5b02b",
@@ -30,7 +30,7 @@
    "url": "https://link.coupang.com/a/i36ln7yDRs",
    "button": "쿠팡에서 보기",
    "program": "coupang",
-   "changed": false,
+   "changed": true,
    "day": "11/29 13:41",
    "channels": [
     "yt"
