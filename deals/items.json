@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:12:04+09:00",
+ "updated": "2026-11-29T14:36:46+09:00",
  "items": [
   {
    "id": "3899a5b02b",
@@ -12,8 +12,9 @@
    "button": "쿠팡에서 보기",
    "program": "coupang",
    "changed": false,
-   "day": "11/29 14:05",
+   "day": "11/29 14:36",
    "channels": [
+    "fb",
     "ig",
     "tt",
     "yt"
@@ -721,22 +722,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "ee3739ef6c",
-   "name": "폴햄 남녀공용 후드티 후드집업 4종 택1",
-   "price": 17160,
-   "label": "쿠폰가",
-   "was": 25900,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4577602574",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/22 14:35",
-   "channels": [
-    "fb"
    ]
   }
  ]
