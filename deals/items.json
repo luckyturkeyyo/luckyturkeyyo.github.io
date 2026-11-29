@@ -1,6 +1,23 @@
 {
- "updated": "2026-11-29T13:12:04+09:00",
+ "updated": "2026-11-29T13:30:36+09:00",
  "items": [
+  {
+   "id": "3899a5b02b",
+   "name": "스프라이트 제로 사이다, 350ml, 24개 (11,950원) ...",
+   "price": 11950,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": null,
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "11/29 13:30",
+   "channels": [
+    "tt",
+    "yt"
+   ]
+  },
   {
    "id": "2180b5a448",
    "name": "싱하 소다워터 325ml 24개입 2개 (27,968원) ...",
@@ -35,22 +52,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "3899a5b02b",
-   "name": "스프라이트 제로 사이다, 350ml, 24개 (11,950원) ...",
-   "price": 11950,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": null,
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "11/28 18:41",
-   "channels": [
-    "yt"
    ]
   },
   {
