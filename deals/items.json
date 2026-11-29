@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:12:00+09:00",
+ "updated": "2026-11-29T18:45:30+09:00",
  "items": [
   {
    "id": "18182ebd15",
@@ -51,24 +51,6 @@
    "changed": true,
    "day": "11/29 13:41",
    "channels": [
-    "yt"
-   ]
-  },
-  {
-   "id": "2180b5a448",
-   "name": "싱하 소다워터 325ml 24개입 2개 (27,968원) ...",
-   "price": 19000,
-   "label": "",
-   "was": null,
-   "mall": "오늘의집",
-   "url": "https://store.ohou.se/goods/4219531",
-   "button": "오늘의집에서 보기",
-   "program": "seller",
-   "changed": false,
-   "day": "11/29 10:35",
-   "channels": [
-    "fb",
-    "ig",
     "yt"
    ]
   },
@@ -335,7 +317,6 @@
    "changed": false,
    "day": "11/27 00:28",
    "channels": [
-    "fb",
     "tt"
    ]
   },
