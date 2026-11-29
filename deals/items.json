@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-29T22:12:09+09:00",
+ "updated": "2026-11-29T22:31:44+09:00",
  "items": [
+  {
+   "id": "c20ff1dcca",
+   "name": "서건푸드 실속 진미채 대용량, 1개, 400g",
+   "price": 11060,
+   "label": "",
+   "was": 21800,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/i4JuzPzG7o",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "11/29 22:31",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "d711defa4b",
    "name": "미국산 삼겹살 구이용 (냉장), 1개, 1kg",
