@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:12:01+09:00",
+ "updated": "2026-12-01T01:45:01+09:00",
  "items": [
   {
    "id": "1a2e9506d6",
@@ -729,23 +729,6 @@
     "threads",
     "x",
     "yt"
-   ]
-  },
-  {
-   "id": "9a891d29e5",
-   "name": "개별 접지 안전 멀티탭 1+1",
-   "price": 8910,
-   "label": "쿠폰가",
-   "was": 36600,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4278734222",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/24 01:33",
-   "channels": [
-    "threads",
-    "x"
    ]
   }
  ]
