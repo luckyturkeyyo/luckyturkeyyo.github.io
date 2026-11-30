@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:45:01+09:00",
+ "updated": "2026-12-01T01:12:01+09:00",
  "items": [
   {
    "id": "1a2e9506d6",
@@ -743,23 +743,6 @@
    "program": "affiliate",
    "changed": false,
    "day": "11/24 01:33",
-   "channels": [
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "a1264217fc",
-   "name": "동원샘물 2L 6개 (3,800원/무료) 룰렛",
-   "price": 3800,
-   "label": "",
-   "was": null,
-   "mall": "H몰",
-   "url": "https://click.linkprice.com/click.php?m=hmall&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.hmall.com%2Fmd%2Fpda%2FitemPtc%3FslitmCd%3D2026711254",
-   "button": "H몰에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/24 01:05",
    "channels": [
     "threads",
     "x"
