@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:45:01+09:00",
+ "updated": "2026-11-30T09:12:01+09:00",
  "items": [
   {
    "id": "c20ff1dcca",
@@ -684,24 +684,6 @@
    "changed": false,
    "day": "11/23 09:34",
    "channels": [
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "43989f4e6b",
-   "name": "하림 치킨너겟2 1kg 2봉+핫도그 70g 증정 (18,77...",
-   "price": 18770,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1796934331",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/23 09:04",
-   "channels": [
-    "blog",
     "threads",
     "x"
    ]
