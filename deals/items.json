@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:12:01+09:00",
+ "updated": "2026-12-01T00:45:01+09:00",
  "items": [
   {
    "id": "1a2e9506d6",
@@ -761,24 +761,6 @@
    "changed": false,
    "day": "11/24 01:05",
    "channels": [
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "7bfdb57c95",
-   "name": "말표 에너지드링크 제로슈거 흰색 24캔 + 검...",
-   "price": 27660,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2515548116",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/24 00:35",
-   "channels": [
-    "blog",
     "threads",
     "x"
    ]
