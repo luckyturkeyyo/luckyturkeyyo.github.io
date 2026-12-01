@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-01T11:12:01+09:00",
+ "updated": "2026-12-01T12:13:43+09:00",
  "items": [
+  {
+   "id": "04c7d1c7f9",
+   "name": "코카콜라 오리지널, 350ml, 24개",
+   "price": 18980,
+   "label": "",
+   "was": 30900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/i7ga4vZzCC",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/01 12:13",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "c27c3e320a",
    "name": "삼립호빵 12입(4가지맛) +단팥호빵1입 (카드할인) (1...",
