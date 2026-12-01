@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:12:01+09:00",
+ "updated": "2026-12-01T18:45:01+09:00",
  "items": [
   {
    "id": "c573bd9d56",
@@ -747,22 +747,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "9f30796f44",
-   "name": "HEAD 헤드 남녀 쿠셔닝 운동화 러닝화 4종",
-   "price": 39900,
-   "label": "쿠폰가",
-   "was": 129000,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4905218121",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/24 18:35",
-   "channels": [
-    "fb"
    ]
   }
  ]
