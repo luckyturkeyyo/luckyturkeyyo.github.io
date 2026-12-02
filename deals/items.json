@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:46:41+09:00",
+ "updated": "2026-12-02T22:12:23+09:00",
  "items": [
   {
    "id": "ff23dda753",
@@ -12,8 +12,9 @@
    "button": "쿠팡에서 보기",
    "program": "coupang",
    "changed": false,
-   "day": "12/02 21:46",
+   "day": "12/02 22:12",
    "channels": [
+    "blog",
     "threads",
     "x"
    ]
