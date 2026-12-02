@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:14:00+09:00",
+ "updated": "2026-12-02T16:45:01+09:00",
  "items": [
   {
    "id": "ce73865a03",
@@ -783,23 +783,6 @@
    "day": "11/26 09:37",
    "channels": [
     "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "7122a893e4",
-   "name": "웨이브 프리미엄 12개월",
-   "price": 98200,
-   "label": "",
-   "was": 166800,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2Fdetailview%2FItem.asp%3Fgoodscode%3D4884289961",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/25 16:34",
-   "channels": [
     "threads",
     "x"
    ]
