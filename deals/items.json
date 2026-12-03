@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-03T22:12:01+09:00",
+ "updated": "2026-12-03T22:33:02+09:00",
  "items": [
+  {
+   "id": "e31510a117",
+   "name": "파세코 UV살균 열풍 건조 침구청소기",
+   "price": 50090,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2785280212",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "day": "12/03 22:33",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "adb8767b5f",
    "name": "로로벨 와와치약, 100g, 5개",
@@ -920,22 +937,6 @@
    "day": "11/27 00:28",
    "channels": [
     "tt"
-   ]
-  },
-  {
-   "id": "7871dca673",
-   "name": "탑텐 키즈 플리스 조거팬츠밍크벨보아 팬츠",
-   "price": 14170,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4898608552",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/26 22:12",
-   "channels": [
-    "yt"
    ]
   }
  ]
