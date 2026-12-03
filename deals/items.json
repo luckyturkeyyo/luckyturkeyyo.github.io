@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-03T20:12:01+09:00",
+ "updated": "2026-12-03T20:34:06+09:00",
  "items": [
+  {
+   "id": "4fe0bfa78f",
+   "name": "프링글스 스모키 바비큐 피자맛 102g 3개 (4,580...",
+   "price": 4580,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": null,
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/03 20:34",
+   "channels": [
+    "tt",
+    "yt"
+   ]
+  },
   {
    "id": "be281bef37",
    "name": "딥스 해양심층수 에코그린 무라벨, 500ml, 20개",
@@ -17,22 +34,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "4fe0bfa78f",
-   "name": "프링글스 스모키 바비큐 피자맛 102g 3개 (4,580...",
-   "price": 4580,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": null,
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/03 19:09",
-   "channels": [
-    "yt"
    ]
   },
   {
