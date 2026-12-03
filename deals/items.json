@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-03T21:12:13+09:00",
+ "updated": "2026-12-03T21:46:40+09:00",
  "items": [
+  {
+   "id": "adb8767b5f",
+   "name": "로로벨 와와치약, 100g, 5개",
+   "price": 25190,
+   "label": "",
+   "was": 62500,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jbiN1AFQNE",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/03 21:46",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "4fe0bfa78f",
    "name": "프링글스 스모키 바비큐 피자맛 102g 3개 (4,580...",
