@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-03T11:12:01+09:00",
+ "updated": "2026-12-03T12:13:24+09:00",
  "items": [
+  {
+   "id": "f7a2482c9b",
+   "name": "파워에이드 제로 라임향 무라벨, 20개, 355ml",
+   "price": 13670,
+   "label": "",
+   "was": 23600,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jaz0qmbnZ6",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/03 12:12",
+   "channels": [
+    "x"
+   ]
+  },
   {
    "id": "2a8447283e",
    "name": "어묵탕 210g x 10팩",
@@ -799,41 +815,6 @@
    "day": "11/26 22:12",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "id": "c15a923771",
-   "name": "닭다리살 순살 닭정육 2kg",
-   "price": 13410,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4907700233",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/26 12:06",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "35951d9801",
-   "name": "PN 풍년압력밥솥 통3중 하이클래드 IH 인덕션 겸용 4인용",
-   "price": 77700,
-   "label": "",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4525379710",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/26 11:35",
-   "channels": [
-    "threads",
-    "x"
    ]
   }
  ]
