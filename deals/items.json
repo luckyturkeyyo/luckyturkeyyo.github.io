@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:45:01+09:00",
+ "updated": "2026-12-04T01:12:01+09:00",
  "items": [
   {
    "id": "8cc62bd9c3",
@@ -915,24 +915,6 @@
    "program": "affiliate",
    "changed": false,
    "day": "11/27 08:32",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "8e52b77193",
-   "name": "도브 바디워시 1L 3개 + 증정",
-   "price": 15770,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1975814747",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/27 01:00",
    "channels": [
     "blog",
     "threads",
