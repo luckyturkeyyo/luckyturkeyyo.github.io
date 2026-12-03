@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-03T18:45:01+09:00",
+ "updated": "2026-12-03T19:13:52+09:00",
  "items": [
+  {
+   "id": "be281bef37",
+   "name": "딥스 해양심층수 에코그린 무라벨, 500ml, 20개",
+   "price": 7800,
+   "label": "",
+   "was": 12000,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jaz2KP8Uzk",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/03 19:13",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
+  {
+   "id": "4fe0bfa78f",
+   "name": "프링글스 스모키 바비큐 피자맛 102g 3개 (4,580...",
+   "price": 4580,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": null,
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/03 19:09",
+   "channels": [
+    "yt"
+   ]
+  },
   {
    "id": "6ed8bddbe0",
    "name": "2080 오리지날 탄력모 칫솔 5+5 (30개) + 미...",
@@ -781,8 +815,7 @@
    "day": "11/27 09:35",
    "channels": [
     "fb",
-    "ig",
-    "tt"
+    "ig"
    ]
   },
   {
