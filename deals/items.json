@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:34:06+09:00",
+ "updated": "2026-12-03T20:45:01+09:00",
  "items": [
   {
    "id": "4fe0bfa78f",
@@ -15,6 +15,22 @@
    "day": "12/03 20:34",
    "channels": [
     "tt",
+    "yt"
+   ]
+  },
+  {
+   "id": "d35c39de8c",
+   "name": "아이오트 스마트 홈카메라 PRO 400만화소",
+   "price": 29900,
+   "label": "",
+   "was": null,
+   "mall": "오늘의집",
+   "url": "https://store.ohou.se/goods/3455143",
+   "button": "오늘의집에서 보기",
+   "program": "seller",
+   "changed": false,
+   "day": "12/03 20:32",
+   "channels": [
     "yt"
    ]
   },
