@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:45:01+09:00",
+ "updated": "2026-12-04T22:06:55+09:00",
  "items": [
   {
    "id": "45f58007e5",
@@ -888,22 +888,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "ea049c0a2e",
-   "name": "해피데이 포켓형 핫팩 100g, 30개",
-   "price": 9460,
-   "label": "",
-   "was": 21000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/i0Q7SL9rLE",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "11/27 22:03",
-   "channels": [
-    "blog"
    ]
   }
  ]
