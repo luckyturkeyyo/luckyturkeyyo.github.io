@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:12:01+09:00",
+ "updated": "2026-12-04T15:12:17+09:00",
  "items": [
   {
    "id": "a811d21395",
@@ -852,39 +852,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "c55e22791f",
-   "name": "바세린 퓨어스킨젤리 50ml 5개+증정",
-   "price": 7420,
-   "label": "쿠폰가",
-   "was": 10900,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2260348706",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/27 14:30",
-   "channels": [
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "e37579d143",
-   "name": "코카콜라 제로, 350ml, 24개",
-   "price": 16120,
-   "label": "",
-   "was": 25700,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/i0Q6MR2gP6",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "11/27 14:12",
-   "channels": [
-    "blog"
    ]
   }
  ]
