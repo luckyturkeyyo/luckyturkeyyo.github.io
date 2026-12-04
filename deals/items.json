@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-04T17:45:01+09:00",
+ "updated": "2026-12-04T18:05:11+09:00",
  "items": [
+  {
+   "id": "45f58007e5",
+   "name": "아베나 프레쉬그립 비닐장갑 플렉스, 500개입, 2개",
+   "price": 11800,
+   "label": "",
+   "was": 23400,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jceV7sEAeq",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/04 18:05",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
   {
    "id": "17a7ee9397",
    "name": "스파이더 헥센 사파리 퍼 다운자켓",
@@ -35,24 +54,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "45f58007e5",
-   "name": "아베나 프레쉬그립 비닐장갑 플렉스, 500개입, 2개",
-   "price": 11800,
-   "label": "",
-   "was": 23400,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jceV7sEAeq",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/04 15:36",
-   "channels": [
-    "fb",
-    "tt",
-    "yt"
    ]
   },
   {
