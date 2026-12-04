@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-04T11:13:01+09:00",
+ "updated": "2026-12-04T12:13:43+09:00",
  "items": [
+  {
+   "id": "4adf19b292",
+   "name": "쿠팡 베이직 천연펄프 3겹 롤 화장지, 30m, 30개입, 1개",
+   "price": 10990,
+   "label": "",
+   "was": 18900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jceTlLNq44",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/04 12:13",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "6ed8bddbe0",
    "name": "2080 오리지날 탄력모 칫솔 5+5 (30개) + 미...",
@@ -851,22 +869,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "be8dbdc689",
-   "name": "국내산 돼지 모둠내장 2kg",
-   "price": 8710,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "옥션",
-   "url": "https://link.coupang.com/a/i2kCL6YzL2",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "11/27 12:03",
-   "channels": [
-    "yt"
    ]
   }
  ]
