@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:13:23+09:00",
+ "updated": "2026-12-05T15:39:49+09:00",
  "items": [
   {
    "id": "6ed8bddbe0",
@@ -815,23 +815,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "90b2ea289c",
-   "name": "아띠홈 딥모드 전자레인지 라면용기, 애쉬블랙, 2개",
-   "price": 8580,
-   "label": "와우회원가",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/i2kyiiEAPA",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "11/28 15:13",
-   "channels": [
-    "blog",
-    "threads"
    ]
   }
  ]
