@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:12:01+09:00",
+ "updated": "2026-12-05T12:13:15+09:00",
  "items": [
   {
    "id": "45f58007e5",
@@ -671,9 +671,7 @@
     "blog",
     "fb",
     "ig",
-    "threads",
     "tt",
-    "x",
     "yt"
    ]
   },
@@ -853,22 +851,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "b3f236bcde",
-   "name": "액츠 파워젤 세탁세제 4.21Lx2개+1개p+섬유...",
-   "price": 22900,
-   "label": "",
-   "was": null,
-   "mall": "카카오톡딜",
-   "url": "https://store.kakao.com/pigeon/products/14440221",
-   "button": "카카오톡딜에서 보기",
-   "program": "seller",
-   "changed": false,
-   "day": "11/28 11:35",
-   "channels": [
-    "fb"
    ]
   }
  ]
