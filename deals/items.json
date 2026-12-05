@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:45:23+09:00",
+ "updated": "2026-12-05T13:05:05+09:00",
  "items": [
   {
    "id": "6ed8bddbe0",
@@ -12,9 +12,10 @@
    "button": "롯데온에서 보기",
    "program": "affiliate",
    "changed": false,
-   "day": "12/05 12:34",
+   "day": "12/05 13:05",
    "channels": [
     "fb",
+    "ig",
     "tt",
     "yt"
    ]
