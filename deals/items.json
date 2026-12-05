@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:33:19+09:00",
+ "updated": "2026-12-05T17:45:01+09:00",
  "items": [
   {
    "id": "bf3f38a3a9",
@@ -49,6 +49,24 @@
    "program": "coupang",
    "changed": false,
    "day": "12/05 12:45",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
+  {
+   "id": "1a39393300",
+   "name": "세타필 울트라 젠틀 리프레싱 바디워시, 1L, 1개",
+   "price": 11860,
+   "label": "",
+   "was": 26500,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jc1ZSuTOpM",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/04 22:38",
    "channels": [
     "blog",
     "threads",
