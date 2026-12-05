@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:12:01+09:00",
+ "updated": "2026-12-05T11:12:01+09:00",
  "items": [
   {
    "id": "45f58007e5",
@@ -868,26 +868,7 @@
    "changed": false,
    "day": "11/28 11:35",
    "channels": [
-    "fb",
-    "ig"
-   ]
-  },
-  {
-   "id": "2b9af231fe",
-   "name": "코디 라벤더 스페셜 30m 30롤 3팩",
-   "price": 27900,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1779187785",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/28 10:33",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
+    "fb"
    ]
   }
  ]
