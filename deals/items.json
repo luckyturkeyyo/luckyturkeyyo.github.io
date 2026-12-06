@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:12:01+09:00",
+ "updated": "2026-12-06T17:33:32+09:00",
  "items": [
   {
    "id": "9c785b3814",
@@ -829,24 +829,6 @@
    "program": "coupang",
    "changed": false,
    "day": "11/29 20:45",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "18182ebd15",
-   "name": "라브아 퍼퓸 섬유유연제 화이트머스크앤앰버, 4L, 1개",
-   "price": 15000,
-   "label": "",
-   "was": 46000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/i4n26Nrl6G",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "11/29 17:32",
    "channels": [
     "blog",
     "threads",
