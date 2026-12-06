@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:36:48+09:00",
+ "updated": "2026-12-06T13:45:01+09:00",
  "items": [
   {
    "id": "9c785b3814",
@@ -868,22 +868,6 @@
    "channels": [
     "fb",
     "ig"
-   ]
-  },
-  {
-   "id": "fac1b84005",
-   "name": "벡셀 베이직 알카라인 건전지 AA 24개 + AAA 24개 콤보팩, 48개입, 1세트",
-   "price": 12940,
-   "label": "",
-   "was": 24800,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/i36ln7yDRs",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": true,
-   "day": "11/29 13:41",
-   "channels": [
-    "yt"
    ]
   }
  ]
