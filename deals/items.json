@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-06T21:41:22+09:00",
+ "updated": "2026-12-06T21:46:26+09:00",
  "items": [
+  {
+   "id": "e9ccb48b1d",
+   "name": "코멧 프리미엄 부드러운 천연펄프 미용티슈, 280매, 6개",
+   "price": 8970,
+   "label": "",
+   "was": 14900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jghwjTQPG8",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/06 21:46",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "1c4c113605",
    "name": "바다한줌 오징어젓갈 세상 쫄깃한 오징어젓, 1개, 1kg",
@@ -831,23 +848,6 @@
    "day": "11/29 22:31",
    "channels": [
     "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "d711defa4b",
-   "name": "미국산 삼겹살 구이용 (냉장), 1개, 1kg",
-   "price": 11990,
-   "label": "",
-   "was": 22900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/i4FcRk4JXw",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "11/29 21:46",
-   "channels": [
     "threads",
     "x"
    ]
