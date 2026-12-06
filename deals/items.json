@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:45:01+09:00",
+ "updated": "2026-12-06T21:12:12+09:00",
  "items": [
   {
    "id": "1c4c113605",
@@ -850,22 +850,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "b3c41fd1bc",
-   "name": "울샴푸 다운워시 본품, 800ml, 1개",
-   "price": 6820,
-   "label": "",
-   "was": 14500,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/i36moS1Z9w",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "11/29 20:45",
-   "channels": [
-    "blog"
    ]
   }
  ]
