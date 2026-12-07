@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-07T21:12:12+09:00",
+ "updated": "2026-12-07T21:46:46+09:00",
  "items": [
+  {
+   "id": "64ff9aa3c9",
+   "name": "샤오커오라 무설탕 비타민C 민트 박하 12가지맛 믹스 미니 과일 사탕 캔디 중형, 500g, 1개",
+   "price": 10140,
+   "label": "",
+   "was": 17500,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jhWqqhOXiC",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/07 21:46",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "82fc0d3b6b",
    "name": "에르먼 국내 제조 PIO 2단 쿠션 발받침대 기본형, 네이비",
@@ -812,23 +830,6 @@
    "day": "12/01 09:35",
    "channels": [
     "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "1a2e9506d6",
-   "name": "코멧 방한 사각 누빔 커튼 (커튼핀 12개 포함)",
-   "price": 13990,
-   "label": "",
-   "was": 32900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/i6j5HgIw0G",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "11/30 21:46",
-   "channels": [
     "threads",
     "x"
    ]
