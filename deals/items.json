@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-07T11:12:01+09:00",
+ "updated": "2026-12-07T12:13:44+09:00",
  "items": [
+  {
+   "id": "c0c428b8cd",
+   "name": "듀라셀 알카라인 AA 건전지, 20개입, 1개",
+   "price": 10430,
+   "label": "",
+   "was": 19320,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jhdBB8cofc",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/07 12:13",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "42ab66d086",
    "name": "두메산골 냉장 닭가슴살 1kg*5개 총 5kg",
@@ -831,9 +849,7 @@
    "changed": false,
    "day": "11/30 12:13",
    "channels": [
-    "blog",
-    "threads",
-    "x"
+    "blog"
    ]
   }
  ]
