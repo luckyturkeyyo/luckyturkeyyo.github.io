@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-07T11:05:14+09:00",
+ "updated": "2026-12-07T11:09:20+09:00",
  "items": [
+  {
+   "id": "42ab66d086",
+   "name": "두메산골 냉장 닭가슴살 1kg*5개 총 5kg",
+   "price": 33460,
+   "label": "",
+   "was": 53100,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2641212560",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "day": "12/07 11:09",
+   "channels": [
+    "threads",
+    "x",
+    "yt"
+   ]
+  },
   {
    "id": "7917b7a3d7",
    "name": "빙그레 엑설런트 아이스크림 오리지널 6개 (29,9...",
@@ -51,23 +69,6 @@
    "day": "12/06 19:46",
    "channels": [
     "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "42ab66d086",
-   "name": "두메산골 냉장 닭가슴살 1kg*5개 총 5kg",
-   "price": 33460,
-   "label": "",
-   "was": 53100,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2641212560",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "12/06 18:02",
-   "channels": [
     "threads",
     "x"
    ]
