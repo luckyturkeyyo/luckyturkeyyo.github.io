@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-07T15:05:09+09:00",
+ "updated": "2026-12-07T15:13:17+09:00",
  "items": [
+  {
+   "id": "0159fc468e",
+   "name": "크리넥스 안심 3겹 뽑아쓰는 천연펄프 키친타월, 140매, 4개",
+   "price": 6280,
+   "label": "",
+   "was": 14900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jhdCAtj7CK",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/07 15:13",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "c0c428b8cd",
    "name": "듀라셀 알카라인 AA 건전지, 20개입, 1개",
@@ -829,8 +846,7 @@
    "day": "11/30 16:12",
    "channels": [
     "blog",
-    "threads",
-    "x"
+    "threads"
    ]
   }
  ]
