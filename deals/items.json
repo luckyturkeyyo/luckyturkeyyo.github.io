@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-07T19:12:13+09:00",
+ "updated": "2026-12-07T19:46:26+09:00",
  "items": [
+  {
+   "id": "82fc0d3b6b",
+   "name": "에르먼 국내 제조 PIO 2단 쿠션 발받침대 기본형, 네이비",
+   "price": 26810,
+   "label": "",
+   "was": 50000,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jhNQJEqil2",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/07 19:46",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "d89b4a90ab",
    "name": "닌자 에어프라이어 크리스피 3.8L / 1.4L",
@@ -812,24 +829,6 @@
    "changed": false,
    "day": "11/30 21:46",
    "channels": [
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "a949accd16",
-   "name": "밀크바오밥 샴푸 화이트머스크향, 1L, 1개",
-   "price": 10320,
-   "label": "",
-   "was": 15900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/i5BjeVouia",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "11/30 19:13",
-   "channels": [
-    "blog",
     "threads",
     "x"
    ]
