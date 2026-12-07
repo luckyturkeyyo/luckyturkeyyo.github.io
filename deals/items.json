@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:12:01+09:00",
+ "updated": "2026-12-07T18:45:01+09:00",
  "items": [
   {
    "id": "d89b4a90ab",
@@ -832,22 +832,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "102c80fac5",
-   "name": "앤커 보조배터리 20000mAh 87W C타입 케이...",
-   "price": 99000,
-   "label": "",
-   "was": null,
-   "mall": "하이마트",
-   "url": "https://click.linkprice.com/click.php?m=himart&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0071730449",
-   "button": "하이마트에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "11/30 18:41",
-   "channels": [
-    "yt"
    ]
   }
  ]
