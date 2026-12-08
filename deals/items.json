@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-08T11:12:01+09:00",
+ "updated": "2026-12-08T12:13:30+09:00",
  "items": [
+  {
+   "id": "103b3b147b",
+   "name": "코멧 깨끗한 천연펄프 2겹 키친타월 150매, 8롤, 2개",
+   "price": 9200,
+   "label": "",
+   "was": 23000,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jiSvC0ET6W",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/08 12:13",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "64ff9aa3c9",
    "name": "샤오커오라 무설탕 비타민C 민트 박하 12가지맛 믹스 미니 과일 사탕 캔디 중형, 500g, 1개",
@@ -811,9 +828,7 @@
    "changed": false,
    "day": "12/01 12:13",
    "channels": [
-    "blog",
-    "threads",
-    "x"
+    "blog"
    ]
   }
  ]
