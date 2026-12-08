@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:13:26+09:00",
+ "updated": "2026-12-08T21:45:22+09:00",
  "items": [
   {
    "id": "d5a92e2250",
@@ -12,8 +12,9 @@
    "button": "쿠팡에서 보기",
    "program": "coupang",
    "changed": false,
-   "day": "12/08 21:13",
+   "day": "12/08 21:45",
    "channels": [
+    "blog",
     "threads",
     "x"
    ]
@@ -813,22 +814,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "1e95d87a33",
-   "name": "일리윤 울트라 리페어 바디로션, 528ml, 1개",
-   "price": 12750,
-   "label": "",
-   "was": 24900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/i7gd1TTK1s",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/01 21:45",
-   "channels": [
-    "blog"
    ]
   }
  ]
