@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:12:01+09:00",
+ "updated": "2026-12-08T22:35:05+09:00",
  "items": [
   {
    "id": "d5a92e2250",
@@ -795,23 +795,6 @@
    "day": "12/02 09:37",
    "channels": [
     "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "8fbf7cfd42",
-   "name": "국내산 골드키위 3kg 실속",
-   "price": 12750,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4857007190",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "12/01 22:34",
-   "channels": [
     "threads",
     "x"
    ]
