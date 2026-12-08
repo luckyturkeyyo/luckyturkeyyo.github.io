@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-08T18:45:01+09:00",
+ "updated": "2026-12-08T19:13:44+09:00",
  "items": [
+  {
+   "id": "4e2bdab713",
+   "name": "리큐 진한겔 꿉꿉한 냄새 원인물질 싹 일반드럼겸용 프레쉬 런드리향 액상세제 리필, 2.1L, 6개",
+   "price": 19360,
+   "label": "",
+   "was": 76800,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jiSxuC4OYe",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/08 19:13",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "908261ec7d",
    "name": "가그린 제로 구강청결제, 1.2L, 2개",
@@ -811,9 +829,7 @@
    "changed": false,
    "day": "12/01 19:13",
    "channels": [
-    "blog",
-    "threads",
-    "x"
+    "blog"
    ]
   }
  ]
