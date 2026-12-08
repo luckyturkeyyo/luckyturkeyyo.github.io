@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:12:26+09:00",
+ "updated": "2026-12-08T16:45:01+09:00",
  "items": [
   {
    "id": "908261ec7d",
@@ -810,24 +810,6 @@
    "program": "coupang",
    "changed": false,
    "day": "12/01 19:13",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "c573bd9d56",
-   "name": "이롬 황성주 박사의 국산콩 두유 검은콩 고칼슘, 190ml, 24개",
-   "price": 10800,
-   "label": "",
-   "was": 26900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/i7zgH98T7Y",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/01 16:13",
    "channels": [
     "blog",
     "threads",
