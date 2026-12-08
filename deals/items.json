@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-08T20:45:01+09:00",
+ "updated": "2026-12-08T21:13:26+09:00",
  "items": [
+  {
+   "id": "d5a92e2250",
+   "name": "초록매실 스파클링 제로, 350ml, 20개",
+   "price": 9980,
+   "label": "",
+   "was": 18000,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jiSypEvF6G",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/08 21:13",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "4e2bdab713",
    "name": "리큐 진한겔 꿉꿉한 냄새 원인물질 싹 일반드럼겸용 프레쉬 런드리향 액상세제 리필, 2.1L, 6개",
@@ -811,9 +828,7 @@
    "changed": false,
    "day": "12/01 21:45",
    "channels": [
-    "blog",
-    "threads",
-    "x"
+    "blog"
    ]
   }
  ]
