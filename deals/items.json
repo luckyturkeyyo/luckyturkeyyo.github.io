@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-09T21:12:12+09:00",
+ "updated": "2026-12-09T21:46:24+09:00",
  "items": [
+  {
+   "id": "dde6f7a09f",
+   "name": "키친아트 다이아몬드 계란말이팬 소, 1개, 18cm",
+   "price": 9290,
+   "label": "",
+   "was": 27300,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jlgeuHHLqe",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/09 21:46",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "f8f78e0116",
    "name": "광천김 참 재래도시락 김, 5g, 32개",
@@ -725,8 +742,7 @@
    "day": "12/02 22:12",
    "channels": [
     "blog",
-    "threads",
-    "x"
+    "threads"
    ]
   }
  ]
