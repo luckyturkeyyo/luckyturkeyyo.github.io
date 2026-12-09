@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-09T19:12:15+09:00",
+ "updated": "2026-12-09T19:46:45+09:00",
  "items": [
+  {
+   "id": "f8f78e0116",
+   "name": "광천김 참 재래도시락 김, 5g, 32개",
+   "price": 9590,
+   "label": "",
+   "was": 15900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jk7EZWthp6",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/09 19:46",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "446649b74b",
    "name": "촌캉스 꽃누빔 인조 토끼털 조끼 2개세트",
@@ -705,24 +723,6 @@
    "program": "coupang",
    "changed": false,
    "day": "12/02 22:12",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "68497ed3a0",
-   "name": "최신형 비브르 무선 스틱 청소기 BLDC 흡입력 좋은 진공 청소기 + 다양한 구성품 V25000, 화이트, 화이트",
-   "price": 123900,
-   "label": "",
-   "was": 260000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/i9vkfo06wK",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/02 19:46",
    "channels": [
     "blog",
     "threads",
