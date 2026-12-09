@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:46:24+09:00",
+ "updated": "2026-12-09T22:12:22+09:00",
  "items": [
   {
    "id": "dde6f7a09f",
@@ -12,8 +12,9 @@
    "button": "쿠팡에서 보기",
    "program": "coupang",
    "changed": false,
-   "day": "12/09 21:46",
+   "day": "12/09 22:12",
    "channels": [
+    "blog",
     "threads",
     "x"
    ]
@@ -726,23 +727,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "ff23dda753",
-   "name": "평창수 무라벨 생수, 500ml, 40개",
-   "price": 8570,
-   "label": "",
-   "was": 15900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/i9DTYIcuaG",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/02 22:12",
-   "channels": [
-    "blog",
-    "threads"
    ]
   }
  ]
