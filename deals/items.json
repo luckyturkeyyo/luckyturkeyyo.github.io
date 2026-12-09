@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:36:09+09:00",
+ "updated": "2026-12-09T17:45:01+09:00",
  "items": [
   {
    "id": "1f8c761ed6",
@@ -707,23 +707,6 @@
    "day": "12/02 19:46",
    "channels": [
     "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "9309cc633a",
-   "name": "스타벅스 캡슐커피 90캡슐 골라담기 + 스타벅...",
-   "price": 61200,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2817656206",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "12/02 17:37",
-   "channels": [
     "threads",
     "x"
    ]
