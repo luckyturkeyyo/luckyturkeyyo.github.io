@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:45:02+09:00",
+ "updated": "2026-12-10T22:12:25+09:00",
  "items": [
   {
    "id": "061a433750",
@@ -12,8 +12,9 @@
    "button": "쿠팡에서 보기",
    "program": "coupang",
    "changed": false,
-   "day": "12/10 21:13",
+   "day": "12/10 22:12",
    "channels": [
+    "blog",
     "threads",
     "x"
    ]
@@ -655,24 +656,6 @@
    "changed": false,
    "day": "12/03 22:33",
    "channels": [
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "adb8767b5f",
-   "name": "로로벨 와와치약, 100g, 5개",
-   "price": 25190,
-   "label": "",
-   "was": 62500,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jbiN1AFQNE",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/03 21:46",
-   "channels": [
-    "blog",
     "threads",
     "x"
    ]
