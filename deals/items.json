@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:12:29+09:00",
+ "updated": "2026-12-10T19:47:02+09:00",
  "items": [
   {
    "id": "7a501ccdad",
@@ -690,24 +690,6 @@
    "day": "12/03 20:32",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "id": "be281bef37",
-   "name": "딥스 해양심층수 에코그린 무라벨, 500ml, 20개",
-   "price": 7800,
-   "label": "",
-   "was": 12000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jaz2KP8Uzk",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/03 19:13",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
    ]
   }
  ]
