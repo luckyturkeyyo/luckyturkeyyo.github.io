@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:12:02+09:00",
+ "updated": "2026-12-10T20:45:02+09:00",
  "items": [
   {
    "id": "7a501ccdad",
@@ -658,38 +658,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "4fe0bfa78f",
-   "name": "프링글스 스모키 바비큐 피자맛 102g 3개 (4,580...",
-   "price": 4580,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": null,
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/03 20:34",
-   "channels": [
-    "tt"
-   ]
-  },
-  {
-   "id": "d35c39de8c",
-   "name": "아이오트 스마트 홈카메라 PRO 400만화소",
-   "price": 29900,
-   "label": "",
-   "was": null,
-   "mall": "오늘의집",
-   "url": "https://store.ohou.se/goods/3455143",
-   "button": "오늘의집에서 보기",
-   "program": "seller",
-   "changed": false,
-   "day": "12/03 20:32",
-   "channels": [
-    "yt"
    ]
   }
  ]
