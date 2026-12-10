@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-10T18:12:02+09:00",
+ "updated": "2026-12-10T18:33:51+09:00",
  "items": [
+  {
+   "id": "7a501ccdad",
+   "name": "농할30% 국내산 유기농 통로메인 1kg",
+   "price": 6480,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2823849804",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "day": "12/10 18:33",
+   "channels": [
+    "blog",
+    "threads",
+    "x",
+    "yt"
+   ]
+  },
   {
    "id": "ed90862f09",
    "name": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필, 1.8L, 2개",
@@ -13,24 +32,6 @@
    "program": "coupang",
    "changed": false,
    "day": "12/10 16:12",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "7a501ccdad",
-   "name": "농할30% 국내산 유기농 통로메인 1kg",
-   "price": 6480,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2823849804",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "12/10 13:36",
    "channels": [
     "blog",
     "threads",
