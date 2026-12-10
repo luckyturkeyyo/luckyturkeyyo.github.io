@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-10T11:12:02+09:00",
+ "updated": "2026-12-10T12:13:33+09:00",
  "items": [
+  {
+   "id": "d0bd61ddd5",
+   "name": "야스티 순 땅콩버터 크리미 100% 무첨가, 500g, 1개",
+   "price": 11060,
+   "label": "",
+   "was": 22500,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jmcjDLxDjN",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/10 12:13",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "bc4293f532",
    "name": "신상 네파 알빈 방한 패딩 뮬 7MG7683",
@@ -707,22 +724,6 @@
    "channels": [
     "blog",
     "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "f7a2482c9b",
-   "name": "파워에이드 제로 라임향 무라벨, 20개, 355ml",
-   "price": 13670,
-   "label": "",
-   "was": 23600,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jaz0qmbnZ6",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/03 12:12",
-   "channels": [
     "x"
    ]
   }
