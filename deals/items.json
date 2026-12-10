@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-10T15:09:31+09:00",
+ "updated": "2026-12-10T15:13:32+09:00",
  "items": [
+  {
+   "id": "ed90862f09",
+   "name": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필, 1.8L, 2개",
+   "price": 14120,
+   "label": "",
+   "was": 42400,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jmckSVSCHd",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/10 15:13",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "7a501ccdad",
    "name": "농할30% 국내산 유기농 통로메인 1kg",
@@ -706,8 +723,7 @@
    "changed": false,
    "day": "12/03 16:12",
    "channels": [
-    "blog",
-    "x"
+    "blog"
    ]
   },
   {
