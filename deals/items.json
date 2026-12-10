@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:33:20+09:00",
+ "updated": "2026-12-10T22:36:57+09:00",
  "items": [
   {
    "id": "061a433750",
@@ -623,22 +623,6 @@
    "program": "affiliate",
    "changed": false,
    "day": "12/04 03:31",
-   "channels": [
-    "yt"
-   ]
-  },
-  {
-   "id": "8cc62bd9c3",
-   "name": "침대시트 밀림방지 패드 고정밴드 4개",
-   "price": 7900,
-   "label": "",
-   "was": 11900,
-   "mall": "네이버",
-   "url": "https://smartstore.naver.com/balsanmarket/products/13673718954",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "day": "12/03 22:36",
    "channels": [
     "yt"
    ]
