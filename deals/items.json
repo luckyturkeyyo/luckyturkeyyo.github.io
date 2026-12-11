@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-11T14:33:03+09:00",
+ "updated": "2026-12-11T15:13:27+09:00",
  "items": [
+  {
+   "id": "1973ff545b",
+   "name": "대천김 재래김, 22g, 10개",
+   "price": 13900,
+   "label": "",
+   "was": 29000,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jnRjUGTmQm",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/11 15:13",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "bc7ea04519",
    "name": "지프키즈 기모팬츠&기모맨투맨 16종 택1",
