@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-12T00:45:03+09:00",
+ "updated": "2026-12-12T01:02:46+09:00",
  "items": [
+  {
+   "id": "7917b7a3d7",
+   "name": "빙그레 엑설런트 아이스크림 오리지널 6개 (29,9...",
+   "price": 33480,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2353785465",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "day": "12/12 01:02",
+   "channels": [
+    "blog",
+    "threads",
+    "x",
+    "yt"
+   ]
+  },
   {
    "id": "ff7c4da445",
    "name": "스카트 유리 거울 세정 청소티슈, 4개",
@@ -427,24 +446,6 @@
     "threads",
     "x",
     "yt"
-   ]
-  },
-  {
-   "id": "7917b7a3d7",
-   "name": "빙그레 엑설런트 아이스크림 오리지널 6개 (29,9...",
-   "price": 33480,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2353785465",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "12/07 10:06",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
    ]
   },
   {
