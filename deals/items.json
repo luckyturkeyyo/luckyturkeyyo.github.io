@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:12:24+09:00",
+ "updated": "2026-12-11T16:33:11+09:00",
  "items": [
   {
    "id": "1973ff545b",
@@ -599,24 +599,6 @@
    "program": "affiliate",
    "changed": false,
    "day": "12/04 17:39",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "ee7f62c851",
-   "name": "쟈니베어 군인핫팩 특대형 180g, 30개",
-   "price": 11180,
-   "label": "",
-   "was": 25140,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jcxZBeJoWG",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/04 16:13",
    "channels": [
     "blog",
     "threads",
