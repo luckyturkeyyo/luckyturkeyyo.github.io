@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:46:30+09:00",
+ "updated": "2026-12-11T20:12:03+09:00",
  "items": [
   {
    "id": "ff7c4da445",
@@ -569,22 +569,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "9f73b9fc93",
-   "name": "스프라이트 사이다, 300ml, 24개",
-   "price": 13420,
-   "label": "",
-   "was": 21800,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jcO8mSSvx6",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/04 19:46",
-   "channels": [
-    "blog"
    ]
   }
  ]
