@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-11T19:12:31+09:00",
+ "updated": "2026-12-11T19:46:30+09:00",
  "items": [
+  {
+   "id": "ff7c4da445",
+   "name": "스카트 유리 거울 세정 청소티슈, 4개",
+   "price": 6770,
+   "label": "",
+   "was": 23600,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jnVyTEKXV6",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/11 19:46",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "1973ff545b",
    "name": "대천김 재래김, 22g, 10개",
@@ -566,9 +584,7 @@
    "changed": false,
    "day": "12/04 19:46",
    "channels": [
-    "blog",
-    "threads",
-    "x"
+    "blog"
    ]
   }
  ]
