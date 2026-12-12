@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:45:02+09:00",
+ "updated": "2026-12-12T20:12:03+09:00",
  "items": [
   {
    "id": "5606c32c0b",
@@ -600,24 +600,6 @@
    "program": "coupang",
    "changed": false,
    "day": "12/06 19:46",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "9c785b3814",
-   "name": "평창수 무라벨 생수, 2L, 24개",
-   "price": 13680,
-   "label": "",
-   "was": 21200,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jet2uYvpOC",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/05 19:46",
    "channels": [
     "blog",
     "threads",
