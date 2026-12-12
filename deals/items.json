@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-12T19:08:03+09:00",
+ "updated": "2026-12-12T19:09:12+09:00",
  "items": [
+  {
+   "id": "7135f2321d",
+   "name": "남녀공용 기모바지 와이드팬츠 1+1",
+   "price": 28900,
+   "label": "",
+   "was": 48200,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2589236613",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "day": "12/12 19:09",
+   "channels": [
+    "blog",
+    "threads",
+    "x",
+    "yt"
+   ]
+  },
   {
    "id": "5a43a101d0",
    "name": "제이엠솔루션 액티브 솔루션 골든캐비어10p + 버드네스트10p + 핑크스네일10p + 젤리피쉬10p 마스크 팩 세트, 40개입, 1개",
@@ -80,24 +99,6 @@
    "program": "coupang",
    "changed": false,
    "day": "12/12 12:46",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "7135f2321d",
-   "name": "남녀공용 기모바지 와이드팬츠 1+1",
-   "price": 28900,
-   "label": "",
-   "was": 48200,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2589236613",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "12/12 09:34",
    "channels": [
     "blog",
     "threads",
