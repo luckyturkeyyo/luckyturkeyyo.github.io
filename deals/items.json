@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:12:02+09:00",
+ "updated": "2026-12-13T22:30:02+09:00",
  "items": [
   {
    "id": "7135f2321d",
@@ -645,22 +645,6 @@
    "day": "12/07 11:09",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "id": "e9ccb48b1d",
-   "name": "코멧 프리미엄 부드러운 천연펄프 미용티슈, 280매, 6개",
-   "price": 8970,
-   "label": "",
-   "was": 14900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jghwjTQPG8",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/06 22:12",
-   "channels": [
-    "blog"
    ]
   }
  ]
