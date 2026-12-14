@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:45:03+09:00",
+ "updated": "2026-12-14T22:12:03+09:00",
  "items": [
   {
    "id": "891f5c7aaa",
@@ -570,24 +570,6 @@
    "program": "coupang",
    "changed": false,
    "day": "12/08 12:45",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "64ff9aa3c9",
-   "name": "샤오커오라 무설탕 비타민C 민트 박하 12가지맛 믹스 미니 과일 사탕 캔디 중형, 500g, 1개",
-   "price": 10140,
-   "label": "",
-   "was": 17500,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jhWqqhOXiC",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/07 21:46",
    "channels": [
     "blog",
     "threads",
