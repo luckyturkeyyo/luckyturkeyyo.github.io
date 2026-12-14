@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:13:40+09:00",
+ "updated": "2026-12-14T12:30:05+09:00",
  "items": [
   {
    "id": "891f5c7aaa",
@@ -644,22 +644,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "c0c428b8cd",
-   "name": "듀라셀 알카라인 AA 건전지, 20개입, 1개",
-   "price": 10430,
-   "label": "",
-   "was": 19320,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jhdBB8cofc",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/07 12:13",
-   "channels": [
-    "blog"
    ]
   }
  ]
