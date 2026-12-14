@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:45:03+09:00",
+ "updated": "2026-12-14T20:12:03+09:00",
  "items": [
   {
    "id": "891f5c7aaa",
@@ -590,23 +590,6 @@
    "day": "12/07 21:46",
    "channels": [
     "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "82fc0d3b6b",
-   "name": "에르먼 국내 제조 PIO 2단 쿠션 발받침대 기본형, 네이비",
-   "price": 26810,
-   "label": "",
-   "was": 50000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jhNQJEqil2",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/07 19:46",
-   "channels": [
     "threads",
     "x"
    ]
