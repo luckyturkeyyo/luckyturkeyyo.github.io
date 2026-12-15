@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-15T19:12:16+09:00",
+ "updated": "2026-12-15T19:46:29+09:00",
  "items": [
+  {
+   "id": "7bbcc20291",
+   "name": "QCY 블루투스 이어폰, QCY-T13 APP, 화이트",
+   "price": 20390,
+   "label": "",
+   "was": 80670,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/juL1PlSSse",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/15 19:46",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "29c660ab8e",
    "name": "헤드앤숄더 두피 토탈 솔루션 샴푸 쿨 멘솔, 1.2L, 1개",
@@ -534,24 +551,6 @@
    "program": "coupang",
    "changed": false,
    "day": "12/08 21:45",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "4e2bdab713",
-   "name": "리큐 진한겔 꿉꿉한 냄새 원인물질 싹 일반드럼겸용 프레쉬 런드리향 액상세제 리필, 2.1L, 6개",
-   "price": 19360,
-   "label": "",
-   "was": 76800,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jiSxuC4OYe",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/08 19:13",
    "channels": [
     "blog",
     "threads",
