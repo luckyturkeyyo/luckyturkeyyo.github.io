@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:45:08+09:00",
+ "updated": "2026-12-15T22:01:35+09:00",
  "items": [
   {
    "id": "7bbcc20291",
@@ -537,22 +537,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "d5a92e2250",
-   "name": "초록매실 스파클링 제로, 350ml, 20개",
-   "price": 9980,
-   "label": "",
-   "was": 18000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jiSypEvF6G",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/08 21:45",
-   "channels": [
-    "blog"
    ]
   }
  ]
