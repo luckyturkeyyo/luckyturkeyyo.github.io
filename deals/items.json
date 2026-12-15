@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-15T14:42:36+09:00",
+ "updated": "2026-12-15T15:13:28+09:00",
  "items": [
+  {
+   "id": "29c660ab8e",
+   "name": "헤드앤숄더 두피 토탈 솔루션 샴푸 쿨 멘솔, 1.2L, 1개",
+   "price": 10900,
+   "label": "",
+   "was": 15900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/juuVfhVCb6",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/15 15:13",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "1e731923e4",
    "name": "벡셀 아이프라임 알카라인 AA건전지, 40개입, 1개",
@@ -18,20 +35,6 @@
     "threads",
     "x"
    ]
-  },
-  {
-   "id": "29c660ab8e",
-   "name": "헤드앤숄더 두피 토탈 솔루션 샴푸 쿨 멘솔, 1.2L, 1개",
-   "price": 10900,
-   "label": "",
-   "was": 15900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/juuVfhVCb6",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/15 12:11",
-   "channels": []
   },
   {
    "id": "891f5c7aaa",
@@ -568,8 +571,7 @@
    "day": "12/08 16:12",
    "channels": [
     "blog",
-    "threads",
-    "x"
+    "threads"
    ]
   }
  ]
