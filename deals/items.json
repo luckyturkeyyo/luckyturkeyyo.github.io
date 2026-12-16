@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:12:02+09:00",
+ "updated": "2026-12-16T22:31:33+09:00",
  "items": [
   {
    "id": "afe257a421",
@@ -493,22 +493,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "dde6f7a09f",
-   "name": "키친아트 다이아몬드 계란말이팬 소, 1개, 18cm",
-   "price": 9290,
-   "label": "",
-   "was": 27300,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jlgeuHHLqe",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/09 22:12",
-   "channels": [
-    "blog"
    ]
   }
  ]
