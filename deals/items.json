@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:46:27+09:00",
+ "updated": "2026-12-16T20:12:02+09:00",
  "items": [
   {
    "id": "afe257a421",
@@ -511,22 +511,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "f8f78e0116",
-   "name": "광천김 참 재래도시락 김, 5g, 32개",
-   "price": 9590,
-   "label": "",
-   "was": 15900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jk7EZWthp6",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/09 19:46",
-   "channels": [
-    "blog"
    ]
   }
  ]
