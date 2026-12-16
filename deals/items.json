@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-16T16:31:34+09:00",
+ "updated": "2026-12-16T16:40:04+09:00",
  "items": [
+  {
+   "id": "afe257a421",
+   "name": "코카콜라 오리지널, 190ml, 30개",
+   "price": 13480,
+   "label": "",
+   "was": 21900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jv9OBghDbg",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/16 16:40",
+   "channels": []
+  },
   {
    "id": "069ee09b57",
    "name": "코멧 오리지널 유아용 아기물티슈 캡형, 50g, 100매, 10개",
