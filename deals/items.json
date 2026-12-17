@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:12:02+09:00",
+ "updated": "2026-12-18T01:45:03+09:00",
  "items": [
   {
    "id": "c240e352ab",
@@ -190,6 +190,20 @@
     "x",
     "yt"
    ]
+  },
+  {
+   "id": "20d4c5a8c1",
+   "name": "코엔자임Q10 코큐텐 30캡슐 3박스",
+   "price": 24900,
+   "label": "",
+   "was": 74400,
+   "mall": "네이버",
+   "url": "https://naver.me/5Olr3piv",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "changed": false,
+   "day": "12/13 21:30",
+   "channels": []
   },
   {
    "id": "00968df67b",
@@ -442,22 +456,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "20d4c5a8c1",
-   "name": "코엔자임Q10 코큐텐 30캡슐 3박스",
-   "price": 24900,
-   "label": "",
-   "was": 74400,
-   "mall": "네이버",
-   "url": "https://naver.me/5Olr3piv",
-   "button": "네이버에서 보기",
-   "program": "naver_shopping_connect",
-   "changed": false,
-   "day": "12/11 01:13",
-   "channels": [
-    "yt"
    ]
   }
  ]
