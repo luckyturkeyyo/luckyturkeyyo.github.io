@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:04:28+09:00",
+ "updated": "2026-12-17T16:12:25+09:00",
  "items": [
   {
    "id": "2ae59daf2c",
@@ -12,8 +12,9 @@
    "button": "쿠팡에서 보기",
    "program": "coupang",
    "changed": false,
-   "day": "12/17 15:13",
+   "day": "12/17 16:12",
    "channels": [
+    "blog",
     "threads"
    ]
   },
@@ -470,22 +471,6 @@
    "day": "12/10 18:33",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "id": "ed90862f09",
-   "name": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필, 1.8L, 2개",
-   "price": 14120,
-   "label": "",
-   "was": 42400,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jmckSVSCHd",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/10 16:12",
-   "channels": [
-    "blog"
    ]
   }
  ]
