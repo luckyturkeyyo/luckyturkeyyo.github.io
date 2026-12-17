@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:12:02+09:00",
+ "updated": "2026-12-17T22:31:33+09:00",
  "items": [
   {
    "id": "c240e352ab",
@@ -458,22 +458,6 @@
    "day": "12/11 01:13",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "id": "061a433750",
-   "name": "다우니 퍼퓸 쥬얼 에메랄드 브리즈 향기부스터, 480g, 2개",
-   "price": 22900,
-   "label": "",
-   "was": 34200,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jmcmSSiAJE",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/10 22:12",
-   "channels": [
-    "blog"
    ]
   }
  ]
