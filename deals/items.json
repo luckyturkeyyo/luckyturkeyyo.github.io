@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-17T15:04:25+09:00",
+ "updated": "2026-12-17T15:13:38+09:00",
  "items": [
+  {
+   "id": "2ae59daf2c",
+   "name": "코카콜라 제로제로, 350ml, 24개",
+   "price": 15800,
+   "label": "",
+   "was": 25700,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jxOIHofLUW",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/17 15:13",
+   "channels": [
+    "threads"
+   ]
+  },
   {
    "id": "8932a8915c",
    "name": "HanilMedical 탄소열선 고급 전기요 HL-D205(25), 북극곰, L (135 x 180 cm)",
@@ -469,9 +485,7 @@
    "changed": false,
    "day": "12/10 16:12",
    "channels": [
-    "blog",
-    "threads",
-    "x"
+    "blog"
    ]
   }
  ]
