@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:31:50+09:00",
+ "updated": "2026-12-18T13:40:03+09:00",
  "items": [
   {
    "id": "bb098b0724",
@@ -260,6 +260,20 @@
    ]
   },
   {
+   "id": "bc7ea04519",
+   "name": "지프키즈 기모팬츠&기모맨투맨 16종 택1",
+   "price": 26130,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLE1223042899",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "day": "12/13 19:33",
+   "channels": []
+  },
+  {
    "id": "d367d5f555",
    "name": "깨끗한나라 순수 시그니처 천연펄프 3겹 롤화장지, 27m, 30개입, 1개",
    "price": 13100,
@@ -450,24 +464,6 @@
    "program": "coupang",
    "changed": false,
    "day": "12/11 16:12",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "bc7ea04519",
-   "name": "지프키즈 기모팬츠&기모맨투맨 16종 택1",
-   "price": 26130,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLE1223042899",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "12/11 13:38",
    "channels": [
     "blog",
     "threads",
