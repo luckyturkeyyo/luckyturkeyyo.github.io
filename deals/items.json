@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-18T16:04:42+09:00",
+ "updated": "2026-12-18T16:14:43+09:00",
  "items": [
+  {
+   "id": "a685a6227c",
+   "name": "하루견과 블렌드 하루견과 요거트 30봉+30봉 외",
+   "price": 29520,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2808713230",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "day": "12/18 16:14",
+   "channels": [
+    "blog",
+    "threads"
+   ]
+  },
   {
    "id": "bb098b0724",
    "name": "탐사 고양이 두부모래 7 L(2.8 kg), 7L, 6개, 오리지널",
@@ -450,22 +467,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "1973ff545b",
-   "name": "대천김 재래김, 22g, 10개",
-   "price": 13900,
-   "label": "",
-   "was": 29000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jnRjUGTmQm",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/11 16:12",
-   "channels": [
-    "blog"
    ]
   }
  ]
