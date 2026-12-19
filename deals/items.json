@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:45:40+09:00",
+ "updated": "2026-12-19T13:04:11+09:00",
  "items": [
   {
    "id": "8d2756bdd7",
@@ -11,7 +11,7 @@
    "url": "https://link.coupang.com/a/jA8scz7o9k",
    "button": "쿠팡에서 보기",
    "program": "coupang",
-   "changed": false,
+   "changed": true,
    "day": "12/19 12:45",
    "channels": [
     "blog",
@@ -430,24 +430,6 @@
    "changed": true,
    "day": "12/12 15:40",
    "channels": []
-  },
-  {
-   "id": "556bb2ef6f",
-   "name": "배스킨라빈스 베리베리 스트로베리 우유, 190ml, 24개",
-   "price": 11170,
-   "label": "",
-   "was": 18900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jpAtvlfvC8",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/12 12:46",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
   }
  ]
 }
