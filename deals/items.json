@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:12:02+09:00",
+ "updated": "2026-12-19T19:30:38+09:00",
  "items": [
   {
    "id": "8d2756bdd7",
@@ -353,24 +353,6 @@
    "program": "coupang",
    "changed": false,
    "day": "12/13 16:12",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "5606c32c0b",
-   "name": "블루나 본 오리지널 유아물티슈 캡형, 50g, 100매, 10개",
-   "price": 8770,
-   "label": "",
-   "was": 17600,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jpNhjt62g0",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/12 19:13",
    "channels": [
     "blog",
     "threads",
