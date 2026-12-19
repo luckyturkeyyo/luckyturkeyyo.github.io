@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-19T21:02:30+09:00",
+ "updated": "2026-12-19T21:03:26+09:00",
  "items": [
+  {
+   "id": "a685a6227c",
+   "name": "하루견과 블렌드 하루견과 요거트 30봉+30봉 외",
+   "price": 29520,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2808713230",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "day": "12/19 21:03",
+   "channels": [
+    "blog",
+    "threads",
+    "yt"
+   ]
+  },
   {
    "id": "8d2756bdd7",
    "name": "센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개",
@@ -13,23 +31,6 @@
    "program": "coupang",
    "changed": false,
    "day": "12/19 12:45",
-   "channels": [
-    "blog",
-    "threads"
-   ]
-  },
-  {
-   "id": "a685a6227c",
-   "name": "하루견과 블렌드 하루견과 요거트 30봉+30봉 외",
-   "price": 29520,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2808713230",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "12/18 16:14",
    "channels": [
     "blog",
     "threads"
