@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:12:02+09:00",
+ "updated": "2026-12-20T20:45:03+09:00",
  "items": [
   {
    "id": "a685a6227c",
@@ -117,6 +117,20 @@
    "program": "coupang",
    "changed": false,
    "day": "12/16 22:08",
+   "channels": []
+  },
+  {
+   "id": "00968df67b",
+   "name": "나이키 에어로로프트 러닝 재킷 FB7557-010 ...",
+   "price": 171990,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLE1215416839",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "day": "12/16 18:30",
    "channels": []
   },
   {
@@ -251,22 +265,6 @@
    "changed": false,
    "day": "12/13 21:30",
    "channels": []
-  },
-  {
-   "id": "00968df67b",
-   "name": "나이키 에어로로프트 러닝 재킷 FB7557-010 ...",
-   "price": 171990,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLE1215416839",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "12/13 20:14",
-   "channels": [
-    "ig"
-   ]
   }
  ]
 }
