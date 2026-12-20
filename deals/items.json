@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:31:40+09:00",
+ "updated": "2026-12-20T17:45:02+09:00",
  "items": [
   {
    "id": "a685a6227c",
@@ -328,24 +328,7 @@
    "changed": false,
    "day": "12/13 19:30",
    "channels": [
-    "fb",
     "tt"
-   ]
-  },
-  {
-   "id": "9dff799e66",
-   "name": "하우스 황금향 3kg",
-   "price": 13960,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2822926184",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "12/13 17:34",
-   "channels": [
-    "yt"
    ]
   }
  ]
