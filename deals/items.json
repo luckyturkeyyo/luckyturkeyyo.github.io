@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:37:14+09:00",
+ "updated": "2026-12-21T12:13:56+09:00",
  "items": [
   {
    "id": "ed616051cc",
@@ -12,8 +12,12 @@
    "button": "쿠팡에서 보기",
    "program": "coupang",
    "changed": false,
-   "day": "12/21 11:13",
-   "channels": []
+   "day": "12/21 12:13",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
   },
   {
    "id": "a685a6227c",
@@ -208,24 +212,6 @@
    "program": "coupang",
    "changed": false,
    "day": "12/15 12:45",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "id": "891f5c7aaa",
-   "name": "코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 1개",
-   "price": 10890,
-   "label": "",
-   "was": 19900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jsPV0JyRHM",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/14 12:13",
    "channels": [
     "blog",
     "threads",
