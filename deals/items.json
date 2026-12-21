@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:05:39+09:00",
+ "updated": "2026-12-21T11:12:02+09:00",
  "items": [
   {
    "id": "a685a6227c",
@@ -217,20 +217,6 @@
     "threads",
     "x"
    ]
-  },
-  {
-   "id": "202abeb883",
-   "name": "트윅스 탑 멀티팩 210g 5개",
-   "price": 14940,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2367176279",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "day": "12/14 11:08",
-   "channels": []
   }
  ]
 }
