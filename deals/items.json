@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:37:12+09:00",
+ "updated": "2026-12-22T12:13:28+09:00",
  "items": [
   {
    "id": "d4dadf1985",
@@ -263,9 +263,7 @@
    "changed": false,
    "day": "12/15 12:45",
    "channels": [
-    "blog",
-    "threads",
-    "x"
+    "blog"
    ]
   }
  ]
