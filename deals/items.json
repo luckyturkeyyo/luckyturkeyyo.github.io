@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-22T14:12:02+09:00",
+ "updated": "2026-12-22T15:13:38+09:00",
  "items": [
+  {
+   "id": "fdee3b722a",
+   "name": "투데이넛 너트한줌 요거트 견과세트 600g, 1세트",
+   "price": 14710,
+   "label": "",
+   "was": 27500,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jGbsFddatU",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "day": "12/22 15:13",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "b4bbe4560c",
    "name": "코카콜라 오리지널 무라벨, 370ml, 24개",
@@ -262,9 +279,7 @@
    "changed": false,
    "day": "12/15 16:12",
    "channels": [
-    "blog",
-    "threads",
-    "x"
+    "blog"
    ]
   }
  ]
