@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-24T00:33:28+09:00",
+ "updated": "2026-12-24T00:37:44+09:00",
  "items": [
+  {
+   "id": "8d649c40b0",
+   "name": "미드렝스 다운자켓",
+   "price": 84100,
+   "label": "",
+   "was": null,
+   "mall": "컨셉원",
+   "url": "https://www.concepts1one.co.kr/shop/detail.php?pno=44AE4524880502F96721515663652D04&ctype=1",
+   "button": "컨셉원에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/24 00:37",
+   "channels": [
+    "yt"
+   ]
+  },
   {
    "id": "a39d434e64",
    "name": "데일리원 칼마디 영양제 30정",
