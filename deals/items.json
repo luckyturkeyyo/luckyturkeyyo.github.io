@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-24T00:12:02+09:00",
+ "updated": "2026-12-24T00:33:15+09:00",
  "items": [
+  {
+   "id": "1b6939403f",
+   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
+   "price": 35900,
+   "label": "",
+   "was": null,
+   "mall": "무신사",
+   "url": "https://www.musinsa.com/products/8061057",
+   "button": "무신사에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/24 00:33",
+   "channels": []
+  },
   {
    "id": "cfbf946f0d",
    "name": "포카칩 오리온 황치즈, 60g, 3개",
@@ -71,19 +86,22 @@
    "channels": []
   },
   {
-   "id": "1b6939403f",
-   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
-   "price": 35900,
+   "id": "fa375fed31",
+   "name": "데자와 로얄밀크티 500ml 24펫 소비기한 임박",
+   "price": 14400,
    "label": "",
    "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/8061057",
-   "button": "무신사에서 보기",
-   "program": "seller",
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2841799271",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
    "changed": false,
    "photo": true,
-   "day": "12/23 21:01",
-   "channels": []
+   "day": "12/23 18:14",
+   "channels": [
+    "threads",
+    "x"
+   ]
   },
   {
    "id": "11bb28a995",
@@ -243,6 +261,21 @@
     "ig",
     "yt"
    ]
+  },
+  {
+   "id": "dcbcc1cd26",
+   "name": "아이깨끗해 핸드워시 본품 용기 490ml 본품 용...",
+   "price": 12900,
+   "label": "쿠폰가",
+   "was": 20840,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4646524115",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/23 00:32",
+   "channels": []
   },
   {
    "id": "32db22f690",
@@ -554,6 +587,51 @@
    "channels": []
   },
   {
+   "id": "ea796eebb8",
+   "name": "옥구촌 한우해장국 530g 4팩",
+   "price": 11550,
+   "label": "쿠폰가",
+   "was": null,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4756614668",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/22 11:03",
+   "channels": []
+  },
+  {
+   "id": "3aa7039876",
+   "name": "아이더 남성 라벨르 캐시미어 미들 코트 다운",
+   "price": 180450,
+   "label": "쿠폰가",
+   "was": null,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3094871928",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/22 11:03",
+   "channels": []
+  },
+  {
+   "id": "2055d1f6c0",
+   "name": "갤럭시탭 S10 라이트 WiFi 128GB (449,000원)...",
+   "price": 482790,
+   "label": "",
+   "was": null,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fm.gmarket.co.kr%2Fvi%2Fproduct%2F4510287040",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/22 11:03",
+   "channels": []
+  },
+  {
    "id": "cd5a719fe3",
    "name": "동원 딤섬 만두 새우하가우 2봉+부추창펀 2봉+게살샤오롱바오 2봉 총 6봉",
    "price": 25160,
@@ -626,6 +704,36 @@
    "changed": false,
    "photo": true,
    "day": "12/22 00:33",
+   "channels": []
+  },
+  {
+   "id": "255905319d",
+   "name": "도루코 페이스6 스타일 면도기세트",
+   "price": 23100,
+   "label": "쿠폰가",
+   "was": null,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2180191116",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/22 00:33",
+   "channels": []
+  },
+  {
+   "id": "1d87b564bb",
+   "name": "AHC 온리포맨 블루 토너 150ml+로션 150ml 2종세트 +증정",
+   "price": 15120,
+   "label": "쿠폰가",
+   "was": 24000,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4445756972",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/22 00:32",
    "channels": []
   },
   {
@@ -1136,6 +1244,36 @@
    "channels": []
   },
   {
+   "id": "07c1010c6a",
+   "name": "하림 닭가슴살 블랙페퍼 100g 10봉 (18,280원) ...",
+   "price": 18280,
+   "label": "쿠폰가",
+   "was": null,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3179086721",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/20 18:01",
+   "channels": []
+  },
+  {
+   "id": "388999f17c",
+   "name": "르꼬끄 겨울 가방/목도리",
+   "price": 29810,
+   "label": "쿠폰가",
+   "was": null,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4852589137",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/20 15:33",
+   "channels": []
+  },
+  {
    "id": "0bc3cbdfa6",
    "name": "오리온 포카칩 어니언맛, 66g 4개",
    "price": 5160,
@@ -1231,6 +1369,25 @@
    ]
   },
   {
+   "id": "b39820a6fb",
+   "name": "대용량 만두 1.3kg 1+1 총 2.6kg",
+   "price": 15970,
+   "label": "",
+   "was": 31000,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2561971993",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/20 09:04",
+   "channels": [
+    "ig",
+    "threads",
+    "yt"
+   ]
+  },
+  {
    "id": "134ca59be5",
    "name": "지오다노 남자 기모 맨투맨",
    "price": 12000,
@@ -1279,6 +1436,59 @@
    "channels": []
   },
   {
+   "id": "517dd1db31",
+   "name": "던킨 커피캡슐 100개",
+   "price": 31120,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2636065384",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/19 22:32",
+   "channels": [
+    "x"
+   ]
+  },
+  {
+   "id": "a685a6227c",
+   "name": "하루견과 블렌드 하루견과 요거트 30봉+30봉 외",
+   "price": 29520,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2808713230",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/19 21:29",
+   "channels": [
+    "blog",
+    "ig",
+    "threads",
+    "tt",
+    "yt"
+   ]
+  },
+  {
+   "id": "2e76836c6d",
+   "name": "유러피안 덕 나일론 메탈 다운자켓",
+   "price": 39900,
+   "label": "",
+   "was": null,
+   "mall": "무신사",
+   "url": "https://www.musinsa.com/products/3275347",
+   "button": "무신사에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/19 21:01",
+   "channels": []
+  },
+  {
    "id": "c44699cb5e",
    "name": "농심 육사김사 세트 24개",
    "price": 22220,
@@ -1317,6 +1527,21 @@
     "tt",
     "yt"
    ]
+  },
+  {
+   "id": "b8d88302a2",
+   "name": "삼양1963 우지파개장 큰컵 12입",
+   "price": 17800,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/syfoodshop/products/13517648331",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/19 18:01",
+   "channels": []
   },
   {
    "id": "6f0ef17b15",
@@ -1389,6 +1614,21 @@
     "blog",
     "threads"
    ]
+  },
+  {
+   "id": "ef03bdc1da",
+   "name": "도브 뷰티너리싱 바디워시 1L + 릴랙싱시어버...",
+   "price": 13900,
+   "label": "",
+   "was": 29800,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/unilever/products/13810130544",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/19 11:01",
+   "channels": []
   },
   {
    "id": "1101113f40",
@@ -1642,6 +1882,23 @@
    ]
   },
   {
+   "id": "0d6f591ec6",
+   "name": "숙취해소제 알디콤A 3포+알디콤Plus 3포 선착순 ...",
+   "price": 20000,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/apeakstore/products/13934464961",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/18 12:05",
+   "channels": [
+    "yt"
+   ]
+  },
+  {
    "id": "a11d564194",
    "name": "폴햄 공용 튜블러 반팔티 5팩",
    "price": 19900,
@@ -1674,6 +1931,21 @@
     "ig",
     "yt"
    ]
+  },
+  {
+   "id": "4c90c811bd",
+   "name": "예일키즈 컬러 믹스드 기모 맨투맨",
+   "price": 19900,
+   "label": "",
+   "was": null,
+   "mall": "카카오톡딜",
+   "url": "https://store.kakao.com/yalekids/products/328114282",
+   "button": "카카오톡딜에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/18 02:00",
+   "channels": []
   },
   {
    "id": "45aea6197f",
@@ -1762,6 +2034,41 @@
    "changed": false,
    "photo": true,
    "day": "12/17 16:12",
+   "channels": [
+    "blog",
+    "threads"
+   ]
+  },
+  {
+   "id": "2e2292b525",
+   "name": "화려한우 투뿔 육회 묶음팩 400g (15,910원) (...",
+   "price": 31900,
+   "label": "",
+   "was": 109900,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/gorgeouscowofficial/products/5601213660",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/17 15:33",
+   "channels": [
+    "yt"
+   ]
+  },
+  {
+   "id": "954e098ee5",
+   "name": "껍질벗긴 몸통 오징어 250g+250g",
+   "price": 21390,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2286329830",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/17 13:34",
    "channels": [
     "blog",
     "threads"
