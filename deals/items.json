@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:45:02+09:00",
+ "updated": "2026-12-23T22:12:02+09:00",
  "items": [
   {
    "id": "95b4eb5b48",
@@ -260,20 +260,6 @@
     "blog",
     "threads"
    ]
-  },
-  {
-   "id": "afe257a421",
-   "name": "코카콜라 오리지널, 190ml, 30개",
-   "price": 13480,
-   "label": "",
-   "was": 21900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jv9OBghDbg",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "day": "12/16 22:08",
-   "channels": []
   }
  ]
 }
