@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:45:02+09:00",
+ "updated": "2026-12-25T02:12:02+09:00",
  "items": [
   {
    "id": "9dc4c7ca47",
@@ -2274,21 +2274,6 @@
    "channels": [
     "fb"
    ]
-  },
-  {
-   "id": "4c90c811bd",
-   "name": "예일키즈 컬러 믹스드 기모 맨투맨",
-   "price": 19900,
-   "label": "",
-   "was": null,
-   "mall": "카카오톡딜",
-   "url": "https://store.kakao.com/yalekids/products/328114282",
-   "button": "카카오톡딜에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 02:00",
-   "channels": []
   }
  ]
 }
