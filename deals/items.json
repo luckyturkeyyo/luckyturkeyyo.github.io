@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:12:02+09:00",
+ "updated": "2026-12-25T06:45:02+09:00",
  "items": [
   {
    "id": "9dc4c7ca47",
@@ -2242,21 +2242,6 @@
    "channels": [
     "yt"
    ]
-  },
-  {
-   "id": "a11d564194",
-   "name": "폴햄 공용 튜블러 반팔티 5팩",
-   "price": 19900,
-   "label": "",
-   "was": 49900,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/polham/products/13199077483",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 06:32",
-   "channels": []
   }
  ]
 }
