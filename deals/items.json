@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-24T13:45:04+09:00",
+ "updated": "2026-12-24T14:03:34+09:00",
  "items": [
+  {
+   "id": "1b6939403f",
+   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
+   "price": 35900,
+   "label": "",
+   "was": null,
+   "mall": "무신사",
+   "url": "https://www.musinsa.com/products/8061057",
+   "button": "무신사에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/24 14:03",
+   "channels": []
+  },
   {
    "id": "36c1a074ea",
    "name": "마른파이브 여성용 히트터치 기모 발열내의 세트",
@@ -52,21 +67,6 @@
    "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4722336408",
    "button": "G마켓에서 보기",
    "program": "affiliate",
-   "changed": false,
-   "photo": true,
-   "day": "12/24 11:01",
-   "channels": []
-  },
-  {
-   "id": "1b6939403f",
-   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
-   "price": 35900,
-   "label": "",
-   "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/8061057",
-   "button": "무신사에서 보기",
-   "program": "seller",
    "changed": false,
    "photo": true,
    "day": "12/24 11:01",
