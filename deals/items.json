@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:12:02+09:00",
+ "updated": "2026-12-25T02:45:02+09:00",
  "items": [
   {
    "id": "9dc4c7ca47",
@@ -2257,23 +2257,6 @@
    "photo": true,
    "day": "12/18 06:32",
    "channels": []
-  },
-  {
-   "id": "2e9efeb268",
-   "name": "바삭한 만두피 호떡쌀 군만두 1kg+1kg",
-   "price": 13600,
-   "label": "",
-   "was": null,
-   "mall": "gs샵",
-   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1026362399&mseq=409318",
-   "button": "gs샵에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 02:36",
-   "channels": [
-    "fb"
-   ]
   }
  ]
 }
