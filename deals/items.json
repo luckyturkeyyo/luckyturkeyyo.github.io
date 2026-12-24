@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-24T14:33:34+09:00",
+ "updated": "2026-12-24T15:13:38+09:00",
  "items": [
+  {
+   "id": "87e17821d3",
+   "name": "2026년형 NICESUN 고온 스팀청소기 1300W 7in1 멀티 스팀클리너 바닥 욕실 주방 살균 청소, 화이트, STM200",
+   "price": 65450,
+   "label": "",
+   "was": 148000,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jJq3djxPLU",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "photo": true,
+   "day": "12/24 15:13",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "8d649c40b0",
    "name": "미드렝스 다운자켓",
@@ -2192,8 +2210,7 @@
    "photo": true,
    "day": "12/17 16:12",
    "channels": [
-    "blog",
-    "threads"
+    "blog"
    ]
   },
   {
