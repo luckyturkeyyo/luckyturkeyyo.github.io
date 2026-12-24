@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:31:45+09:00",
+ "updated": "2026-12-24T13:45:04+09:00",
  "items": [
   {
    "id": "36c1a074ea",
@@ -2100,10 +2100,8 @@
    "photo": true,
    "day": "12/17 21:32",
    "channels": [
-    "fb",
     "ig",
-    "tt",
-    "yt"
+    "tt"
    ]
   },
   {
@@ -2176,24 +2174,6 @@
    "day": "12/17 15:33",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "id": "954e098ee5",
-   "name": "껍질벗긴 몸통 오징어 250g+250g",
-   "price": 21390,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2286329830",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "photo": true,
-   "day": "12/17 13:34",
-   "channels": [
-    "blog",
-    "threads"
    ]
   }
  ]
