@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-24T22:32:19+09:00",
+ "updated": "2026-12-24T22:32:41+09:00",
  "items": [
+  {
+   "id": "1b6939403f",
+   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
+   "price": 35900,
+   "label": "",
+   "was": null,
+   "mall": "무신사",
+   "url": "https://www.musinsa.com/products/8061057",
+   "button": "무신사에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/24 22:32",
+   "channels": []
+  },
   {
    "id": "96f86a8ef1",
    "name": "스파오 릴랙스핏 셔츠",
@@ -195,21 +210,6 @@
     "threads",
     "x"
    ]
-  },
-  {
-   "id": "1b6939403f",
-   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
-   "price": 35900,
-   "label": "",
-   "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/8061057",
-   "button": "무신사에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/24 14:03",
-   "channels": []
   },
   {
    "id": "36c1a074ea",
