@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-24T22:38:40+09:00",
+ "updated": "2026-12-24T22:40:50+09:00",
  "items": [
+  {
+   "id": "b621f37777",
+   "name": "키친아트 인덕션 겸용 후라이팬 1+1 (22,550원)...",
+   "price": 22550,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2611660219",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/24 22:40",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "7302a878a1",
    "name": "필립스 5000 시리즈 전기면도기 딥블랙 S5898/33",
@@ -31,21 +49,6 @@
    "changed": false,
    "photo": true,
    "day": "12/24 22:35",
-   "channels": []
-  },
-  {
-   "id": "b621f37777",
-   "name": "키친아트 인덕션 겸용 후라이팬 1+1 (22,550원)...",
-   "price": 22550,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2611660219",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "photo": true,
-   "day": "12/24 22:33",
    "channels": []
   },
   {
