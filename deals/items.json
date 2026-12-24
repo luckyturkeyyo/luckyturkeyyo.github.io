@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-24T22:35:44+09:00",
+ "updated": "2026-12-24T22:38:40+09:00",
  "items": [
+  {
+   "id": "7302a878a1",
+   "name": "필립스 5000 시리즈 전기면도기 딥블랙 S5898/33",
+   "price": 129000,
+   "label": "",
+   "was": null,
+   "mall": "오늘의집",
+   "url": "https://store.ohou.se/goods/3999860",
+   "button": "오늘의집에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/24 22:38",
+   "channels": [
+    "yt"
+   ]
+  },
   {
    "id": "fb84bf23de",
    "name": "레이저 바이퍼 V3 Pro 블랙",
