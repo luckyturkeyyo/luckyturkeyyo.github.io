@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:07:11+09:00",
+ "updated": "2026-12-24T11:08:47+09:00",
  "items": [
   {
    "id": "fa375fed31",
@@ -13,8 +13,9 @@
    "program": "affiliate",
    "changed": false,
    "photo": true,
-   "day": "12/24 11:07",
+   "day": "12/24 11:08",
    "channels": [
+    "ig",
     "threads",
     "x",
     "yt"
