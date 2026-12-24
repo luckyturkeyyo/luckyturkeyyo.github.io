@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:37:47+09:00",
+ "updated": "2026-12-24T12:12:18+09:00",
  "items": [
   {
    "id": "fa375fed31",
@@ -1814,6 +1814,21 @@
    "channels": []
   },
   {
+   "id": "785f699a26",
+   "name": "대추방울토마토 2kg 1-3번과",
+   "price": 7900,
+   "label": "",
+   "was": 14900,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/mggfood/products/436415441",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/18 20:04",
+   "channels": []
+  },
+  {
    "id": "d0162fa96d",
    "name": "보스 울트라 오픈 이어버드 2세대 BOSE ULTRA...",
    "price": 341000,
@@ -2016,8 +2031,7 @@
    "photo": true,
    "day": "12/18 02:36",
    "channels": [
-    "fb",
-    "ig"
+    "fb"
    ]
   },
   {
@@ -2195,23 +2209,6 @@
    "channels": [
     "blog",
     "threads"
-   ]
-  },
-  {
-   "id": "785f699a26",
-   "name": "대추방울토마토 2kg 1-3번과",
-   "price": 7900,
-   "label": "",
-   "was": 14900,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/mggfood/products/436415441",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/17 12:01",
-   "channels": [
-    "yt"
    ]
   }
  ]
