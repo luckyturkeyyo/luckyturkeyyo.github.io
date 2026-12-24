@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:14:23+09:00",
+ "updated": "2026-12-24T21:37:47+09:00",
  "items": [
   {
    "id": "96f86a8ef1",
@@ -13,9 +13,10 @@
    "program": "affiliate",
    "changed": false,
    "photo": true,
-   "day": "12/24 21:04",
+   "day": "12/24 21:36",
    "channels": [
     "blog",
+    "fb",
     "ig",
     "threads",
     "x",
@@ -2218,23 +2219,6 @@
    "day": "12/17 22:33",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "id": "1f045bc7b9",
-   "name": "하츠 이동식 듀얼 스팀청소기 포미바 99.9% 살균",
-   "price": 40000,
-   "label": "",
-   "was": null,
-   "mall": "카카오톡딜",
-   "url": "https://store.kakao.com/haatz/products/436159939",
-   "button": "카카오톡딜에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/17 21:32",
-   "channels": [
-    "tt"
    ]
   }
  ]
