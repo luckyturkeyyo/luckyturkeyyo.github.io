@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:12:03+09:00",
+ "updated": "2026-12-24T18:37:20+09:00",
  "items": [
   {
    "id": "aa3cf0d882",
@@ -13,8 +13,9 @@
    "program": "seller",
    "changed": false,
    "photo": true,
-   "day": "12/24 18:04",
+   "day": "12/24 18:36",
    "channels": [
+    "fb",
     "ig",
     "yt"
    ]
@@ -30,7 +31,7 @@
    "button": "하이마트몰에서 보기",
    "program": "affiliate",
    "changed": false,
-   "photo": false,
+   "photo": true,
    "day": "12/24 17:33",
    "channels": [
     "threads",
