@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-24T18:45:02+09:00",
+ "updated": "2026-12-24T19:13:53+09:00",
  "items": [
+  {
+   "id": "323aee6e35",
+   "name": "곰곰 아메리카노 헤이즐넛, 100개입, 1개, 1g",
+   "price": 9590,
+   "label": "",
+   "was": 17500,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jJq8eP5hV6",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "photo": true,
+   "day": "12/24 19:13",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "aa3cf0d882",
    "name": "계란말이팬 세트",
@@ -2230,26 +2249,7 @@
    "day": "12/17 19:36",
    "channels": [
     "fb",
-    "tt",
-    "yt"
-   ]
-  },
-  {
-   "id": "c240e352ab",
-   "name": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 일반용 액체세제 리필, 1.8L, 2개",
-   "price": 13330,
-   "label": "",
-   "was": 42400,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jxSZb1tX1o",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "photo": true,
-   "day": "12/17 19:13",
-   "channels": [
-    "blog",
-    "threads"
+    "tt"
    ]
   }
  ]
