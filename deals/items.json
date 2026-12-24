@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-24T16:05:04+09:00",
+ "updated": "2026-12-24T16:12:24+09:00",
  "items": [
+  {
+   "id": "87e17821d3",
+   "name": "2026년형 NICESUN 고온 스팀청소기 1300W 7in1 멀티 스팀클리너 바닥 욕실 주방 살균 청소, 화이트, STM200",
+   "price": 65450,
+   "label": "",
+   "was": 148000,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jJq3djxPLU",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "photo": true,
+   "day": "12/24 16:12",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "c06ac8d361",
    "name": "물걸레청소포 대형 청소 먼지 물티슈 4팩+밀대 ...",
@@ -17,24 +36,6 @@
    "channels": [
     "ig",
     "yt"
-   ]
-  },
-  {
-   "id": "87e17821d3",
-   "name": "2026년형 NICESUN 고온 스팀청소기 1300W 7in1 멀티 스팀클리너 바닥 욕실 주방 살균 청소, 화이트, STM200",
-   "price": 65450,
-   "label": "",
-   "was": 148000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jJq3djxPLU",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "photo": true,
-   "day": "12/24 15:13",
-   "channels": [
-    "threads",
-    "x"
    ]
   },
   {
@@ -2212,23 +2213,6 @@
    "channels": [
     "blog",
     "threads"
-   ]
-  },
-  {
-   "id": "2ae59daf2c",
-   "name": "코카콜라 제로제로, 350ml, 24개",
-   "price": 15800,
-   "label": "",
-   "was": 25700,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jxOIHofLUW",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "photo": true,
-   "day": "12/17 16:12",
-   "channels": [
-    "blog"
    ]
   }
  ]
