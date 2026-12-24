@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-24T20:12:02+09:00",
+ "updated": "2026-12-24T20:32:09+09:00",
  "items": [
+  {
+   "id": "c06ac8d361",
+   "name": "물걸레청소포 대형 청소 먼지 물티슈 4팩+밀대 ...",
+   "price": 10900,
+   "label": "",
+   "was": null,
+   "mall": "GS샵",
+   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103672629",
+   "button": "GS샵에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/24 20:31",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
   {
    "id": "323aee6e35",
    "name": "곰곰 아메리카노 헤이즐넛, 100개입, 1개, 1g",
@@ -73,25 +93,6 @@
    "channels": [
     "ig",
     "tt",
-    "yt"
-   ]
-  },
-  {
-   "id": "c06ac8d361",
-   "name": "물걸레청소포 대형 청소 먼지 물티슈 4팩+밀대 ...",
-   "price": 10900,
-   "label": "",
-   "was": null,
-   "mall": "GS샵",
-   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103672629",
-   "button": "GS샵에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/24 16:36",
-   "channels": [
-    "fb",
-    "ig",
     "yt"
    ]
   },
