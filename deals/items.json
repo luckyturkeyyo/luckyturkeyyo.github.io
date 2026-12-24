@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-24T16:12:24+09:00",
+ "updated": "2026-12-24T16:37:11+09:00",
  "items": [
+  {
+   "id": "c06ac8d361",
+   "name": "물걸레청소포 대형 청소 먼지 물티슈 4팩+밀대 ...",
+   "price": 10900,
+   "label": "",
+   "was": null,
+   "mall": "GS샵",
+   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103672629",
+   "button": "GS샵에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/24 16:36",
+   "channels": [
+    "fb",
+    "ig",
+    "yt"
+   ]
+  },
   {
    "id": "87e17821d3",
    "name": "2026년형 NICESUN 고온 스팀청소기 1300W 7in1 멀티 스팀클리너 바닥 욕실 주방 살균 청소, 화이트, STM200",
@@ -18,24 +37,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "c06ac8d361",
-   "name": "물걸레청소포 대형 청소 먼지 물티슈 4팩+밀대 ...",
-   "price": 10900,
-   "label": "",
-   "was": null,
-   "mall": "GS샵",
-   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103672629",
-   "button": "GS샵에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/24 16:04",
-   "channels": [
-    "ig",
-    "yt"
    ]
   },
   {
