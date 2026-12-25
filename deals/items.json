@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-25T12:13:57+09:00",
+ "updated": "2026-12-25T12:32:18+09:00",
  "items": [
+  {
+   "id": "9dc4c7ca47",
+   "name": "블랙야크 퀄팅 하이넥 구스다운 자켓",
+   "price": 65860,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://shopping.naver.com/window-products/department/13939799827",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/25 12:31",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
   {
    "id": "2865b6d3d3",
    "name": "액츠 퍼펙트 실내건조 액상세제 일반용, 2.7L, 1개",
@@ -76,25 +96,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "9dc4c7ca47",
-   "name": "블랙야크 퀄팅 하이넥 구스다운 자켓",
-   "price": 65860,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://shopping.naver.com/window-products/department/13939799827",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/25 09:04",
-   "channels": [
-    "fb",
-    "ig",
-    "yt"
    ]
   },
   {
@@ -454,9 +455,9 @@
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jJxkBbd2oS",
+   "url": "https://www.coupang.com/vp/products/8079964724?itemId=25382387780",
    "button": "쿠팡에서 보기",
-   "program": "coupang",
+   "program": "seller",
    "changed": false,
    "photo": true,
    "day": "12/23 18:05",
@@ -2260,23 +2261,6 @@
    "photo": true,
    "day": "12/18 14:04",
    "channels": []
-  },
-  {
-   "id": "82e97a39d4",
-   "name": "동지팥죽 500g 외 죽 17종 골라담기 5+1",
-   "price": 2900,
-   "label": "",
-   "was": null,
-   "mall": "카카오톡딜",
-   "url": "https://store.kakao.com/hotte/products/215097844",
-   "button": "카카오톡딜에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 12:31",
-   "channels": [
-    "tt"
-   ]
   }
  ]
 }
