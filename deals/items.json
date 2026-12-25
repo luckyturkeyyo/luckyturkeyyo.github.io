@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:02:00+09:00",
+ "updated": "2026-12-25T21:04:47+09:00",
  "items": [
   {
    "id": "02fe7d13a7",
@@ -13,8 +13,10 @@
    "program": "seller",
    "changed": false,
    "photo": true,
-   "day": "12/25 21:01",
-   "channels": []
+   "day": "12/25 21:04",
+   "channels": [
+    "yt"
+   ]
   },
   {
    "id": "0f25ef8b4e",
