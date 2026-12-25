@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-26T00:35:09+09:00",
+ "updated": "2026-12-26T00:35:44+09:00",
  "items": [
+  {
+   "id": "a39d434e64",
+   "name": "데일리원 칼마디 영양제 30정",
+   "price": 3900,
+   "label": "",
+   "was": 10000,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/dailyone/products/13364325539",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 00:35",
+   "channels": []
+  },
   {
    "id": "f5e04c49da",
    "name": "농협안심한우 1++ 꽃등심 800g",
@@ -613,21 +628,6 @@
     "x",
     "yt"
    ]
-  },
-  {
-   "id": "a39d434e64",
-   "name": "데일리원 칼마디 영양제 30정",
-   "price": 3900,
-   "label": "",
-   "was": 10000,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/dailyone/products/13364325539",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/24 00:33",
-   "channels": []
   },
   {
    "id": "cfbf946f0d",
