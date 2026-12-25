@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:45:34+09:00",
+ "updated": "2026-12-25T16:05:19+09:00",
  "items": [
   {
    "id": "57746e3ce0",
@@ -13,8 +13,9 @@
    "program": "affiliate",
    "changed": false,
    "photo": true,
-   "day": "12/25 15:45",
+   "day": "12/25 16:04",
    "channels": [
+    "ig",
     "yt"
    ]
   },
@@ -2267,36 +2268,6 @@
    "channels": [
     "yt"
    ]
-  },
-  {
-   "id": "245a232612",
-   "name": "하늘보리 에코 무라벨, 500ml, 20개 (11,950원)...",
-   "price": 11950,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/7420809688?itemId=18446079238&vendorItemId=85587006898",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 16:04",
-   "channels": []
-  },
-  {
-   "id": "05f6f4c7d4",
-   "name": "크라운 콘초 초코가나슈 66g 10개 (8,460원) (와...",
-   "price": 8460,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/8169246522?itemId=20770414273&vendorItemId=85068701670",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 16:04",
-   "channels": []
   }
  ]
 }
