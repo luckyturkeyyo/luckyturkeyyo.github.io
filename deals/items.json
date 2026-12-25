@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-25T16:05:19+09:00",
+ "updated": "2026-12-25T16:12:24+09:00",
  "items": [
+  {
+   "id": "8df12d9e09",
+   "name": "데니그리스 유기농 사과식초, 500ml, 2개",
+   "price": 6700,
+   "label": "",
+   "was": 12000,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jLaflg5dRs",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "photo": true,
+   "day": "12/25 16:12",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "57746e3ce0",
    "name": "동원 덴마크 아기치즈 3종 1단계/2단계/고칼슘 17g 90매",
@@ -48,24 +67,6 @@
    "photo": true,
    "day": "12/25 15:40",
    "channels": []
-  },
-  {
-   "id": "8df12d9e09",
-   "name": "데니그리스 유기농 사과식초, 500ml, 2개",
-   "price": 6700,
-   "label": "",
-   "was": 12000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jLaflg5dRs",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "photo": true,
-   "day": "12/25 15:13",
-   "channels": [
-    "threads",
-    "x"
-   ]
   },
   {
    "id": "ef4c9f45f2",
