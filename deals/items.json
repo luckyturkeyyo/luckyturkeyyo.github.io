@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-25T18:45:02+09:00",
+ "updated": "2026-12-25T19:13:50+09:00",
  "items": [
+  {
+   "id": "d79c152670",
+   "name": "오랄비 크로스액션 탁월한 세정력 칫솔, 6개입, 2개",
+   "price": 15990,
+   "label": "",
+   "was": 28500,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jLajApFlW9",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "photo": true,
+   "day": "12/25 19:13",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "26447de014",
    "name": "1+1 남녀 기모바지 와이드팬츠 스웻팬츠 트레이닝",
@@ -1323,7 +1342,6 @@
    "photo": true,
    "day": "12/21 21:28",
    "channels": [
-    "blog",
     "ig",
     "tt",
     "yt"
@@ -1681,6 +1699,21 @@
     "ig",
     "yt"
    ]
+  },
+  {
+   "id": "4061b9960b",
+   "name": "노르딕 내추럴스 얼티메이트 알티지 오메가3 1280...",
+   "price": 61900,
+   "label": "",
+   "was": 95900,
+   "mall": "네이버",
+   "url": "https://m.brand.naver.com/cp/products/13640102600?nl-ts-pid=jye4NlqX6IMvQP%2BD6oK-067278",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/20 20:05",
+   "channels": []
   },
   {
    "id": "2f397b1dc6",
@@ -2300,23 +2333,6 @@
    "day": "12/18 19:30",
    "channels": [
     "tt"
-   ]
-  },
-  {
-   "id": "4061b9960b",
-   "name": "노르딕 내추럴스 얼티메이트 알티지 오메가3 1280...",
-   "price": 61900,
-   "label": "",
-   "was": 95900,
-   "mall": "네이버",
-   "url": "https://m.brand.naver.com/cp/products/13640102600?nl-ts-pid=jye4NlqX6IMvQP%2BD6oK-067278",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 19:02",
-   "channels": [
-    "yt"
    ]
   }
  ]
