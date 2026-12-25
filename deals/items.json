@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-25T21:31:37+09:00",
+ "updated": "2026-12-25T21:32:21+09:00",
  "items": [
+  {
+   "id": "ef4c9f45f2",
+   "name": "남여 양모타이즈 3장",
+   "price": 13860,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2605091677",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/25 21:31",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
   {
    "id": "0447bcc055",
    "name": "충성 포켓용 핫팩 대형 160g, 30개",
@@ -177,25 +197,6 @@
    "photo": true,
    "day": "12/25 15:41",
    "channels": []
-  },
-  {
-   "id": "ef4c9f45f2",
-   "name": "남여 양모타이즈 3장",
-   "price": 13860,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2605091677",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "photo": true,
-   "day": "12/25 14:36",
-   "channels": [
-    "fb",
-    "ig",
-    "yt"
-   ]
   },
   {
    "id": "4f2a73837b",
@@ -2230,38 +2231,6 @@
    "changed": false,
    "photo": true,
    "day": "12/18 22:40",
-   "channels": []
-  },
-  {
-   "id": "77439c3089",
-   "name": "포스트 오곡 코코볼 시리얼 1kg",
-   "price": 6640,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/7839277281?itemId=20635853301&vendorItemId=3000245578",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 21:31",
-   "channels": [
-    "tt"
-   ]
-  },
-  {
-   "id": "45aea6197f",
-   "name": "비비고 만두세트 10봉",
-   "price": 30900,
-   "label": "",
-   "was": 61880,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/cheiljedang/products/7999622600",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 21:31",
    "channels": []
   }
  ]
