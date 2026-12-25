@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:45:02+09:00",
+ "updated": "2026-12-25T20:05:11+09:00",
  "items": [
   {
    "id": "26447de014",
@@ -2242,81 +2242,6 @@
    "changed": false,
    "photo": true,
    "day": "12/18 21:31",
-   "channels": []
-  },
-  {
-   "id": "4819367d20",
-   "name": "농심 신라면 선물용(120g X 20개)",
-   "price": 16610,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://m.brand.naver.com/nongshim/products/13844422684",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 20:04",
-   "channels": []
-  },
-  {
-   "id": "8440a4b3fa",
-   "name": "하림 수비드 닭가슴살 15팩 골라담기 (28,750원)...",
-   "price": 36750,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://m.brand.naver.com/harim/products/13548645034",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 20:04",
-   "channels": []
-  },
-  {
-   "id": "e8a2c832d8",
-   "name": "롯데 구구크러스터 660ml x 5개 네멤",
-   "price": 21900,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/lottewellfoodmall/products/12839424153",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 20:04",
-   "channels": []
-  },
-  {
-   "id": "286f780985",
-   "name": "청정원 스파게티소스 로제 600g 외 4종 총3개 ...",
-   "price": 12780,
-   "label": "",
-   "was": 30600,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/chungjungone/products/2513996655",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 20:04",
-   "channels": []
-  },
-  {
-   "id": "785f699a26",
-   "name": "대추방울토마토 2kg 1-3번과",
-   "price": 7900,
-   "label": "",
-   "was": 14900,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/mggfood/products/436415441",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 20:04",
    "channels": []
   }
  ]
