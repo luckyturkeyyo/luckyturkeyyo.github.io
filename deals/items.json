@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:13:50+09:00",
+ "updated": "2026-12-25T19:31:37+09:00",
  "items": [
   {
    "id": "d79c152670",
@@ -2317,23 +2317,6 @@
    "photo": true,
    "day": "12/18 20:04",
    "channels": []
-  },
-  {
-   "id": "d0162fa96d",
-   "name": "보스 울트라 오픈 이어버드 2세대 BOSE ULTRA...",
-   "price": 341000,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/9767820204?itemId=29236288387&vendorItemId=96121881555",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 19:30",
-   "channels": [
-    "tt"
-   ]
   }
  ]
 }
