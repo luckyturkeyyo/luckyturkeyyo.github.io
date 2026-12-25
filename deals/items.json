@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-25T15:13:36+09:00",
+ "updated": "2026-12-25T15:40:12+09:00",
  "items": [
+  {
+   "id": "0f25ef8b4e",
+   "name": "빈츠 204g, 1개(24봉지)",
+   "price": 3290,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/4590016491?itemId=7025226635&vendorItemId=3000027021",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/25 15:40",
+   "channels": []
+  },
   {
    "id": "8df12d9e09",
    "name": "데니그리스 유기농 사과식초, 500ml, 2개",
@@ -51,21 +66,6 @@
    "changed": false,
    "photo": true,
    "day": "12/25 14:03",
-   "channels": []
-  },
-  {
-   "id": "0f25ef8b4e",
-   "name": "빈츠 204g, 1개(24봉지)",
-   "price": 3290,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/4590016491?itemId=7025226635&vendorItemId=3000027021",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/25 14:01",
    "channels": []
   },
   {
@@ -1942,6 +1942,21 @@
    ]
   },
   {
+   "id": "c7812d7ab1",
+   "name": "제주 삼다수 2L 12입",
+   "price": 12200,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://m.brand.naver.com/kwangdong/products/5682788841",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/19 20:04",
+   "channels": []
+  },
+  {
    "id": "d7645a7b2d",
    "name": "미담채 국내산 총각김치 4kg",
    "price": 14900,
@@ -2265,23 +2280,6 @@
    "photo": true,
    "day": "12/18 16:04",
    "channels": []
-  },
-  {
-   "id": "c7812d7ab1",
-   "name": "제주 삼다수 2L 12입",
-   "price": 12200,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://m.brand.naver.com/kwangdong/products/5682788841",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 15:34",
-   "channels": [
-    "yt"
-   ]
   }
  ]
 }
