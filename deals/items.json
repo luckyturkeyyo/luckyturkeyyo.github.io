@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-26T00:12:03+09:00",
+ "updated": "2026-12-26T00:32:06+09:00",
  "items": [
+  {
+   "id": "0f25ef8b4e",
+   "name": "빈츠 204g, 1개(24봉지)",
+   "price": 3290,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/4590016491?itemId=7025226635&vendorItemId=3000027021",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 00:32",
+   "channels": []
+  },
   {
    "id": "91ebcf6672",
    "name": "크리오 퍼펙션 초극세모 30개",
@@ -120,21 +135,6 @@
     "ig",
     "yt"
    ]
-  },
-  {
-   "id": "0f25ef8b4e",
-   "name": "빈츠 204g, 1개(24봉지)",
-   "price": 3290,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/4590016491?itemId=7025226635&vendorItemId=3000027021",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/25 21:00",
-   "channels": []
   },
   {
    "id": "26447de014",
