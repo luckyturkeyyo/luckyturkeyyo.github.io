@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-25T21:06:16+09:00",
+ "updated": "2026-12-25T21:13:27+09:00",
  "items": [
+  {
+   "id": "0447bcc055",
+   "name": "충성 포켓용 핫팩 대형 160g, 30개",
+   "price": 13200,
+   "label": "",
+   "was": 29620,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jLanVBuSOW",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "photo": true,
+   "day": "12/25 21:13",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "02fe7d13a7",
    "name": "샤오미 미지아 s500 3헤드 전기면도기 (26,390원) ...",
@@ -1926,7 +1944,6 @@
    "day": "12/20 09:04",
    "channels": [
     "ig",
-    "threads",
     "yt"
    ]
   },
