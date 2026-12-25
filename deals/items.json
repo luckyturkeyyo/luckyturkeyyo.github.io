@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-26T00:35:44+09:00",
+ "updated": "2026-12-26T00:35:56+09:00",
  "items": [
+  {
+   "id": "7e894ab4de",
+   "name": "펩시 제로슈거 라임향 355ml*24개+펩시 제로슈거 라임향 제로카페인 355ml*24개",
+   "price": 37900,
+   "label": "",
+   "was": null,
+   "mall": "오늘의집",
+   "url": "https://store.ohou.se/goods/4072072",
+   "button": "오늘의집에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 00:35",
+   "channels": []
+  },
   {
    "id": "a39d434e64",
    "name": "데일리원 칼마디 영양제 30정",
