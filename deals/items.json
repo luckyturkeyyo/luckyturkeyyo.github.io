@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-25T22:40:06+09:00",
+ "updated": "2026-12-25T22:41:49+09:00",
  "items": [
+  {
+   "id": "fb84bf23de",
+   "name": "레이저 바이퍼 V3 Pro 블랙",
+   "price": 149000,
+   "label": "쿠폰가",
+   "was": null,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4722336408",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/25 22:41",
+   "channels": []
+  },
   {
    "id": "0970e844f8",
    "name": "(역대가) 샤오미 Xiaomi 레드미 스마트워치 6 (103...",
@@ -142,21 +157,6 @@
     "threads",
     "x"
    ]
-  },
-  {
-   "id": "fb84bf23de",
-   "name": "레이저 바이퍼 V3 Pro 블랙",
-   "price": 149000,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4722336408",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "photo": true,
-   "day": "12/25 18:07",
-   "channels": []
   },
   {
    "id": "5298022b35",
@@ -2094,8 +2094,7 @@
    "channels": [
     "fb",
     "ig",
-    "tt",
-    "yt"
+    "tt"
    ]
   },
   {
