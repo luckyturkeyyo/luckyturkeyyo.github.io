@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-25T09:36:33+09:00",
+ "updated": "2026-12-25T09:38:19+09:00",
  "items": [
+  {
+   "id": "7302a878a1",
+   "name": "필립스 5000 시리즈 전기면도기 딥블랙 S5898/33",
+   "price": 129000,
+   "label": "",
+   "was": null,
+   "mall": "오늘의집",
+   "url": "https://store.ohou.se/goods/3999860",
+   "button": "오늘의집에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/25 09:37",
+   "channels": [
+    "fb",
+    "yt"
+   ]
+  },
   {
    "id": "f6abc4ac44",
    "name": "케라시스 클린노트 퓨어코튼 바디로션 500ml 2개+바디워시 180ml 2개 증정",
@@ -55,23 +73,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "7302a878a1",
-   "name": "필립스 5000 시리즈 전기면도기 딥블랙 S5898/33",
-   "price": 129000,
-   "label": "",
-   "was": null,
-   "mall": "오늘의집",
-   "url": "https://store.ohou.se/goods/3999860",
-   "button": "오늘의집에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/24 22:38",
-   "channels": [
-    "yt"
    ]
   },
   {
