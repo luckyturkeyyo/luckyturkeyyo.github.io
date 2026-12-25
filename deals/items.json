@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:12:03+09:00",
+ "updated": "2026-12-25T14:37:49+09:00",
  "items": [
   {
    "id": "ef4c9f45f2",
@@ -13,8 +13,9 @@
    "program": "affiliate",
    "changed": false,
    "photo": true,
-   "day": "12/25 14:05",
+   "day": "12/25 14:36",
    "channels": [
+    "fb",
     "ig",
     "yt"
    ]
@@ -2277,23 +2278,6 @@
    "day": "12/18 15:34",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "id": "e5fd934d43",
-   "name": "곰표한일 워셔블 전기요 전기매트",
-   "price": 24900,
-   "label": "",
-   "was": null,
-   "mall": "카카오톡딜",
-   "url": "https://store.kakao.com/withfriends/products/10048219",
-   "button": "카카오톡딜에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 14:31",
-   "channels": [
-    "tt"
    ]
   }
  ]
