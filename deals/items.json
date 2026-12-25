@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-26T00:32:06+09:00",
+ "updated": "2026-12-26T00:33:44+09:00",
  "items": [
+  {
+   "id": "0970e844f8",
+   "name": "(역대가) 샤오미 Xiaomi 레드미 스마트워치 6 (103...",
+   "price": 125900,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/9616110980?itemId=28712578960&vendorItemId=95653309497",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 00:33",
+   "channels": []
+  },
   {
    "id": "0f25ef8b4e",
    "name": "빈츠 204g, 1개(24봉지)",
@@ -46,21 +61,6 @@
    "changed": false,
    "photo": true,
    "day": "12/25 22:41",
-   "channels": []
-  },
-  {
-   "id": "0970e844f8",
-   "name": "(역대가) 샤오미 Xiaomi 레드미 스마트워치 6 (103...",
-   "price": 125900,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/9616110980?itemId=28712578960&vendorItemId=95653309497",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/25 22:40",
    "channels": []
   },
   {
