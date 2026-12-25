@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:04:15+09:00",
+ "updated": "2026-12-25T14:04:36+09:00",
  "items": [
   {
    "id": "ef4c9f45f2",
@@ -2311,21 +2311,6 @@
    "channels": [
     "ig"
    ]
-  },
-  {
-   "id": "0d6f591ec6",
-   "name": "숙취해소제 알디콤A 3포+알디콤Plus 3포 선착순 ...",
-   "price": 20000,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/apeakstore/products/13934464961",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 14:04",
-   "channels": []
   }
  ]
 }
