@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-25T11:37:42+09:00",
+ "updated": "2026-12-25T12:13:57+09:00",
  "items": [
+  {
+   "id": "2865b6d3d3",
+   "name": "액츠 퍼펙트 실내건조 액상세제 일반용, 2.7L, 1개",
+   "price": 7850,
+   "label": "",
+   "was": 15900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jLaaHv86SG",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "photo": true,
+   "day": "12/25 12:13",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "b621f37777",
    "name": "키친아트 인덕션 겸용 후라이팬 1+1 (22,550원)...",
@@ -366,9 +385,9 @@
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jJxiKgkAJo",
+   "url": "https://www.coupang.com/vp/products/9702148649?itemId=29028525542",
    "button": "쿠팡에서 보기",
-   "program": "coupang",
+   "program": "seller",
    "changed": false,
    "photo": true,
    "day": "12/23 22:42",
@@ -1989,6 +2008,21 @@
    "channels": []
   },
   {
+   "id": "bb098b0724",
+   "name": "탐사 고양이 두부모래 7 L(2.8 kg), 7L, 6개, 오리지널",
+   "price": 21980,
+   "label": "",
+   "was": 60000,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jztyf9nLUa",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "photo": true,
+   "day": "12/18 22:40",
+   "channels": []
+  },
+  {
    "id": "77439c3089",
    "name": "포스트 오곡 코코볼 시리얼 1kg",
    "price": 6640,
@@ -2213,6 +2247,21 @@
    ]
   },
   {
+   "id": "0d6f591ec6",
+   "name": "숙취해소제 알디콤A 3포+알디콤Plus 3포 선착순 ...",
+   "price": 20000,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/apeakstore/products/13934464961",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/18 14:04",
+   "channels": []
+  },
+  {
    "id": "82e97a39d4",
    "name": "동지팥죽 500g 외 죽 17종 골라담기 5+1",
    "price": 2900,
@@ -2227,40 +2276,6 @@
    "day": "12/18 12:31",
    "channels": [
     "tt"
-   ]
-  },
-  {
-   "id": "bb098b0724",
-   "name": "탐사 고양이 두부모래 7 L(2.8 kg), 7L, 6개, 오리지널",
-   "price": 21980,
-   "label": "",
-   "was": 60000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jztyf9nLUa",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 12:12",
-   "channels": [
-    "threads"
-   ]
-  },
-  {
-   "id": "0d6f591ec6",
-   "name": "숙취해소제 알디콤A 3포+알디콤Plus 3포 선착순 ...",
-   "price": 20000,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/apeakstore/products/13934464961",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 12:05",
-   "channels": [
-    "yt"
    ]
   }
  ]
