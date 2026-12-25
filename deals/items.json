@@ -1,17 +1,32 @@
 {
- "updated": "2026-12-25T14:01:05+09:00",
+ "updated": "2026-12-25T14:01:18+09:00",
  "items": [
+  {
+   "id": "0f25ef8b4e",
+   "name": "빈츠 204g, 1개(24봉지)",
+   "price": 3290,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/4590016491?itemId=7025226635&vendorItemId=3000027021",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/25 14:01",
+   "channels": []
+  },
   {
    "id": "8df12d9e09",
    "name": "데니그리스 유기농 사과식초, 500ml, 2개",
-   "price": 6700,
+   "price": 10000,
    "label": "",
    "was": 12000,
    "mall": "쿠팡",
    "url": "https://link.coupang.com/a/jLaflg5dRs",
    "button": "쿠팡에서 보기",
    "program": "coupang",
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/25 14:01",
    "channels": []
