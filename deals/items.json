@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-25T22:33:21+09:00",
+ "updated": "2026-12-25T22:40:06+09:00",
  "items": [
+  {
+   "id": "0970e844f8",
+   "name": "(역대가) 샤오미 Xiaomi 레드미 스마트워치 6 (103...",
+   "price": 125900,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/9616110980?itemId=28712578960&vendorItemId=95653309497",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/25 22:40",
+   "channels": []
+  },
   {
    "id": "2d174b5bd1",
    "name": "폴햄 사방스판 히든밴딩 청바지",
@@ -2233,21 +2248,6 @@
    "changed": false,
    "photo": true,
    "day": "12/19 11:00",
-   "channels": []
-  },
-  {
-   "id": "bb098b0724",
-   "name": "탐사 고양이 두부모래 7 L(2.8 kg), 7L, 6개, 오리지널",
-   "price": 21980,
-   "label": "",
-   "was": 60000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jztyf9nLUa",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "photo": true,
-   "day": "12/18 22:40",
    "channels": []
   }
  ]
