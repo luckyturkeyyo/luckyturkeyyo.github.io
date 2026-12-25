@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:04:36+09:00",
+ "updated": "2026-12-25T14:06:12+09:00",
  "items": [
   {
    "id": "ef4c9f45f2",
@@ -13,8 +13,9 @@
    "program": "affiliate",
    "changed": false,
    "photo": true,
-   "day": "12/25 14:04",
+   "day": "12/25 14:05",
    "channels": [
+    "ig",
     "yt"
    ]
   },
@@ -2293,23 +2294,6 @@
    "day": "12/18 14:31",
    "channels": [
     "tt"
-   ]
-  },
-  {
-   "id": "979ed6f2b4",
-   "name": "오리온 도도한 나쵸 치즈맛, 92g, 4개 (3,940원) ...",
-   "price": 3940,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/1022171?itemId=2252358775&vendorItemId=3000998142",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": false,
-   "day": "12/18 14:05",
-   "channels": [
-    "ig"
    ]
   }
  ]
