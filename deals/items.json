@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-26T19:45:02+09:00",
+ "updated": "2026-12-26T20:37:50+09:00",
  "items": [
+  {
+   "id": "cd524ab585",
+   "name": "구디푸디 [체험특가] 1P+1P 다용도 틈새 청소솔 창틀 청소 틈새브러쉬",
+   "price": 5520,
+   "label": "",
+   "was": null,
+   "mall": "GS샵",
+   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1066709878",
+   "button": "GS샵에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 20:37",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
   {
    "id": "08bff058dc",
    "name": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필, 2.3L, 1개",
@@ -18,25 +38,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "cd524ab585",
-   "name": "구디푸디 [체험특가] 1P+1P 다용도 틈새 청소솔 창틀 청소 틈새브러쉬",
-   "price": 5520,
-   "label": "",
-   "was": null,
-   "mall": "GS샵",
-   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1066709878",
-   "button": "GS샵에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/26 18:36",
-   "channels": [
-    "fb",
-    "ig",
-    "yt"
    ]
   },
   {
@@ -2366,38 +2367,6 @@
    "changed": false,
    "photo": true,
    "day": "12/19 21:01",
-   "channels": []
-  },
-  {
-   "id": "c44699cb5e",
-   "name": "농심 육사김사 세트 24개",
-   "price": 22220,
-   "label": "",
-   "was": null,
-   "mall": "카카오톡딜",
-   "url": "https://store.kakao.com/nongshim/products/541111149",
-   "button": "카카오톡딜에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/19 20:36",
-   "channels": [
-    "fb"
-   ]
-  },
-  {
-   "id": "c7812d7ab1",
-   "name": "제주 삼다수 2L 12입",
-   "price": 12200,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://m.brand.naver.com/kwangdong/products/5682788841",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/19 20:04",
    "channels": []
   }
  ]
