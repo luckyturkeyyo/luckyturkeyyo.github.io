@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-26T11:03:16+09:00",
+ "updated": "2026-12-26T11:10:16+09:00",
  "items": [
+  {
+   "id": "8fa7470ead",
+   "name": "구디푸디 [체험특가] 타공판 책상 정리함 미니서랍 다용도수납함 MD PICK 타공판에 개별칸까지 있어 다용도로 쓸수 있는 수납함",
+   "price": 18880,
+   "label": "",
+   "was": null,
+   "mall": "GS샵",
+   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1066793328",
+   "button": "GS샵에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 11:10",
+   "channels": []
+  },
   {
    "id": "ae15d4f6c5",
    "name": "듀얼 손난로",
@@ -1512,7 +1527,6 @@
    "photo": true,
    "day": "12/21 21:28",
    "channels": [
-    "ig",
     "tt"
    ]
   },
