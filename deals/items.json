@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-26T16:04:16+09:00",
+ "updated": "2026-12-26T16:13:53+09:00",
  "items": [
+  {
+   "id": "fc764ac60c",
+   "name": "코카콜라 제로 제로 무라벨, 370ml, 18개",
+   "price": 13860,
+   "label": "",
+   "was": 20900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jM3S3HxTwa",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 16:13",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "ae15d4f6c5",
    "name": "듀얼 손난로",
@@ -2140,7 +2159,6 @@
    "photo": true,
    "day": "12/20 12:30",
    "channels": [
-    "blog",
     "ig",
     "tt",
     "yt"
