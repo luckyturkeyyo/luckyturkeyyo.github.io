@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-26T22:35:17+09:00",
+ "updated": "2026-12-26T22:36:21+09:00",
  "items": [
+  {
+   "id": "4f087ca0a6",
+   "name": "알래스카 저데니아 후드 덕다운 숏패딩",
+   "price": 169000,
+   "label": "",
+   "was": null,
+   "mall": "굿웨어몰",
+   "url": "https://www.goodwearmall.com/product/PAG4JP1852KBR/detail",
+   "button": "굿웨어몰에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 22:36",
+   "channels": [
+    "yt"
+   ]
+  },
   {
    "id": "b3f2b40bd9",
    "name": "통증완화 사임당 자석패치 2박스",
