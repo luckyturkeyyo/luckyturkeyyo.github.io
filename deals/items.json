@@ -1,17 +1,32 @@
 {
- "updated": "2026-12-26T22:34:48+09:00",
+ "updated": "2026-12-26T22:35:17+09:00",
  "items": [
+  {
+   "id": "b3f2b40bd9",
+   "name": "통증완화 사임당 자석패치 2박스",
+   "price": 9410,
+   "label": "쿠폰가",
+   "was": null,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2723813493",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 22:35",
+   "channels": []
+  },
   {
    "id": "dc70ee459c",
    "name": "구디푸디 [체험특가] 스텐304 싱크대 거름망 음식물 배수구망 + 커버 세트",
-   "price": 12560,
+   "price": 9440,
    "label": "",
    "was": null,
    "mall": "GS샵",
    "url": "https://m.gsshop.com/prd/prd.gs?prdid=1065754688",
    "button": "GS샵에서 보기",
    "program": "seller",
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/26 22:34",
    "channels": []
@@ -257,21 +272,6 @@
     "ig",
     "yt"
    ]
-  },
-  {
-   "id": "b3f2b40bd9",
-   "name": "통증완화 사임당 자석패치 2박스",
-   "price": 9410,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2723813493",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "photo": true,
-   "day": "12/26 00:36",
-   "channels": []
   },
   {
    "id": "7e894ab4de",
