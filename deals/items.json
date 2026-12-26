@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:45:03+09:00",
+ "updated": "2026-12-26T13:12:04+09:00",
  "items": [
   {
    "id": "fc70677223",
@@ -2195,6 +2195,21 @@
    "channels": []
   },
   {
+   "id": "8d2756bdd7",
+   "name": "센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개",
+   "price": 11360,
+   "label": "",
+   "was": 25900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jA8scz7o9k",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "changed": false,
+   "photo": true,
+   "day": "12/19 23:40",
+   "channels": []
+  },
+  {
    "id": "517dd1db31",
    "name": "던킨 커피캡슐 100개",
    "price": 31120,
@@ -2346,40 +2361,6 @@
     "ig",
     "tt",
     "yt"
-   ]
-  },
-  {
-   "id": "4b8a582d17",
-   "name": "도루코 페이스 마일드 휘핑폼 250ml",
-   "price": 1490,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/6159036545?itemId=27878060021&vendorItemId=94837145189",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/19 13:04",
-   "channels": [
-    "ig"
-   ]
-  },
-  {
-   "id": "8d2756bdd7",
-   "name": "센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개",
-   "price": 11360,
-   "label": "",
-   "was": 25900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jA8scz7o9k",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "changed": false,
-   "photo": true,
-   "day": "12/19 12:45",
-   "channels": [
-    "blog"
    ]
   }
  ]
