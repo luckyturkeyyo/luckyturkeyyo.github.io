@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:00:38+09:00",
+ "updated": "2026-12-26T14:01:37+09:00",
  "items": [
   {
    "id": "8fa7470ead",
@@ -11,10 +11,12 @@
    "url": "https://m.gsshop.com/prd/prd.gs?prdid=1066793328",
    "button": "GS샵에서 보기",
    "program": "seller",
-   "changed": true,
+   "changed": false,
    "photo": true,
-   "day": "12/26 14:00",
-   "channels": []
+   "day": "12/26 14:01",
+   "channels": [
+    "yt"
+   ]
   },
   {
    "id": "eddd4cf573",
@@ -2378,8 +2380,7 @@
    "day": "12/19 15:30",
    "channels": [
     "ig",
-    "tt",
-    "yt"
+    "tt"
    ]
   }
  ]
