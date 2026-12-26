@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-26T18:33:06+09:00",
+ "updated": "2026-12-26T18:37:19+09:00",
  "items": [
+  {
+   "id": "cd524ab585",
+   "name": "구디푸디 [체험특가] 1P+1P 다용도 틈새 청소솔 창틀 청소 틈새브러쉬",
+   "price": 5520,
+   "label": "",
+   "was": null,
+   "mall": "GS샵",
+   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1066709878",
+   "button": "GS샵에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 18:36",
+   "channels": [
+    "fb",
+    "ig",
+    "yt"
+   ]
+  },
   {
    "id": "8fa7470ead",
    "name": "구디푸디 [체험특가] 타공판 책상 정리함 미니서랍 다용도수납함 MD PICK 타공판에 개별칸까지 있어 다용도로 쓸수 있는 수납함",
@@ -18,24 +37,6 @@
     "fb",
     "ig",
     "tt",
-    "yt"
-   ]
-  },
-  {
-   "id": "cd524ab585",
-   "name": "구디푸디 [체험특가] 1P+1P 다용도 틈새 청소솔 창틀 청소 틈새브러쉬",
-   "price": 5520,
-   "label": "",
-   "was": null,
-   "mall": "GS샵",
-   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1066709878",
-   "button": "GS샵에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/26 18:04",
-   "channels": [
-    "ig",
     "yt"
    ]
   },
@@ -2394,7 +2395,6 @@
    "photo": true,
    "day": "12/19 19:30",
    "channels": [
-    "fb",
     "tt"
    ]
   }
