@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-26T21:01:18+09:00",
+ "updated": "2026-12-26T21:01:35+09:00",
  "items": [
+  {
+   "id": "f5e04c49da",
+   "name": "농협안심한우 1++ 꽃등심 800g",
+   "price": 72900,
+   "label": "",
+   "was": null,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2707100504",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 21:01",
+   "channels": []
+  },
   {
    "id": "853a194485",
    "name": "고성능 알카라인 건전지 48알",
@@ -265,21 +280,6 @@
    "url": "https://brand.naver.com/dailyone/products/13364325539",
    "button": "네이버에서 보기",
    "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/26 00:35",
-   "channels": []
-  },
-  {
-   "id": "f5e04c49da",
-   "name": "농협안심한우 1++ 꽃등심 800g",
-   "price": 72900,
-   "label": "",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2707100504",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
    "changed": false,
    "photo": true,
    "day": "12/26 00:35",
