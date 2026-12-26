@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-26T09:45:02+09:00",
+ "updated": "2026-12-26T11:03:16+09:00",
  "items": [
+  {
+   "id": "ae15d4f6c5",
+   "name": "듀얼 손난로",
+   "price": 10000,
+   "label": "",
+   "was": 32000,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/nuart/products/12633191035",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 11:03",
+   "channels": []
+  },
   {
    "id": "7d6366296a",
    "name": "마이핫 주머니난로 90g 40개",
@@ -102,14 +117,14 @@
   {
    "id": "0970e844f8",
    "name": "(역대가) 샤오미 Xiaomi 레드미 스마트워치 6 (103...",
-   "price": 125900,
+   "price": 127840,
    "label": "",
    "was": null,
    "mall": "쿠팡",
    "url": "https://www.coupang.com/vp/products/9616110980?itemId=28712578960&vendorItemId=95653309497",
    "button": "쿠팡에서 보기",
    "program": "seller",
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/26 00:33",
    "channels": []
@@ -1498,8 +1513,7 @@
    "day": "12/21 21:28",
    "channels": [
     "ig",
-    "tt",
-    "yt"
+    "tt"
    ]
   },
   {
@@ -2316,36 +2330,6 @@
     "blog",
     "threads"
    ]
-  },
-  {
-   "id": "ef03bdc1da",
-   "name": "도브 뷰티너리싱 바디워시 1L + 릴랙싱시어버...",
-   "price": 13900,
-   "label": "",
-   "was": 29800,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/unilever/products/13810130544",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/19 11:01",
-   "channels": []
-  },
-  {
-   "id": "1101113f40",
-   "name": "무탠다드 오버사이즈 스웨트셔츠",
-   "price": 11890,
-   "label": "",
-   "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/2705749",
-   "button": "무신사에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/19 11:00",
-   "channels": []
   }
  ]
 }
