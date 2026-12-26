@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:16:21+09:00",
+ "updated": "2026-12-26T11:37:18+09:00",
  "items": [
   {
    "id": "fc70677223",
@@ -13,8 +13,9 @@
    "program": "seller",
    "changed": false,
    "photo": true,
-   "day": "12/26 11:16",
+   "day": "12/26 11:36",
    "channels": [
+    "fb",
     "yt"
    ]
   },
