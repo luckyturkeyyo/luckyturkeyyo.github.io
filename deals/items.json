@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-26T12:13:59+09:00",
+ "updated": "2026-12-26T12:31:46+09:00",
  "items": [
+  {
+   "id": "fc70677223",
+   "name": "[리본제이]무디타 마그넷 스테인리스 슬라이서 멀티 만능채칼 / 채칼 6종 안전커버 채칼보관함 포함",
+   "price": 19400,
+   "label": "",
+   "was": null,
+   "mall": "GS샵",
+   "url": "https://m.gsshop.com/prd/prd.gs?prdid=67962249",
+   "button": "GS샵에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 12:31",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
   {
    "id": "d0b6b12c4d",
    "name": "브라운 프리미엄 옐로우 도톰한 아기 물티슈 캡형, 73g, 72매, 10개",
@@ -18,25 +38,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "id": "fc70677223",
-   "name": "[리본제이]무디타 마그넷 스테인리스 슬라이서 멀티 만능채칼 / 채칼 6종 안전커버 채칼보관함 포함",
-   "price": 19400,
-   "label": "",
-   "was": null,
-   "mall": "GS샵",
-   "url": "https://m.gsshop.com/prd/prd.gs?prdid=67962249",
-   "button": "GS샵에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/26 12:04",
-   "channels": [
-    "fb",
-    "ig",
-    "yt"
    ]
   },
   {
@@ -2258,8 +2259,7 @@
    "photo": true,
    "day": "12/19 20:36",
    "channels": [
-    "fb",
-    "tt"
+    "fb"
    ]
   },
   {
