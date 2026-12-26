@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:12:18+09:00",
+ "updated": "2026-12-26T15:14:18+09:00",
  "items": [
   {
    "id": "8fa7470ead",
@@ -315,9 +315,9 @@
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/7544122968?itemId=19838912278&vendorItemId=86940491531",
+   "url": "https://link.coupang.com/a/jM3YlrbtDg",
    "button": "쿠팡에서 보기",
-   "program": "seller",
+   "program": "coupang",
    "changed": false,
    "photo": true,
    "day": "12/25 21:05",
@@ -678,9 +678,9 @@
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/8290454136?itemId=19933239221&vendorItemId=85703971832",
+   "url": "https://link.coupang.com/a/jM3Z0mIZ40",
    "button": "쿠팡에서 보기",
-   "program": "seller",
+   "program": "coupang",
    "changed": false,
    "photo": true,
    "day": "12/24 17:30",
