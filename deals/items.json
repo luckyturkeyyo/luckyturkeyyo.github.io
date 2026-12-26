@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:13:43+09:00",
+ "updated": "2026-12-26T19:45:02+09:00",
  "items": [
   {
    "id": "08bff058dc",
@@ -2399,23 +2399,6 @@
    "photo": true,
    "day": "12/19 20:04",
    "channels": []
-  },
-  {
-   "id": "d7645a7b2d",
-   "name": "미담채 국내산 총각김치 4kg",
-   "price": 14900,
-   "label": "",
-   "was": null,
-   "mall": "카카오톡딜",
-   "url": "https://store.kakao.com/greenbean/products/205558049",
-   "button": "카카오톡딜에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/19 19:30",
-   "channels": [
-    "tt"
-   ]
   }
  ]
 }
