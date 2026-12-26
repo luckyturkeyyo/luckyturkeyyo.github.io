@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:01:37+09:00",
+ "updated": "2026-12-26T14:05:13+09:00",
  "items": [
   {
    "id": "8fa7470ead",
@@ -13,8 +13,9 @@
    "program": "seller",
    "changed": false,
    "photo": true,
-   "day": "12/26 14:01",
+   "day": "12/26 14:04",
    "channels": [
+    "ig",
     "yt"
    ]
   },
@@ -1916,12 +1917,9 @@
    "photo": true,
    "day": "12/20 21:32",
    "channels": [
-    "blog",
     "fb",
     "ig",
-    "threads",
     "tt",
-    "x",
     "yt"
    ]
   },
