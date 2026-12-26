@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-26T15:14:18+09:00",
+ "updated": "2026-12-26T15:32:36+09:00",
  "items": [
+  {
+   "id": "ae15d4f6c5",
+   "name": "듀얼 손난로",
+   "price": 10000,
+   "label": "",
+   "was": 32000,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/nuart/products/12633191035",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 15:32",
+   "channels": []
+  },
   {
    "id": "8fa7470ead",
    "name": "구디푸디 [체험특가] 타공판 책상 정리함 미니서랍 다용도수납함 MD PICK 타공판에 개별칸까지 있어 다용도로 쓸수 있는 수납함",
@@ -77,21 +92,6 @@
     "threads",
     "x"
    ]
-  },
-  {
-   "id": "ae15d4f6c5",
-   "name": "듀얼 손난로",
-   "price": 10000,
-   "label": "",
-   "was": 32000,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/nuart/products/12633191035",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/26 11:03",
-   "channels": []
   },
   {
    "id": "7d6366296a",
@@ -2360,23 +2360,6 @@
    "day": "12/19 15:34",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "id": "8b53e8667e",
-   "name": "나랑드사이다 제로 그린애플, 245ml, 30개 (10,...",
-   "price": 10580,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/7460519780?itemId=19328871278&vendorItemId=84216260720",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/19 15:30",
-   "channels": [
-    "tt"
    ]
   }
  ]
