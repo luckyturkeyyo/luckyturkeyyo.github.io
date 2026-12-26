@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:01:33+09:00",
+ "updated": "2026-12-26T18:05:11+09:00",
  "items": [
   {
    "id": "cd524ab585",
@@ -13,8 +13,9 @@
    "program": "seller",
    "changed": false,
    "photo": true,
-   "day": "12/26 18:01",
+   "day": "12/26 18:04",
    "channels": [
+    "ig",
     "yt"
    ]
   },
