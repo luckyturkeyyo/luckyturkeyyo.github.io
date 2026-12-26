@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-26T22:36:40+09:00",
+ "updated": "2026-12-26T22:37:25+09:00",
  "items": [
+  {
+   "id": "2bace962d2",
+   "name": "국내산 무가 들어간 대한떡볶이 1팩",
+   "price": 1990,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2567880122",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/26 22:36",
+   "channels": [
+    "fb",
+    "ig",
+    "threads",
+    "tt",
+    "x",
+    "yt"
+   ]
+  },
   {
    "id": "4f087ca0a6",
    "name": "알래스카 저데니아 후드 덕다운 숏패딩",
@@ -47,27 +69,6 @@
    "photo": true,
    "day": "12/26 22:34",
    "channels": []
-  },
-  {
-   "id": "2bace962d2",
-   "name": "국내산 무가 들어간 대한떡볶이 1팩",
-   "price": 1990,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2567880122",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "photo": true,
-   "day": "12/26 21:36",
-   "channels": [
-    "fb",
-    "ig",
-    "threads",
-    "x",
-    "yt"
-   ]
   },
   {
    "id": "f5e04c49da",
