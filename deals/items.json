@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:12:18+09:00",
+ "updated": "2026-12-26T21:37:53+09:00",
  "items": [
   {
    "id": "2bace962d2",
@@ -13,8 +13,9 @@
    "program": "affiliate",
    "changed": false,
    "photo": true,
-   "day": "12/26 21:05",
+   "day": "12/26 21:36",
    "channels": [
+    "fb",
     "ig",
     "threads",
     "x",
@@ -2350,23 +2351,6 @@
    "day": "12/19 22:32",
    "channels": [
     "x"
-   ]
-  },
-  {
-   "id": "a685a6227c",
-   "name": "하루견과 블렌드 하루견과 요거트 30봉+30봉 외",
-   "price": 29520,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2808713230",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "photo": true,
-   "day": "12/19 21:29",
-   "channels": [
-    "tt"
    ]
   }
  ]
