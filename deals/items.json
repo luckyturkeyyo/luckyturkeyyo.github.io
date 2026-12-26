@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:32:36+09:00",
+ "updated": "2026-12-26T15:36:30+09:00",
  "items": [
   {
    "id": "ae15d4f6c5",
@@ -13,8 +13,10 @@
    "program": "seller",
    "changed": false,
    "photo": true,
-   "day": "12/26 15:32",
-   "channels": []
+   "day": "12/26 15:36",
+   "channels": [
+    "yt"
+   ]
   },
   {
    "id": "8fa7470ead",
@@ -1273,6 +1275,21 @@
    ]
   },
   {
+   "id": "6f0ef17b15",
+   "name": "세이코 스피릿 scxp023 난민용 드레시...",
+   "price": 100870,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/8597269839?itemId=24928441685&vendorItemId=91934638240",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/22 13:04",
+   "channels": []
+  },
+  {
    "id": "e694f3da26",
    "name": "허글리 새부리형 KF94 마스크 50매",
    "price": 3400,
@@ -2344,23 +2361,6 @@
    "photo": true,
    "day": "12/19 18:01",
    "channels": []
-  },
-  {
-   "id": "6f0ef17b15",
-   "name": "세이코 스피릿 scxp023 난민용 드레시...",
-   "price": 100870,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/8597269839?itemId=24928441685&vendorItemId=91934638240",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/19 15:34",
-   "channels": [
-    "yt"
-   ]
   }
  ]
 }
