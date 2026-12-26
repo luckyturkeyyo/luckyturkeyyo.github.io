@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:00:36+09:00",
+ "updated": "2026-12-26T18:01:33+09:00",
  "items": [
   {
    "id": "cd524ab585",
@@ -11,10 +11,12 @@
    "url": "https://m.gsshop.com/prd/prd.gs?prdid=1066709878",
    "button": "GS샵에서 보기",
    "program": "seller",
-   "changed": true,
+   "changed": false,
    "photo": true,
-   "day": "12/26 18:00",
-   "channels": []
+   "day": "12/26 18:01",
+   "channels": [
+    "yt"
+   ]
   },
   {
    "id": "2bace962d2",
@@ -2395,21 +2397,6 @@
     "tt",
     "yt"
    ]
-  },
-  {
-   "id": "b8d88302a2",
-   "name": "삼양1963 우지파개장 큰컵 12입",
-   "price": 17800,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/syfoodshop/products/13517648331",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/19 18:01",
-   "channels": []
   }
  ]
 }
