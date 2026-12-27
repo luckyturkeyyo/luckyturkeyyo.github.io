@@ -1,7 +1,9 @@
 {
- "updated": "2026-12-27T16:17:04+09:00",
+ "updated": "2026-12-27T16:37:23+09:00",
  "items": [
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 181,
    "id": "f6abc4ac44",
    "name": "케라시스 클린노트 퓨어코튼 바디로션 500ml 2개+바디워시 180ml 2개 증정",
    "price": 12900,
@@ -13,15 +15,18 @@
    "program": "affiliate",
    "changed": false,
    "photo": true,
-   "day": "12/27 16:15",
+   "day": "12/27 16:36",
    "channels": [
     "blog",
+    "fb",
     "threads",
     "x",
     "yt"
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 150,
    "id": "aa9e83f55c",
    "name": "바라던 감자탕용 살 많은 돼지 목뼈 1kg 2팩",
    "price": 10740,
@@ -37,6 +42,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "a39d434e64",
    "name": "데일리원 칼마디 영양제 30정",
    "price": 3900,
@@ -52,6 +59,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "3aae9f788e",
    "name": "라인바싸 탄산수 500ml X 40개 네멤 (12,060원)...",
    "price": 14900,
@@ -67,6 +76,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "1b6939403f",
    "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
    "price": 35900,
@@ -82,6 +93,8 @@
    "channels": []
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 894,
    "id": "fb84bf23de",
    "name": "레이저 바이퍼 V3 Pro 블랙",
    "price": 149000,
@@ -97,6 +110,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "962353c066",
    "name": "푸마 클럽 2 에라 화이트/블랙",
    "price": 55990,
@@ -112,6 +127,8 @@
    "channels": []
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 513,
    "id": "fdbfbe8404",
    "name": "2장세트 남자 기모 트레이닝바지 가을 겨울 츄리닝바지 스트레이트 일자 팬츠 남녀공용 Tanlz-609",
    "price": 17090,
@@ -131,6 +148,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 957,
    "id": "8b25a0ee85",
    "name": "네파 남녀 스탠넥 경량 다운자켓",
    "price": 68340,
@@ -149,6 +168,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "4f087ca0a6",
    "name": "알래스카 저데니아 후드 덕다운 숏패딩",
    "price": 169000,
@@ -168,6 +189,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "b4be15ef51",
    "name": "스케쳐스 남성 맥스쿠셔닝 엔데버 슬립인스",
    "price": 111000,
@@ -185,6 +208,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "1101113f40",
    "name": "무탠다드 오버사이즈 스웨트셔츠",
    "price": 11890,
@@ -200,6 +225,8 @@
    "channels": []
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 75,
    "id": "d9aa7c730e",
    "name": "써메이션 파워드라이븐 PPS/PD 45W 충전기 2개입 C타입",
    "price": 12510,
@@ -215,6 +242,8 @@
    "channels": []
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 534,
    "id": "bdc1e4e0b6",
    "name": "웅진 누룽지차 500ml 24입+결명자차 500ml 24입...",
    "price": 38160,
@@ -233,6 +262,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 367,
    "id": "b621f37777",
    "name": "키친아트 인덕션 겸용 후라이팬 1+1 (22,550원)...",
    "price": 26200,
@@ -255,6 +286,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 679,
    "id": "d3161d82b4",
    "name": "닌텐도 스위치 포켓몬스터 레전드 ZA 특전미포함",
    "price": 48500,
@@ -274,6 +307,8 @@
    ]
   },
   {
+   "commission_pct": 1.26,
+   "estimated_commission_krw": 944,
    "id": "70ebbc2719",
    "name": "한일 전자식 가정용 컨벡션 히터",
    "price": 74900,
@@ -295,6 +330,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 552,
    "id": "cec3ea1fb4",
    "name": "한일라이프 자석양문형 방수코팅 방풍비닐 엠보싱 방한 방풍막 크림베이지, 1개",
    "price": 18400,
@@ -310,6 +347,8 @@
    "channels": []
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 594,
    "id": "6063c45f15",
    "name": "2장세트 남자 기모 트레이닝바지 가을 겨울 츄리닝바지 스트레이트 일자 팬츠 남녀공용 Tanlz-609",
    "price": 19800,
@@ -325,6 +364,8 @@
    "channels": []
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 56,
    "id": "b3f2b40bd9",
    "name": "통증완화 사임당 자석패치 2박스",
    "price": 9410,
@@ -340,6 +381,8 @@
    "channels": []
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 437,
    "id": "f5e04c49da",
    "name": "농협안심한우 1++ 꽃등심 800g",
    "price": 72900,
@@ -355,6 +398,8 @@
    "channels": []
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 323,
    "id": "b427fcd46f",
    "name": "오리온 무뚝뚝감자칩 60g 10개 + 통크 45g 10개",
    "price": 23040,
@@ -373,6 +418,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 28,
    "id": "2bace962d2",
    "name": "국내산 무가 들어간 대한떡볶이 1팩",
    "price": 1990,
@@ -395,6 +442,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "dc70ee459c",
    "name": "구디푸디 [체험특가] 스텐304 싱크대 거름망 음식물 배수구망 + 커버 세트",
    "price": 9440,
@@ -410,6 +459,8 @@
    "channels": []
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 81,
    "id": "853a194485",
    "name": "고성능 알카라인 건전지 48알",
    "price": 13510,
@@ -425,6 +476,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "cd524ab585",
    "name": "구디푸디 [체험특가] 1P+1P 다용도 틈새 청소솔 창틀 청소 틈새브러쉬",
    "price": 5520,
@@ -445,6 +498,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 386,
    "id": "08bff058dc",
    "name": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필, 2.3L, 1개",
    "price": 12850,
@@ -464,6 +519,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "8fa7470ead",
    "name": "구디푸디 [체험특가] 타공판 책상 정리함 미니서랍 다용도수납함 MD PICK 타공판에 개별칸까지 있어 다용도로 쓸수 있는 수납함",
    "price": 7920,
@@ -484,6 +541,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 416,
    "id": "fc764ac60c",
    "name": "코카콜라 제로 제로 무라벨, 370ml, 18개",
    "price": 13860,
@@ -503,6 +562,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "ae15d4f6c5",
    "name": "듀얼 손난로",
    "price": 10000,
@@ -520,6 +581,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 249,
    "id": "eddd4cf573",
    "name": "밀키스 제로 250ml 30캔",
    "price": 17800,
@@ -539,6 +602,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "fc70677223",
    "name": "[리본제이]무디타 마그넷 스테인리스 슬라이서 멀티 만능채칼 / 채칼 6종 안전커버 채칼보관함 포함",
    "price": 19400,
@@ -559,6 +624,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 567,
    "id": "d0b6b12c4d",
    "name": "브라운 프리미엄 옐로우 도톰한 아기 물티슈 캡형, 73g, 72매, 10개",
    "price": 18900,
@@ -578,6 +645,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 171,
    "id": "7d6366296a",
    "name": "마이핫 주머니난로 90g 40개",
    "price": 12190,
@@ -597,6 +666,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 23940,
    "id": "426063ebca",
    "name": "후지필름 X-S20 미러리스 카메라 body (1,710,0...",
    "price": 1710000,
@@ -616,6 +687,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "7e894ab4de",
    "name": "펩시 제로슈거 라임향 355ml*24개+펩시 제로슈거 라임향 제로카페인 355ml*24개",
    "price": 37900,
@@ -631,6 +704,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "0970e844f8",
    "name": "(역대가) 샤오미 Xiaomi 레드미 스마트워치 6 (103...",
    "price": 127840,
@@ -646,6 +721,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "0f25ef8b4e",
    "name": "빈츠 204g, 1개(24봉지)",
    "price": 3290,
@@ -661,6 +738,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "91ebcf6672",
    "name": "크리오 퍼펙션 초극세모 30개",
    "price": 12900,
@@ -678,6 +757,8 @@
    ]
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 107,
    "id": "2d174b5bd1",
    "name": "폴햄 사방스판 히든밴딩 청바지",
    "price": 17910,
@@ -695,6 +776,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 194,
    "id": "ef4c9f45f2",
    "name": "남여 양모타이즈 3장",
    "price": 13860,
@@ -715,6 +798,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 396,
    "id": "0447bcc055",
    "name": "충성 포켓용 핫팩 대형 160g, 30개",
    "price": 13200,
@@ -733,6 +818,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "02fe7d13a7",
    "name": "샤오미 미지아 s500 3헤드 전기면도기 (26,390원) ...",
    "price": 25200,
@@ -751,6 +838,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 417,
    "id": "26447de014",
    "name": "1+1 남녀 기모바지 와이드팬츠 스웻팬츠 트레이닝",
    "price": 29820,
@@ -771,6 +860,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 480,
    "id": "d79c152670",
    "name": "오랄비 크로스액션 탁월한 세정력 칫솔, 6개입, 2개",
    "price": 15990,
@@ -790,6 +881,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 2985,
    "id": "5298022b35",
    "name": "노스페이스 무브 라이트 EX 하이브리드 다운 코트 NC1DS52A BLK",
    "price": 213190,
@@ -808,6 +901,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 679,
    "id": "57746e3ce0",
    "name": "동원 덴마크 아기치즈 3종 1단계/2단계/고칼슘 17g 90매",
    "price": 48510,
@@ -828,6 +923,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 201,
    "id": "8df12d9e09",
    "name": "데니그리스 유기농 사과식초, 500ml, 2개",
    "price": 6700,
@@ -847,6 +944,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 366,
    "id": "4f2a73837b",
    "name": "락앤락 비스프리 모듈러 플러스 6종 세트",
    "price": 26170,
@@ -866,6 +965,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "9dc4c7ca47",
    "name": "블랙야크 퀄팅 하이넥 구스다운 자켓",
    "price": 65860,
@@ -886,6 +987,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 236,
    "id": "2865b6d3d3",
    "name": "액츠 퍼펙트 실내건조 액상세제 일반용, 2.7L, 1개",
    "price": 7850,
@@ -905,6 +1008,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "7302a878a1",
    "name": "필립스 5000 시리즈 전기면도기 딥블랙 S5898/33",
    "price": 129000,
@@ -923,6 +1028,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 192,
    "id": "96f86a8ef1",
    "name": "스파오 릴랙스핏 셔츠",
    "price": 13740,
@@ -946,6 +1053,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 510,
    "id": "090c7d7897",
    "name": "농협안심한우 숙성등심 1등급 구이용 (냉장), 200g, 1개",
    "price": 16990,
@@ -965,6 +1074,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "c06ac8d361",
    "name": "물걸레청소포 대형 청소 먼지 물티슈 4팩+밀대 ...",
    "price": 10900,
@@ -985,6 +1096,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 288,
    "id": "323aee6e35",
    "name": "곰곰 아메리카노 헤이즐넛, 100개입, 1개, 1g",
    "price": 9590,
@@ -1004,6 +1117,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "aa3cf0d882",
    "name": "계란말이팬 세트",
    "price": 42750,
@@ -1023,6 +1138,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "aa8142446c",
    "name": "몽쉘 생크림 케이크 카카오, 408g, 1개 (3,600원)...",
    "price": 3600,
@@ -1042,6 +1159,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 1964,
    "id": "87e17821d3",
    "name": "2026년형 NICESUN 고온 스팀청소기 1300W 7in1 멀티 스팀클리너 바닥 욕실 주방 살균 청소, 화이트, STM200",
    "price": 65450,
@@ -1061,6 +1180,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "8d649c40b0",
    "name": "미드렝스 다운자켓",
    "price": 84100,
@@ -1081,6 +1202,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 980,
    "id": "b94b7a9a6c",
    "name": "아워홈 온더고 10팩+김치800g",
    "price": 70000,
@@ -1100,6 +1223,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 382,
    "id": "36c1a074ea",
    "name": "마른파이브 여성용 히트터치 기모 발열내의 세트",
    "price": 12740,
@@ -1119,6 +1244,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 202,
    "id": "fa375fed31",
    "name": "데자와 로얄밀크티 500ml 24펫 소비기한 임박",
    "price": 14400,
@@ -1141,6 +1268,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 140,
    "id": "cfbf946f0d",
    "name": "포카칩 오리온 황치즈, 60g, 3개",
    "price": 4660,
@@ -1158,6 +1287,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 558,
    "id": "1f85b17e40",
    "name": "네파 남녀공용 컴포워크 패딩 슬립온 방한화 7MG7685",
    "price": 39870,
@@ -1175,6 +1306,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "47750a4268",
    "name": "에르고휴먼 [프리오더] H1 센트럴 블랙 (61...",
    "price": 612000,
@@ -1195,6 +1328,8 @@
    ]
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 248,
    "id": "c4e2aa27e8",
    "name": "휠라 웨이비 맥스 운동화",
    "price": 41330,
@@ -1210,6 +1345,8 @@
    "channels": []
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 1176,
    "id": "009b5a8cc4",
    "name": "메이지 가르보 알알이 으깬 딸기 파우치, 58g, 1...",
    "price": 39200,
@@ -1228,6 +1365,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 211,
    "id": "11bb28a995",
    "name": "100% 국내산 염통꼬치 800g (40개입)+꼬치소스 33...",
    "price": 15040,
@@ -1246,6 +1385,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "4270804fec",
    "name": "스포츠리서치 1040mg 오메가-3 피쉬 오일 트리플 ...",
    "price": 90160,
@@ -1265,6 +1406,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 180,
    "id": "b41742b7bb",
    "name": "도루코 마일드 대용량 쉐이빙폼 250ML 3개+증정",
    "price": 12890,
@@ -1284,6 +1427,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 251,
    "id": "a7ad1a803f",
    "name": "마이쮸 포도 44g 15개",
    "price": 8360,
@@ -1303,6 +1448,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "dc87afb0e3",
    "name": "구글플레이 기프트 코드 10만",
    "price": 92000,
@@ -1318,6 +1465,8 @@
    "channels": []
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 414,
    "id": "95b4eb5b48",
    "name": "마장동 투뿔 1++등급 국내산 한우 갈비살 400g ...",
    "price": 29600,
@@ -1337,6 +1486,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "7aab7df955",
    "name": "파워에이드 마운틴블라스트 무라벨 355ml 20개 (12,...",
    "price": 16650,
@@ -1354,6 +1505,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 672,
    "id": "bedd01db35",
    "name": "아워홈 온더고 10팩 세트 골라담기",
    "price": 48000,
@@ -1372,6 +1525,8 @@
    ]
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 77,
    "id": "dcbcc1cd26",
    "name": "아이깨끗해 핸드워시 본품 용기 490ml 본품 용...",
    "price": 12900,
@@ -1387,6 +1542,8 @@
    "channels": []
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 237,
    "id": "32db22f690",
    "name": "유한락스 멀티액션 레귤러, 1.8L, 2개",
    "price": 7900,
@@ -1406,6 +1563,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 564,
    "id": "68fa97f917",
    "name": "페레로로쉐 바 초콜릿 90g 6개+3개 골라담기",
    "price": 40260,
@@ -1424,6 +1583,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "5f61e34760",
    "name": "[역대가 가까움] 칼자이스 렌즈 와이프 클리너 2...",
    "price": 13550,
@@ -1441,6 +1602,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "c581bfe654",
    "name": "비타500 이온킥 제로 이온음료 240ml 30개 (11,59...",
    "price": 15190,
@@ -1460,6 +1623,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "0cd9a175b0",
    "name": "국내산 한돈 목살 1kg",
    "price": 19900,
@@ -1477,6 +1642,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "46370a24ec",
    "name": "크리오 덴티메이트 시즌2 초극세모 칫솔 30개입...",
    "price": 12900,
@@ -1497,6 +1664,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 974,
    "id": "2f74a37e69",
    "name": "휴고 보스 로고 버진 울 니트 스카프",
    "price": 69560,
@@ -1514,6 +1683,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 595,
    "id": "612aab327c",
    "name": "빕스 온가족 홈파티 세트",
    "price": 42530,
@@ -1536,6 +1707,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 441,
    "id": "fdee3b722a",
    "name": "투데이넛 너트한줌 요거트 견과세트 600g, 1세트",
    "price": 14710,
@@ -1555,6 +1728,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "2084ebc2ec",
    "name": "페레로 로쉐 콜렉션 T24",
    "price": 24900,
@@ -1572,6 +1747,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "785ab99b10",
    "name": "TCL 27C2A QD-MiniLED 게이밍 모니터",
    "price": 466570,
@@ -1590,6 +1767,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 1792,
    "id": "b1d7c8f8b0",
    "name": "컬롬비아 인터체인지 3IN1 방수 자켓 WE6198 127,300원/무료",
    "price": 127970,
@@ -1609,6 +1788,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "6f0ef17b15",
    "name": "세이코 스피릿 scxp023 난민용 드레시...",
    "price": 100870,
@@ -1624,6 +1805,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "e694f3da26",
    "name": "허글리 새부리형 KF94 마스크 50매",
    "price": 3400,
@@ -1644,6 +1827,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 510,
    "id": "b4bbe4560c",
    "name": "코카콜라 오리지널 무라벨, 370ml, 24개",
    "price": 16990,
@@ -1662,6 +1847,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 672,
    "id": "d4dadf1985",
    "name": "사조 참치 안심따개 100g 24캔 골라담기 (31,01...",
    "price": 48000,
@@ -1681,6 +1868,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "6aff0a762f",
    "name": "천연사이다 제로+천연사이다 제로 망고 250ml X 각30캔",
    "price": 24300,
@@ -1696,6 +1885,8 @@
    "channels": []
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 132,
    "id": "82a5e9ea50",
    "name": "꽉찬족발 국내산 한돈 냉장 족발 2.5kg 2팩",
    "price": 21970,
@@ -1711,6 +1902,8 @@
    "channels": []
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 69,
    "id": "ea796eebb8",
    "name": "옥구촌 한우해장국 530g 4팩",
    "price": 11550,
@@ -1726,6 +1919,8 @@
    "channels": []
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 1083,
    "id": "3aa7039876",
    "name": "아이더 남성 라벨르 캐시미어 미들 코트 다운",
    "price": 180450,
@@ -1741,6 +1936,8 @@
    "channels": []
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 2897,
    "id": "2055d1f6c0",
    "name": "갤럭시탭 S10 라이트 WiFi 128GB (449,000원)...",
    "price": 482790,
@@ -1756,6 +1953,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "cd5a719fe3",
    "name": "동원 딤섬 만두 새우하가우 2봉+부추창펀 2봉+게살샤오롱바오 2봉 총 6봉",
    "price": 25160,
@@ -1771,6 +1970,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "6f20cdb4c5",
    "name": "풀무원 브리지톡 탄산수 500ml 20병 (5,700원) ...",
    "price": 5700,
@@ -1786,6 +1987,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "25b9a344b7",
    "name": "레이즈 더블 크런치 엑스트라 핫페퍼 감자칩 (6,9...",
    "price": 7560,
@@ -1801,6 +2004,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "ab5f305e66",
    "name": "그랜즈레미디 발냄새 제거제 35g",
    "price": 19900,
@@ -1816,6 +2021,8 @@
    "channels": []
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 139,
    "id": "255905319d",
    "name": "도루코 페이스6 스타일 면도기세트",
    "price": 23100,
@@ -1831,6 +2038,8 @@
    "channels": []
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 91,
    "id": "1d87b564bb",
    "name": "AHC 온리포맨 블루 토너 150ml+로션 150ml 2종세트 +증정",
    "price": 15120,
@@ -1846,6 +2055,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "763dd81993",
    "name": "깨끗한나라 순수프리미엄 더클래스 화장지 30m 30롤 x 2팩 + 네이버페이 2천원",
    "price": 28900,
@@ -1861,6 +2072,8 @@
    "channels": []
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 1081,
    "id": "3e541b37fd",
    "name": "테라브레스 후레쉬 브레스 오랄린스 마일드 민트 473ml6통",
    "price": 77220,
@@ -1879,6 +2092,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "a42212e3c9",
    "name": "CX PRO 매직타워 N 자동먼지비움 무선청소기",
    "price": 299000,
@@ -1894,6 +2109,8 @@
    "channels": []
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 237,
    "id": "72a9d6f7df",
    "name": "가그린 어드밴스드 제로750ml 본품 3개+증정 (15,...",
    "price": 16900,
@@ -1912,6 +2129,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 139,
    "id": "71f9a42505",
    "name": "스마일 패치 기모양말 10+10켤레 할인",
    "price": 9920,
@@ -1929,6 +2148,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "6d4640b6e3",
    "name": "(농협출고) 귤로장생 타이벡감귤 4.5kg 로얄과",
    "price": 13900,
@@ -1949,6 +2170,8 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 629,
    "id": "8ec9166c18",
    "name": "나이키 레볼루션 8",
    "price": 44900,
@@ -1967,6 +2190,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 3474,
    "id": "23ab5a0586",
    "name": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량, C2",
    "price": 115800,
@@ -1986,6 +2211,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "232689f6fa",
    "name": "이순실 수리취 이북식 인절미 2팩",
    "price": 15900,
@@ -2006,6 +2233,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "4374a3e94c",
    "name": "숀리 엑스바이크 G9 노바 실내자전거",
    "price": 198000,
@@ -2023,6 +2252,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "b1214efc5e",
    "name": "레이즈 더블 크런치 씨위드 감자칩 60g 6개 (6,9...",
    "price": 7440,
@@ -2041,6 +2272,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 3684,
    "id": "a35924cd86",
    "name": "쿠첸 더 핏 슬림 전기압력밥솥 10인용, CRS-FSWD1040W, WHITE",
    "price": 122800,
@@ -2056,6 +2289,8 @@
    "channels": []
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 3961,
    "id": "295f2351a1",
    "name": "마츠야마 자유여행 3일+5대 관광지 입장권 (268,8...",
    "price": 282940,
@@ -2075,6 +2310,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "489558eed6",
    "name": "필립스 SkinIQ 5000 시리즈 전기면도기 + 증정",
    "price": 146000,
@@ -2095,6 +2332,8 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 460,
    "id": "ed616051cc",
    "name": "보몽드 극세사 뉴쏘울 누빔패드, 오션블루",
    "price": 15330,
@@ -2114,6 +2353,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "a8d059f164",
    "name": "조지루시 가열식 가습기 1.8L EE-MAH20K",
    "price": 178900,
@@ -2129,6 +2370,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "6e773ffa40",
    "name": "카리노재팬 소스야끼소바 생면 2인분 320g, 2개 (3...",
    "price": 8740,
@@ -2144,6 +2387,8 @@
    "channels": []
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 296,
    "id": "f443ef85b8",
    "name": "청국장찌개 450g X 8팩",
    "price": 21130,
@@ -2163,6 +2408,8 @@
    ]
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 10,
    "id": "160e4bd4bb",
    "name": "메가MGC커피 아아, 컵어묵탕 20%",
    "price": 1600,
@@ -2178,6 +2425,8 @@
    "channels": []
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 102,
    "id": "f2343fb728",
    "name": "액체세제 액츠클린젤 겸용세제 3.1L x2개+1개p (...",
    "price": 16920,
@@ -2193,6 +2442,8 @@
    "channels": []
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 277,
    "id": "c7e425db0e",
    "name": "리큐 진한겔 딥클린 트리플 파워 세탁세제 2L...",
    "price": 19800,
@@ -2211,6 +2462,8 @@
    ]
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 2037,
    "id": "3424b62110",
    "name": "리퍼S급) 미닉스 음식물 처리기 더플렌더 MAX 최종",
    "price": 339450,
@@ -2226,6 +2479,8 @@
    "channels": []
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 2695,
    "id": "9269dc4546",
    "name": "아이더 남녀 라트 데크니컬 푸퍼 구스다운",
    "price": 192470,
@@ -2239,11 +2494,12 @@
    "photo": true,
    "day": "12/20 21:32",
    "channels": [
-    "fb",
     "tt"
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "e1e9600261",
    "name": "센소브라이트 오리지널 시린이 브라이트닝 치약, 10...",
    "price": 13660,
@@ -2262,6 +2518,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "4061b9960b",
    "name": "노르딕 내추럴스 얼티메이트 알티지 오메가3 1280...",
    "price": 61900,
@@ -2277,6 +2535,8 @@
    "channels": []
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 2173,
    "id": "2f397b1dc6",
    "name": "지이크 FW 프리미엄이태리원단 네이비 까노니코&마르조또 2종택1",
    "price": 155220,
@@ -2297,6 +2557,8 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "937ec68bbf",
    "name": "사과 시나노골드 꼬마과 2kg",
    "price": 6900,
@@ -2312,6 +2574,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "be63031e94",
    "name": "게스 남성 MBL 세미와이드 데님 NQ3DE102",
    "price": 44000,
@@ -2327,6 +2591,8 @@
    "channels": []
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "aff5ad0a3b",
    "name": "오리온 통크 초코, 45g, 20개",
    "price": 16500,
@@ -2342,6 +2608,8 @@
    "channels": []
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 110,
    "id": "07c1010c6a",
    "name": "하림 닭가슴살 블랙페퍼 100g 10봉 (18,280원) ...",
    "price": 18280,
