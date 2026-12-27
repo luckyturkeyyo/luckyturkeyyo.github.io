@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:45:35+09:00",
+ "updated": "2026-12-27T12:47:38+09:00",
  "items": [
   {
    "id": "d3161d82b4",
@@ -1187,9 +1187,9 @@
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/21010172?itemId=82026111&vendorItemId=3068758502",
+   "url": "https://link.coupang.com/a/jOyqazaozQ",
    "button": "쿠팡에서 보기",
-   "program": "seller",
+   "program": "coupang",
    "changed": false,
    "photo": true,
    "day": "12/23 13:31",
