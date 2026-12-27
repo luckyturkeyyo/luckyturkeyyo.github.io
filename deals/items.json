@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-27T16:05:16+09:00",
+ "updated": "2026-12-27T16:07:22+09:00",
  "items": [
+  {
+   "id": "3aae9f788e",
+   "name": "라인바싸 탄산수 500ml X 40개 네멤 (12,060원)...",
+   "price": 14900,
+   "label": "",
+   "was": 22300,
+   "mall": "네이버",
+   "url": "https://m.brand.naver.com/donga-otsuka/products/6436397699",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/27 16:07",
+   "channels": []
+  },
   {
    "id": "1b6939403f",
    "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
@@ -2091,21 +2106,6 @@
    "mall": "지그재그",
    "url": "https://zigzag.kr/catalog/products/172949494",
    "button": "지그재그에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/21 11:03",
-   "channels": []
-  },
-  {
-   "id": "3aae9f788e",
-   "name": "라인바싸 탄산수 500ml X 40개 네멤 (12,060원)...",
-   "price": 14900,
-   "label": "",
-   "was": 22300,
-   "mall": "네이버",
-   "url": "https://m.brand.naver.com/donga-otsuka/products/6436397699",
-   "button": "네이버에서 보기",
    "program": "seller",
    "changed": false,
    "photo": true,
