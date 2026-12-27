@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-27T11:01:29+09:00",
+ "updated": "2026-12-27T11:03:09+09:00",
  "items": [
+  {
+   "id": "b3f2b40bd9",
+   "name": "통증완화 사임당 자석패치 2박스",
+   "price": 9410,
+   "label": "쿠폰가",
+   "was": null,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2723813493",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/27 11:03",
+   "channels": []
+  },
   {
    "id": "f5e04c49da",
    "name": "농협안심한우 1++ 꽃등심 800g",
@@ -90,21 +105,6 @@
     "x",
     "yt"
    ]
-  },
-  {
-   "id": "b3f2b40bd9",
-   "name": "통증완화 사임당 자석패치 2박스",
-   "price": 9410,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2723813493",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "photo": true,
-   "day": "12/26 22:35",
-   "channels": []
   },
   {
    "id": "dc70ee459c",
