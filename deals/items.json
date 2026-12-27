@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-27T15:44:28+09:00",
+ "updated": "2026-12-27T16:05:16+09:00",
  "items": [
+  {
+   "id": "1b6939403f",
+   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
+   "price": 35900,
+   "label": "",
+   "was": null,
+   "mall": "무신사",
+   "url": "https://www.musinsa.com/products/8061057",
+   "button": "무신사에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/27 16:05",
+   "channels": []
+  },
   {
    "id": "fb84bf23de",
    "name": "레이저 바이퍼 V3 Pro 블랙",
@@ -780,21 +795,6 @@
     "threads",
     "x"
    ]
-  },
-  {
-   "id": "1b6939403f",
-   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
-   "price": 35900,
-   "label": "",
-   "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/8061057",
-   "button": "무신사에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/25 15:41",
-   "channels": []
   },
   {
    "id": "4f2a73837b",
@@ -2224,7 +2224,6 @@
    "day": "12/20 21:32",
    "channels": [
     "fb",
-    "ig",
     "tt"
    ]
   },
