@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:14:48+09:00",
+ "updated": "2026-12-27T12:45:35+09:00",
  "items": [
   {
    "id": "d3161d82b4",
@@ -66,7 +66,7 @@
    "url": "https://link.coupang.com/a/jOry5h4zNA",
    "button": "쿠팡에서 보기",
    "program": "coupang",
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/27 11:36",
    "channels": []
@@ -2337,23 +2337,6 @@
    "channels": [
     "blog",
     "x"
-   ]
-  },
-  {
-   "id": "873f88bf2a",
-   "name": "매일 피크닉 사과/청포도 24개+24개 골라담기",
-   "price": 23280,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2332653591",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "photo": true,
-   "day": "12/20 12:30",
-   "channels": [
-    "tt"
    ]
   }
  ]
