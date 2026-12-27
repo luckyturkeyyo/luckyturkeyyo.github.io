@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-28T00:12:03+09:00",
+ "updated": "2026-12-28T00:40:09+09:00",
  "items": [
+  {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 405,
+   "id": "9f93eea22e",
+   "name": "2PACK 융털 기모 남녀 와이드 방한 겨울 밴딩팬츠",
+   "price": 28900,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2821180296%3FsitmNo%3DLO2821180296_2821180297",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/28 00:40",
+   "channels": []
+  },
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
@@ -2444,10 +2461,8 @@
    "photo": true,
    "day": "12/21 12:31",
    "channels": [
-    "fb",
     "ig",
-    "tt",
-    "yt"
+    "tt"
    ]
   },
   {
@@ -2525,40 +2540,6 @@
     "threads",
     "x"
    ]
-  },
-  {
-   "commission_pct": 0.6,
-   "estimated_commission_krw": 10,
-   "id": "160e4bd4bb",
-   "name": "메가MGC커피 아아, 컵어묵탕 20%",
-   "price": 1600,
-   "label": "",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2Fdetailview%2FItem.asp%3Fgoodscode%3D4926927506",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "photo": true,
-   "day": "12/21 00:32",
-   "channels": []
-  },
-  {
-   "commission_pct": 0.6,
-   "estimated_commission_krw": 102,
-   "id": "f2343fb728",
-   "name": "액체세제 액츠클린젤 겸용세제 3.1L x2개+1개p (...",
-   "price": 16920,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fm.gmarket.co.kr%2Fvi%2Fproduct%2F617470011",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "photo": true,
-   "day": "12/21 00:32",
-   "channels": []
   }
  ]
 }
