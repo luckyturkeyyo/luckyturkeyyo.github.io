@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-27T14:04:11+09:00",
+ "updated": "2026-12-27T14:04:39+09:00",
  "items": [
+  {
+   "id": "b4be15ef51",
+   "name": "스케쳐스 남성 맥스쿠셔닝 엔데버 슬립인스",
+   "price": 111000,
+   "label": "",
+   "was": null,
+   "mall": "무신사",
+   "url": "https://www.musinsa.com/products/7639336",
+   "button": "무신사에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/27 14:04",
+   "channels": []
+  },
   {
    "id": "1101113f40",
    "name": "무탠다드 오버사이즈 스웨트셔츠",
@@ -1713,21 +1728,6 @@
    "mall": "네이버",
    "url": "https://brand.naver.com/pulmuonebynature/products/13825343619",
    "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/22 11:02",
-   "channels": []
-  },
-  {
-   "id": "b4be15ef51",
-   "name": "스케쳐스 남성 맥스쿠셔닝 엔데버 슬립인스",
-   "price": 111000,
-   "label": "",
-   "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/7639336",
-   "button": "무신사에서 보기",
    "program": "seller",
    "changed": false,
    "photo": true,
