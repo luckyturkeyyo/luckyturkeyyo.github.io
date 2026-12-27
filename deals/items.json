@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:00:06+09:00",
+ "updated": "2026-12-27T18:12:02+09:00",
  "items": [
   {
    "commission_pct": 0.6,
@@ -2570,78 +2570,8 @@
    "day": "12/20 19:29",
    "channels": [
     "fb",
-    "ig",
-    "tt",
-    "yt"
+    "tt"
    ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "937ec68bbf",
-   "name": "사과 시나노골드 꼬마과 2kg",
-   "price": 6900,
-   "label": "",
-   "was": 32000,
-   "mall": "네이버",
-   "url": "https://m.brand.naver.com/jiksong/products/9316187816?site_preference=device",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/20 18:04",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "be63031e94",
-   "name": "게스 남성 MBL 세미와이드 데님 NQ3DE102",
-   "price": 44000,
-   "label": "",
-   "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/7466641",
-   "button": "무신사에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/20 18:02",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "aff5ad0a3b",
-   "name": "오리온 통크 초코, 45g, 20개",
-   "price": 16500,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/6536917662?itemId=19421828081&vendorItemId=3275344770",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "changed": true,
-   "photo": true,
-   "day": "12/20 18:02",
-   "channels": []
-  },
-  {
-   "commission_pct": 0.6,
-   "estimated_commission_krw": 110,
-   "id": "07c1010c6a",
-   "name": "하림 닭가슴살 블랙페퍼 100g 10봉 (18,280원) ...",
-   "price": 18280,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3179086721",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "changed": false,
-   "photo": true,
-   "day": "12/20 18:01",
-   "channels": []
   }
  ]
 }
