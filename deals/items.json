@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-27T12:05:13+09:00",
+ "updated": "2026-12-27T12:14:48+09:00",
  "items": [
+  {
+   "id": "d3161d82b4",
+   "name": "닌텐도 스위치 포켓몬스터 레전드 ZA 특전미포함",
+   "price": 48500,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2537707436",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "changed": false,
+   "photo": true,
+   "day": "12/27 12:14",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "id": "70ebbc2719",
    "name": "한일 전자식 가정용 컨벡션 히터",
