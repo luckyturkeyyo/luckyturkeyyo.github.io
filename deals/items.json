@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-27T16:07:22+09:00",
+ "updated": "2026-12-27T16:08:21+09:00",
  "items": [
+  {
+   "id": "a39d434e64",
+   "name": "데일리원 칼마디 영양제 30정",
+   "price": 3900,
+   "label": "",
+   "was": 10000,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/dailyone/products/13364325539",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/27 16:08",
+   "channels": []
+  },
   {
    "id": "3aae9f788e",
    "name": "라인바싸 탄산수 500ml X 40개 네멤 (12,060원)...",
@@ -574,21 +589,6 @@
    "mall": "오늘의집",
    "url": "https://store.ohou.se/goods/4072072",
    "button": "오늘의집에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/26 00:35",
-   "channels": []
-  },
-  {
-   "id": "a39d434e64",
-   "name": "데일리원 칼마디 영양제 30정",
-   "price": 3900,
-   "label": "",
-   "was": 10000,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/dailyone/products/13364325539",
-   "button": "네이버에서 보기",
    "program": "seller",
    "changed": false,
    "photo": true,
