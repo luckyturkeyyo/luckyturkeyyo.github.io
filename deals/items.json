@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:45:02+09:00",
+ "updated": "2026-12-27T20:12:02+09:00",
  "items": [
   {
    "commission_pct": 1.4,
@@ -2558,23 +2558,6 @@
     "ig",
     "yt"
    ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "4061b9960b",
-   "name": "노르딕 내추럴스 얼티메이트 알티지 오메가3 1280...",
-   "price": 61900,
-   "label": "",
-   "was": 95900,
-   "mall": "네이버",
-   "url": "https://m.brand.naver.com/cp/products/13640102600?nl-ts-pid=jye4NlqX6IMvQP%2BD6oK-067278",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "changed": false,
-   "photo": true,
-   "day": "12/20 20:05",
-   "channels": []
   }
  ]
 }
