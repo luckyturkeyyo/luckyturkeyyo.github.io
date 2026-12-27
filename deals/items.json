@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:12:03+09:00",
+ "updated": "2026-12-27T22:14:04+09:00",
  "items": [
   {
    "commission_pct": 1.4,
@@ -1535,17 +1535,17 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 3,
+   "estimated_commission_krw": 500,
    "id": "7aab7df955",
    "name": "파워에이드 마운틴블라스트 무라벨 355ml 20개 (12,...",
    "price": 16650,
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/8308528685?itemId=27308950254&vendorItemId=91742261291",
+   "url": "https://link.coupang.com/a/jPcTQqpH9U",
    "button": "쿠팡에서 보기",
-   "program": "seller",
+   "program": "coupang",
    "changed": false,
    "photo": true,
    "day": "12/23 11:05",
