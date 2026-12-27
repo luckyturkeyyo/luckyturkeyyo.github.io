@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:37:14+09:00",
+ "updated": "2026-12-28T00:12:03+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -1526,9 +1526,8 @@
    "program": "affiliate",
    "changed": false,
    "photo": false,
-   "day": "12/23 14:08",
+   "day": "12/23 14:07",
    "channels": [
-    "blog",
     "threads",
     "x"
    ]
@@ -1884,9 +1883,8 @@
    "program": "affiliate",
    "changed": false,
    "photo": true,
-   "day": "12/22 13:43",
+   "day": "12/22 13:42",
    "channels": [
-    "blog",
     "threads",
     "x"
    ]
