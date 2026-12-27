@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-27T22:41:16+09:00",
+ "updated": "2026-12-27T22:44:24+09:00",
  "items": [
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "63c019afd5",
+   "name": "맥스앤맥스 그린톡톡 냉동밥 밀폐용기 25종세트",
+   "price": 12900,
+   "label": "",
+   "was": null,
+   "mall": "GS SHOP",
+   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1115349236",
+   "button": "GS SHOP에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/27 22:44",
+   "channels": []
+  },
   {
    "commission_pct": 1.4,
    "estimated_commission_krw": 469,
@@ -1513,8 +1530,7 @@
    "day": "12/23 13:31",
    "channels": [
     "ig",
-    "tt",
-    "yt"
+    "tt"
    ]
   },
   {
