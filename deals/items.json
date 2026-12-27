@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:14:21+09:00",
+ "updated": "2026-12-27T23:37:14+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -15,8 +15,9 @@
    "program": "seller",
    "changed": false,
    "photo": true,
-   "day": "12/27 23:07",
+   "day": "12/27 23:36",
    "channels": [
+    "fb",
     "yt"
    ]
   },
@@ -1451,17 +1452,17 @@
    "channels": []
   },
   {
-   "commission_pct": 3,
-   "estimated_commission_krw": 1176,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "009b5a8cc4",
    "name": "메이지 가르보 알알이 으깬 딸기 파우치, 58g, 1...",
    "price": 39200,
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jNCjHWnOto",
+   "url": "https://www.coupang.com/vp/products/8079964724?itemId=25382387780",
    "button": "쿠팡에서 보기",
-   "program": "coupang",
+   "program": "seller",
    "changed": false,
    "photo": true,
    "day": "12/23 18:05",
