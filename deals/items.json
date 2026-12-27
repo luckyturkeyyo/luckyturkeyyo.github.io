@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-28T00:40:09+09:00",
+ "updated": "2026-12-28T00:44:37+09:00",
  "items": [
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "03d73020d6",
+   "name": "체리 MX 3.0S RGB 무선 화이트 기계식 키보드",
+   "price": 49000,
+   "label": "",
+   "was": null,
+   "mall": "카카오톡딜",
+   "url": "https://store.kakao.com/pcdirect/products/830330094",
+   "button": "카카오톡딜에서 보기",
+   "program": "seller",
+   "changed": false,
+   "photo": true,
+   "day": "12/28 00:44",
+   "channels": []
+  },
   {
    "commission_pct": 1.4,
    "estimated_commission_krw": 405,
