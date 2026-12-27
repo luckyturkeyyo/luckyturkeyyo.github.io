@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:12:18+09:00",
+ "updated": "2026-12-27T23:14:21+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -1374,17 +1374,17 @@
    ]
   },
   {
-   "commission_pct": 3,
-   "estimated_commission_krw": 140,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "cfbf946f0d",
    "name": "포카칩 오리온 황치즈, 60g, 3개",
    "price": 4660,
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jNCh4hzxjo",
+   "url": "https://www.coupang.com/vp/products/9702148649?itemId=29028525542",
    "button": "쿠팡에서 보기",
-   "program": "coupang",
+   "program": "seller",
    "changed": false,
    "photo": true,
    "day": "12/23 22:42",
@@ -1688,17 +1688,17 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 3,
+   "estimated_commission_krw": 407,
    "id": "5f61e34760",
    "name": "[역대가 가까움] 칼자이스 렌즈 와이프 클리너 2...",
    "price": 13550,
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/120358812?itemId=18758684202&vendorItemId=3871909245",
+   "url": "https://link.coupang.com/a/jPhcT024e4",
    "button": "쿠팡에서 보기",
-   "program": "seller",
+   "program": "coupang",
    "changed": false,
    "photo": true,
    "day": "12/22 22:40",
