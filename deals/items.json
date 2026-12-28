@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-28T22:37:56+09:00",
+ "updated": "2026-12-28T22:41:37+09:00",
  "items": [
+  {
+   "commission_pct": 1.44,
+   "estimated_commission_krw": 186,
+   "id": "919d41a5e4",
+   "name": "남해바다 국내산 생굴 1kg",
+   "price": 12900,
+   "label": "",
+   "was": null,
+   "mall": "H몰",
+   "url": "https://click.linkprice.com/click.php?m=hmall&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.hmall.com%2Fmd%2Fpda%2FitemPtc%3FReferCode%3D429%26slitmCd%3D2092717831",
+   "button": "H몰에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/28 22:41",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
@@ -2409,24 +2431,6 @@
     "fb",
     "yt"
    ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "a42212e3c9",
-   "name": "CX PRO 매직타워 N 자동먼지비움 무선청소기",
-   "price": 299000,
-   "label": "",
-   "was": null,
-   "mall": "오늘의집",
-   "url": "https://store.ohou.se/goods/1404699",
-   "button": "오늘의집에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/21 22:41",
-   "channels": []
   }
  ]
 }
