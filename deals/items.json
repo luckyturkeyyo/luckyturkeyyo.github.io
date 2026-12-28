@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-28T16:05:29+09:00",
+ "updated": "2026-12-28T16:15:29+09:00",
  "items": [
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 1713,
+   "id": "873f6420dd",
+   "name": "마이밀 뉴프로틴 오리지널 드링크, 190ml, 60개",
+   "price": 57110,
+   "label": "",
+   "was": 123000,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jP4FFGT8JE",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": false,
+   "day": "12/28 16:14",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "commission_pct": 7,
    "estimated_commission_krw": 1351,
