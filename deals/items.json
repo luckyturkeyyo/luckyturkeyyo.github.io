@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:12:02+09:00",
+ "updated": "2026-12-29T05:45:03+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -537,8 +537,8 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 5.0,
+   "estimated_commission_krw": 195,
    "id": "a39d434e64",
    "name": "데일리원 칼마디 영양제 30정",
    "price": 3900,
