@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:46:53+09:00",
+ "updated": "2026-12-28T21:07:32+09:00",
  "items": [
   {
    "commission_pct": 3,
@@ -78,7 +78,7 @@
    "commission_pct": 7,
    "estimated_commission_krw": 1351,
    "id": "517711a55b",
-   "name": "창문 스퀴지",
+   "name": "충전식 창문 청소기",
    "price": 19300,
    "label": "",
    "was": null,
@@ -2020,9 +2020,7 @@
    "photo": true,
    "day": "12/22 21:31",
    "channels": [
-    "ig",
-    "tt",
-    "yt"
+    "tt"
    ]
   },
   {
