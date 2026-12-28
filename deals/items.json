@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-28T21:16:40+09:00",
+ "updated": "2026-12-28T22:12:43+09:00",
  "items": [
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 249,
+   "id": "d34f302180",
+   "name": "듀라셀 알카라인 딜리버리팩 AA 건전지, 12개입, 1개",
+   "price": 8310,
+   "label": "",
+   "was": 12990,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jQESd7vle0",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/28 22:12",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
@@ -19,27 +41,6 @@
    "day": "12/28 21:16",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 249,
-   "id": "d34f302180",
-   "name": "듀라셀 알카라인 딜리버리팩 AA 건전지, 12개입, 1개",
-   "price": 8310,
-   "label": "",
-   "was": 12990,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jQESd7vle0",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/28 19:46",
-   "channels": [
-    "threads",
-    "x"
    ]
   },
   {
@@ -2445,26 +2446,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 139,
-   "id": "71f9a42505",
-   "name": "스마일 패치 기모양말 10+10켤레 할인",
-   "price": 9920,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2839386304",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": false,
-   "day": "12/21 21:28",
-   "channels": [
-    "tt"
    ]
   }
  ]
