@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:14:46+09:00",
+ "updated": "2026-12-28T19:31:21+09:00",
  "items": [
   {
    "commission_pct": 7,
@@ -22,10 +22,11 @@
    },
    "changed": false,
    "photo": false,
-   "day": "12/28 18:36",
+   "day": "12/28 19:30",
    "channels": [
     "fb",
     "ig",
+    "tt",
     "x",
     "yt"
    ]
@@ -386,17 +387,17 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 5.0,
+   "estimated_commission_krw": 195,
    "id": "a39d434e64",
    "name": "데일리원 칼마디 영양제 30정",
    "price": 3900,
    "label": "",
    "was": 10000,
    "mall": "네이버",
-   "url": "https://brand.naver.com/dailyone/products/13364325539",
+   "url": "https://brandconnect.naver.com/affiliates/1032815776388419?channelProductNo=13364325539&ac=crtshp&cid=1017768304082656&ctid=1032815897348704",
    "button": "네이버에서 보기",
-   "program": "seller",
+   "program": "naver_shopping_connect",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -2423,26 +2424,6 @@
    "changed": false,
    "photo": false,
    "day": "12/21 21:28",
-   "channels": [
-    "tt"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "6d4640b6e3",
-   "name": "(농협출고) 귤로장생 타이벡감귤 4.5kg 로얄과",
-   "price": 13900,
-   "label": "",
-   "was": null,
-   "mall": "카카오톡딜",
-   "url": "https://store.kakao.com/youngstore/products/783680017",
-   "button": "카카오톡딜에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": false,
-   "day": "12/21 19:28",
    "channels": [
     "tt"
    ]
