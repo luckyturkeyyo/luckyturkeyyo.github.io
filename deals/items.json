@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-28T15:04:17+09:00",
+ "updated": "2026-12-28T15:35:17+09:00",
  "items": [
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "829c470aae",
+   "name": "리브맘 청소기 없이 5초 맨손 이불 의류 압축팩 균일가",
+   "price": 7900,
+   "label": "",
+   "was": null,
+   "mall": "GS SHOP",
+   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1047014288",
+   "button": "GS SHOP에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/28 15:34",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
   {
    "commission_pct": 0.6,
    "estimated_commission_krw": 894,
@@ -111,28 +134,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "829c470aae",
-   "name": "리브맘 청소기 없이 5초 맨손 이불 의류 압축팩 균일가",
-   "price": 7900,
-   "label": "",
-   "was": null,
-   "mall": "GS SHOP",
-   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1047014288",
-   "button": "GS SHOP에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/28 09:05",
-   "channels": [
-    "fb",
-    "ig",
-    "yt"
    ]
   },
   {
