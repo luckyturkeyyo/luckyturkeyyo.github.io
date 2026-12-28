@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-28T22:41:37+09:00",
+ "updated": "2026-12-28T22:43:40+09:00",
  "items": [
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "31b49fa9b1",
+   "name": "고양이 장난감",
+   "price": 6500,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/11581439034",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": false,
+   "day": "12/28 22:42",
+   "channels": [
+    "fb",
+    "tt",
+    "yt"
+   ]
+  },
   {
    "commission_pct": 1.44,
    "estimated_commission_krw": 186,
@@ -21,27 +43,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "31b49fa9b1",
-   "name": "고양이 장난감",
-   "price": 6500,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/11581439034",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": false,
-   "day": "12/28 22:37",
-   "channels": [
-    "tt",
-    "yt"
    ]
   },
   {
@@ -2428,8 +2429,7 @@
    "photo": true,
    "day": "12/21 23:36",
    "channels": [
-    "fb",
-    "yt"
+    "fb"
    ]
   }
  ]
