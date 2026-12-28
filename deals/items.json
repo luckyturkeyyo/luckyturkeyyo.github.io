@@ -1,27 +1,6 @@
 {
- "updated": "2026-12-28T16:15:29+09:00",
+ "updated": "2026-12-28T16:37:12+09:00",
  "items": [
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 1713,
-   "id": "873f6420dd",
-   "name": "마이밀 뉴프로틴 오리지널 드링크, 190ml, 60개",
-   "price": 57110,
-   "label": "",
-   "was": 123000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jP4FFGT8JE",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": false,
-   "day": "12/28 16:14",
-   "channels": [
-    "threads",
-    "x"
-   ]
-  },
   {
    "commission_pct": 7,
    "estimated_commission_krw": 1351,
@@ -43,10 +22,32 @@
    },
    "changed": false,
    "photo": true,
-   "day": "12/28 16:05",
+   "day": "12/28 16:36",
    "channels": [
+    "fb",
     "ig",
     "yt"
+   ]
+  },
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 1713,
+   "id": "873f6420dd",
+   "name": "마이밀 뉴프로틴 오리지널 드링크, 190ml, 60개",
+   "price": 57110,
+   "label": "",
+   "was": 123000,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jP4FFGT8JE",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": false,
+   "day": "12/28 16:14",
+   "channels": [
+    "threads",
+    "x"
    ]
   },
   {
@@ -2465,26 +2466,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "232689f6fa",
-   "name": "이순실 수리취 이북식 인절미 2팩",
-   "price": 15900,
-   "label": "",
-   "was": null,
-   "mall": "카카오톡딜",
-   "url": "https://store.kakao.com/mdang/products/505923232",
-   "button": "카카오톡딜에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/21 16:28",
-   "channels": [
-    "tt"
    ]
   }
  ]
