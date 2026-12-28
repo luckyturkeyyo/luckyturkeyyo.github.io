@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:45:03+09:00",
+ "updated": "2026-12-29T06:12:03+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -1605,24 +1605,6 @@
    ]
   },
   {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 1081,
-   "id": "3e541b37fd",
-   "name": "테라브레스 후레쉬 브레스 오랄린스 마일드 민트 473ml6통",
-   "price": 77220,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2665208024",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": true,
-   "photo": true,
-   "day": "12/24 20:05",
-   "channels": []
-  },
-  {
    "commission_pct": 3,
    "estimated_commission_krw": 288,
    "id": "323aee6e35",
@@ -1732,24 +1714,6 @@
     "tt",
     "yt"
    ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "4374a3e94c",
-   "name": "숀리 엑스바이크 G9 노바 실내자전거",
-   "price": 198000,
-   "label": "",
-   "was": 299000,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/sportler/products/11164318712",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/24 14:32",
-   "channels": []
   },
   {
    "commission_pct": 1.4,
@@ -2164,7 +2128,7 @@
    "program": "seller",
    "overseas": null,
    "changed": false,
-   "photo": true,
+   "photo": false,
    "day": "12/22 21:31",
    "channels": [
     "tt"
@@ -2352,7 +2316,7 @@
    "program": "seller",
    "overseas": null,
    "changed": false,
-   "photo": true,
+   "photo": false,
    "day": "12/22 12:30",
    "channels": [
     "fb",
@@ -2456,24 +2420,6 @@
    "changed": false,
    "photo": true,
    "day": "12/22 11:03",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "6f20cdb4c5",
-   "name": "풀무원 브리지톡 탄산수 500ml 20병 (5,700원) ...",
-   "price": 5700,
-   "label": "",
-   "was": 11900,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/pulmuonebynature/products/13825343619",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/22 11:02",
    "channels": []
   }
  ]
