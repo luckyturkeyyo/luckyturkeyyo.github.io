@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:40:09+09:00",
+ "updated": "2026-12-28T15:42:14+09:00",
  "items": [
   {
    "commission_pct": 7,
@@ -22,8 +22,10 @@
    },
    "changed": false,
    "photo": true,
-   "day": "12/28 15:40",
-   "channels": []
+   "day": "12/28 15:42",
+   "channels": [
+    "yt"
+   ]
   },
   {
    "commission_pct": null,
@@ -1515,6 +1517,24 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "4374a3e94c",
+   "name": "숀리 엑스바이크 G9 노바 실내자전거",
+   "price": 198000,
+   "label": "",
+   "was": 299000,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/sportler/products/11164318712",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/24 14:32",
+   "channels": []
+  },
+  {
    "commission_pct": 1.4,
    "estimated_commission_krw": 980,
    "id": "b94b7a9a6c",
@@ -2444,26 +2464,6 @@
    "day": "12/21 16:28",
    "channels": [
     "tt"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "4374a3e94c",
-   "name": "숀리 엑스바이크 G9 노바 실내자전거",
-   "price": 198000,
-   "label": "",
-   "was": 299000,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/sportler/products/11164318712",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/21 15:41",
-   "channels": [
-    "yt"
    ]
   }
  ]
