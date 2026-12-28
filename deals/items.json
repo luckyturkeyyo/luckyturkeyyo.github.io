@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-28T23:05:11+09:00",
+ "updated": "2026-12-28T23:15:19+09:00",
  "items": [
+  {
+   "commission_pct": 7,
+   "estimated_commission_krw": 1448,
+   "id": "535abb86b1",
+   "name": "욕실 선반",
+   "price": 20689,
+   "label": "",
+   "was": null,
+   "mall": "알리익스프레스",
+   "url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3LMW1de&dl_target_url=https%3A%2F%2Fko.aliexpress.com%2Fitem%2F1005008274020920.html",
+   "button": "알리에서 보기",
+   "program": "aliexpress",
+   "overseas": {
+    "product_id": "1005008274020920",
+    "ship_days": 6,
+    "ship_min": 4,
+    "ship_fee": 1300,
+    "options": 8
+   },
+   "changed": false,
+   "photo": false,
+   "day": "12/28 23:15",
+   "channels": [
+    "yt"
+   ]
+  },
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
@@ -2029,17 +2055,17 @@
    ]
   },
   {
-   "commission_pct": 3,
-   "estimated_commission_krw": 407,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "5f61e34760",
    "name": "[역대가 가까움] 칼자이스 렌즈 와이프 클리너 2...",
    "price": 13550,
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jPhcT024e4",
+   "url": "https://www.coupang.com/vp/products/120358812?itemId=18758684202&vendorItemId=3871909245",
    "button": "쿠팡에서 보기",
-   "program": "coupang",
+   "program": "seller",
    "overseas": null,
    "changed": false,
    "photo": true,
