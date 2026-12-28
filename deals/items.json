@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-28T19:31:21+09:00",
+ "updated": "2026-12-28T19:46:53+09:00",
  "items": [
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 249,
+   "id": "d34f302180",
+   "name": "듀라셀 알카라인 딜리버리팩 AA 건전지, 12개입, 1개",
+   "price": 8310,
+   "label": "",
+   "was": 12990,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jQESd7vle0",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/28 19:46",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "commission_pct": 7,
    "estimated_commission_krw": 689,
