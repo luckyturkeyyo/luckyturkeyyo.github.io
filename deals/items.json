@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:45:03+09:00",
+ "updated": "2026-12-28T13:12:03+09:00",
  "items": [
   {
    "commission_pct": 3,
@@ -1696,17 +1696,17 @@
    ]
   },
   {
-   "commission_pct": 3,
-   "estimated_commission_krw": 251,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "a7ad1a803f",
    "name": "마이쮸 포도 44g 15개",
    "price": 8360,
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jOyqazaozQ",
+   "url": "https://www.coupang.com/vp/products/21010172?itemId=82026111&vendorItemId=3068758502",
    "button": "쿠팡에서 보기",
-   "program": "coupang",
+   "program": "seller",
    "overseas": null,
    "changed": false,
    "photo": false,
@@ -2472,24 +2472,6 @@
     "threads",
     "x"
    ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 460,
-   "id": "ed616051cc",
-   "name": "보몽드 극세사 뉴쏘울 누빔패드, 오션블루",
-   "price": 15330,
-   "label": "",
-   "was": 21900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jEsgI6QRht",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/21 13:03",
-   "channels": []
   }
  ]
 }
