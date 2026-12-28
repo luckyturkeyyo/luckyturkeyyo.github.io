@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:45:23+09:00",
+ "updated": "2026-12-28T10:49:13+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -1483,17 +1483,17 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 3,
+   "estimated_commission_krw": 140,
    "id": "cfbf946f0d",
    "name": "포카칩 오리온 황치즈, 60g, 3개",
    "price": 4660,
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/9702148649?itemId=29028525542",
+   "url": "https://link.coupang.com/a/jP4PLWHlfg",
    "button": "쿠팡에서 보기",
-   "program": "seller",
+   "program": "coupang",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -1564,17 +1564,17 @@
    "channels": []
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 3,
+   "estimated_commission_krw": 1176,
    "id": "009b5a8cc4",
    "name": "메이지 가르보 알알이 으깬 딸기 파우치, 58g, 1...",
    "price": 39200,
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/8079964724?itemId=25382387780",
+   "url": "https://link.coupang.com/a/jP4REiftMO",
    "button": "쿠팡에서 보기",
-   "program": "seller",
+   "program": "coupang",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -2465,28 +2465,6 @@
    "changed": false,
    "photo": true,
    "day": "12/21 12:13",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 296,
-   "id": "f443ef85b8",
-   "name": "청국장찌개 450g X 8팩",
-   "price": 21130,
-   "label": "",
-   "was": 35000,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2808017543",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/21 10:04",
    "channels": [
     "blog",
     "threads",
