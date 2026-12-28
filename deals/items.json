@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-28T12:05:11+09:00",
+ "updated": "2026-12-28T12:14:28+09:00",
  "items": [
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 447,
+   "id": "426ffbbdc2",
+   "name": "파워에이드 제로, 600ml, 20개",
+   "price": 14890,
+   "label": "",
+   "was": 29400,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jP4A2Uvs4W",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": false,
+   "day": "12/28 12:14",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
@@ -2452,6 +2474,24 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 460,
+   "id": "ed616051cc",
+   "name": "보몽드 극세사 뉴쏘울 누빔패드, 오션블루",
+   "price": 15330,
+   "label": "",
+   "was": 21900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jEsgI6QRht",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/21 13:03",
+   "channels": []
+  },
+  {
    "commission_pct": null,
    "estimated_commission_krw": null,
    "id": "489558eed6",
@@ -2469,28 +2509,6 @@
    "day": "12/21 12:31",
    "channels": [
     "tt"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 460,
-   "id": "ed616051cc",
-   "name": "보몽드 극세사 뉴쏘울 누빔패드, 오션블루",
-   "price": 15330,
-   "label": "",
-   "was": 21900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jEsgI6QRht",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/21 12:13",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
    ]
   }
  ]
