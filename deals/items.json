@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:17:09+09:00",
+ "updated": "2026-12-29T00:37:24+09:00",
  "items": [
   {
    "commission_pct": 7,
@@ -22,8 +22,9 @@
    },
    "changed": false,
    "photo": false,
-   "day": "12/28 23:15",
+   "day": "12/29 00:36",
    "channels": [
+    "fb",
     "yt"
    ]
   },
@@ -479,17 +480,17 @@
    ]
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 195,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "a39d434e64",
    "name": "데일리원 칼마디 영양제 30정",
    "price": 3900,
    "label": "",
    "was": 10000,
    "mall": "네이버",
-   "url": "https://brandconnect.naver.com/affiliates/1032815776388419?channelProductNo=13364325539&ac=crtshp&cid=1017768304082656&ctid=1032815897348704",
+   "url": "https://brand.naver.com/dailyone/products/13364325539",
    "button": "네이버에서 보기",
-   "program": "naver_shopping_connect",
+   "program": "seller",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -1547,6 +1548,24 @@
    ]
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 1081,
+   "id": "3e541b37fd",
+   "name": "테라브레스 후레쉬 브레스 오랄린스 마일드 민트 473ml6통",
+   "price": 77220,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2665208024",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": true,
+   "photo": true,
+   "day": "12/24 20:05",
+   "channels": []
+  },
+  {
    "commission_pct": 3,
    "estimated_commission_krw": 288,
    "id": "323aee6e35",
@@ -2176,8 +2195,7 @@
    "channels": [
     "fb",
     "ig",
-    "tt",
-    "yt"
+    "tt"
    ]
   },
   {
@@ -2401,62 +2419,6 @@
    "photo": true,
    "day": "12/22 11:02",
    "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "25b9a344b7",
-   "name": "레이즈 더블 크런치 엑스트라 핫페퍼 감자칩 (6,9...",
-   "price": 7560,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/9430255073?itemId=28037449666",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": true,
-   "photo": true,
-   "day": "12/22 00:33",
-   "channels": []
-  },
-  {
-   "commission_pct": 0.6,
-   "estimated_commission_krw": 139,
-   "id": "255905319d",
-   "name": "도루코 페이스6 스타일 면도기세트",
-   "price": 23100,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2180191116",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/22 00:33",
-   "channels": []
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 1081,
-   "id": "3e541b37fd",
-   "name": "테라브레스 후레쉬 브레스 오랄린스 마일드 민트 473ml6통",
-   "price": 77220,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2665208024",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": true,
-   "photo": true,
-   "day": "12/21 23:36",
-   "channels": [
-    "fb"
-   ]
   }
  ]
 }
