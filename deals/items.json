@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:12:03+09:00",
+ "updated": "2026-12-29T02:36:24+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -15,11 +15,47 @@
    "program": "seller",
    "overseas": null,
    "changed": false,
-   "photo": false,
+   "photo": true,
    "day": "12/29 01:14",
    "channels": [
     "yt"
    ]
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "2e00271789",
+   "name": "샤워기 헤드",
+   "price": 26150,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/13758005810",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/29 01:07",
+   "channels": []
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "369bde377e",
+   "name": "리빙박스",
+   "price": 12400,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/13822030925",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/29 01:03",
+   "channels": []
   },
   {
    "commission_pct": 7,
@@ -41,7 +77,7 @@
     "options": 8
    },
    "changed": false,
-   "photo": false,
+   "photo": true,
    "day": "12/29 00:36",
    "channels": [
     "fb",
@@ -62,7 +98,7 @@
    "program": "seller",
    "overseas": null,
    "changed": false,
-   "photo": false,
+   "photo": true,
    "day": "12/28 22:42",
    "channels": [
     "fb",
@@ -134,7 +170,7 @@
     "options": 3
    },
    "changed": false,
-   "photo": false,
+   "photo": true,
    "day": "12/28 19:30",
    "channels": [
     "fb",
@@ -295,7 +331,7 @@
    "program": "coupang",
    "overseas": null,
    "changed": true,
-   "photo": false,
+   "photo": true,
    "day": "12/28 12:14",
    "channels": [
     "blog",
@@ -508,9 +544,9 @@
    "label": "",
    "was": 10000,
    "mall": "네이버",
-   "url": "https://brand.naver.com/dailyone/products/13364325539",
+   "url": "https://brandconnect.naver.com/affiliates/1032815776388419?channelProductNo=13364325539&ac=crtshp&cid=1017768304082656&ctid=1032815897348704",
    "button": "네이버에서 보기",
-   "program": "seller",
+   "program": "naver_shopping_connect",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -1963,7 +1999,7 @@
    "program": "coupang",
    "overseas": null,
    "changed": false,
-   "photo": false,
+   "photo": true,
    "day": "12/23 13:31",
    "channels": [
     "tt"
@@ -2094,17 +2130,17 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 3,
+   "estimated_commission_krw": 407,
    "id": "5f61e34760",
    "name": "[역대가 가까움] 칼자이스 렌즈 와이프 클리너 2...",
    "price": 13550,
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/120358812?itemId=18758684202&vendorItemId=3871909245",
+   "url": "https://link.coupang.com/a/jPhcT024e4",
    "button": "쿠팡에서 보기",
-   "program": "seller",
+   "program": "coupang",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -2210,7 +2246,7 @@
    "program": "affiliate",
    "overseas": null,
    "changed": false,
-   "photo": false,
+   "photo": true,
    "day": "12/22 16:31",
    "channels": [
     "ig",
