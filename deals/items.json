@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-28T13:35:15+09:00",
+ "updated": "2026-12-28T13:37:38+09:00",
  "items": [
+  {
+   "commission_pct": 7,
+   "estimated_commission_krw": 689,
+   "id": "2228130fb4",
+   "name": "채칼",
+   "price": 9848,
+   "label": "",
+   "was": null,
+   "mall": "알리익스프레스",
+   "url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3LMW1de&dl_target_url=https%3A%2F%2Fko.aliexpress.com%2Fitem%2F1005008748599653.html",
+   "button": "알리에서 보기",
+   "program": "aliexpress",
+   "overseas": {
+    "product_id": "1005008748599653",
+    "ship_days": 10,
+    "ship_min": 8,
+    "ship_fee": 1300,
+    "options": 3
+   },
+   "changed": false,
+   "photo": false,
+   "day": "12/28 13:36",
+   "channels": [
+    "x"
+   ]
+  },
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
@@ -2433,24 +2459,6 @@
     "ig",
     "yt"
    ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 3684,
-   "id": "a35924cd86",
-   "name": "쿠첸 더 핏 슬림 전기압력밥솥 10인용, CRS-FSWD1040W, WHITE",
-   "price": 122800,
-   "label": "",
-   "was": 229000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jEsk9eOVwq",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": true,
-   "photo": true,
-   "day": "12/21 13:35",
-   "channels": []
   }
  ]
 }
