@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-28T08:45:03+09:00",
+ "updated": "2026-12-28T09:05:57+09:00",
  "items": [
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "829c470aae",
+   "name": "리브맘 청소기 없이 5초 맨손 이불 의류 압축팩 균일가",
+   "price": 7900,
+   "label": "",
+   "was": null,
+   "mall": "GS SHOP",
+   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1047014288",
+   "button": "GS SHOP에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/28 09:05",
+   "channels": [
+    "fb",
+    "ig",
+    "yt"
+   ]
+  },
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
@@ -39,27 +61,6 @@
    "photo": true,
    "day": "12/28 00:40",
    "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "829c470aae",
-   "name": "리브맘 청소기 없이 5초 맨손 이불 의류 압축팩 균일가",
-   "price": 7900,
-   "label": "",
-   "was": null,
-   "mall": "GS SHOP",
-   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1047014288",
-   "button": "GS SHOP에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/27 23:36",
-   "channels": [
-    "fb",
-    "yt"
-   ]
   },
   {
    "commission_pct": null,
@@ -1661,30 +1662,12 @@
    "program": "coupang",
    "overseas": null,
    "changed": false,
-   "photo": true,
+   "photo": false,
    "day": "12/23 13:31",
    "channels": [
     "ig",
     "tt"
    ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "dc87afb0e3",
-   "name": "구글플레이 기프트 코드 10만",
-   "price": 92000,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://m.brand.naver.com/googlegiftcode/products/13960135171",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/23 13:04",
-   "channels": []
   },
   {
    "commission_pct": 1.4,
@@ -1929,7 +1912,7 @@
    "program": "affiliate",
    "overseas": null,
    "changed": false,
-   "photo": true,
+   "photo": false,
    "day": "12/22 16:31",
    "channels": [
     "fb",
@@ -2025,24 +2008,6 @@
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
-   "id": "6f0ef17b15",
-   "name": "세이코 스피릿 scxp023 난민용 드레시...",
-   "price": 100870,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/8597269839?itemId=24928441685&vendorItemId=91934638240",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/22 13:04",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
    "id": "e694f3da26",
    "name": "허글리 새부리형 KF94 마스크 50매",
    "price": 3400,
@@ -2107,42 +2072,6 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "6aff0a762f",
-   "name": "천연사이다 제로+천연사이다 제로 망고 250ml X 각30캔",
-   "price": 24300,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://m.brand.naver.com/ilhwa/products/13746065459",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/22 11:03",
-   "channels": []
-  },
-  {
-   "commission_pct": 0.6,
-   "estimated_commission_krw": 132,
-   "id": "82a5e9ea50",
-   "name": "꽉찬족발 국내산 한돈 냉장 족발 2.5kg 2팩",
-   "price": 21970,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4813853642",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/22 11:03",
-   "channels": []
-  },
-  {
    "commission_pct": 0.6,
    "estimated_commission_krw": 69,
    "id": "ea796eebb8",
@@ -2199,24 +2128,6 @@
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
-   "id": "cd5a719fe3",
-   "name": "동원 딤섬 만두 새우하가우 2봉+부추창펀 2봉+게살샤오롱바오 2봉 총 6봉",
-   "price": 25160,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/dongwon/products/5321734733",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/22 11:03",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
    "id": "6f20cdb4c5",
    "name": "풀무원 브리지톡 탄산수 500ml 20병 (5,700원) ...",
    "price": 5700,
@@ -2251,24 +2162,6 @@
    "channels": []
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "ab5f305e66",
-   "name": "그랜즈레미디 발냄새 제거제 35g",
-   "price": 19900,
-   "label": "",
-   "was": null,
-   "mall": "오늘의집",
-   "url": "https://store.ohou.se/goods/4319739",
-   "button": "오늘의집에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/22 00:33",
-   "channels": []
-  },
-  {
    "commission_pct": 0.6,
    "estimated_commission_krw": 139,
    "id": "255905319d",
@@ -2284,42 +2177,6 @@
    "changed": false,
    "photo": true,
    "day": "12/22 00:33",
-   "channels": []
-  },
-  {
-   "commission_pct": 0.6,
-   "estimated_commission_krw": 91,
-   "id": "1d87b564bb",
-   "name": "AHC 온리포맨 블루 토너 150ml+로션 150ml 2종세트 +증정",
-   "price": 15120,
-   "label": "쿠폰가",
-   "was": 24000,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4445756972",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/22 00:32",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "763dd81993",
-   "name": "깨끗한나라 순수프리미엄 더클래스 화장지 30m 30롤 x 2팩 + 네이버페이 2천원",
-   "price": 28900,
-   "label": "",
-   "was": null,
-   "mall": "오늘의집",
-   "url": "https://store.ohou.se/goods/3598081",
-   "button": "오늘의집에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/22 00:32",
    "channels": []
   },
   {
@@ -2396,29 +2253,11 @@
    "program": "affiliate",
    "overseas": null,
    "changed": false,
-   "photo": true,
+   "photo": false,
    "day": "12/21 21:28",
    "channels": [
     "tt"
    ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "e1e9600261",
-   "name": "센소브라이트 오리지널 시린이 브라이트닝 치약, 10...",
-   "price": 13660,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/9334546684?itemId=27678577445&vendorItemId=93866760568",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/21 21:28",
-   "channels": []
   },
   {
    "commission_pct": null,
@@ -2434,7 +2273,7 @@
    "program": "seller",
    "overseas": null,
    "changed": false,
-   "photo": true,
+   "photo": false,
    "day": "12/21 19:28",
    "channels": [
     "fb",
@@ -2543,7 +2382,7 @@
    "program": "seller",
    "overseas": null,
    "changed": false,
-   "photo": true,
+   "photo": false,
    "day": "12/21 14:04",
    "channels": [
     "ig",
@@ -2604,10 +2443,9 @@
    "program": "seller",
    "overseas": null,
    "changed": false,
-   "photo": true,
+   "photo": false,
    "day": "12/21 12:31",
    "channels": [
-    "ig",
     "tt"
    ]
   },
@@ -2632,42 +2470,6 @@
     "threads",
     "x"
    ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "a8d059f164",
-   "name": "조지루시 가열식 가습기 1.8L EE-MAH20K",
-   "price": 178900,
-   "label": "",
-   "was": null,
-   "mall": "지그재그",
-   "url": "https://zigzag.kr/catalog/products/172949494",
-   "button": "지그재그에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/21 11:03",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "6e773ffa40",
-   "name": "카리노재팬 소스야끼소바 생면 2인분 320g, 2개 (3...",
-   "price": 8740,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/181661401?itemId=520447216&vendorItemId=4344954161",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/21 11:02",
-   "channels": []
   },
   {
    "commission_pct": 1.4,
