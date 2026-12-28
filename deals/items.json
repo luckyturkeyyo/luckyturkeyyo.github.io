@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-28T21:10:06+09:00",
+ "updated": "2026-12-28T21:16:40+09:00",
  "items": [
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "31b49fa9b1",
+   "name": "고양이 장난감",
+   "price": 6500,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/11581439034",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": false,
+   "day": "12/28 21:16",
+   "channels": [
+    "yt"
+   ]
+  },
   {
    "commission_pct": 3,
    "estimated_commission_krw": 249,
@@ -66,7 +86,7 @@
    "program": "affiliate",
    "overseas": null,
    "changed": false,
-   "photo": false,
+   "photo": true,
    "day": "12/28 17:37",
    "channels": [
     "blog",
