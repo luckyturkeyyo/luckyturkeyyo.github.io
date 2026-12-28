@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-28T15:35:17+09:00",
+ "updated": "2026-12-28T15:40:09+09:00",
  "items": [
+  {
+   "commission_pct": 7,
+   "estimated_commission_krw": 1351,
+   "id": "517711a55b",
+   "name": "창문 스퀴지",
+   "price": 19300,
+   "label": "",
+   "was": null,
+   "mall": "알리익스프레스",
+   "url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3LMW1de&dl_target_url=https%3A%2F%2Fko.aliexpress.com%2Fitem%2F1005010285103822.html",
+   "button": "알리에서 보기",
+   "program": "aliexpress",
+   "overseas": {
+    "product_id": "1005010285103822",
+    "ship_days": 10,
+    "ship_min": 8,
+    "ship_fee": 1300,
+    "options": 1
+   },
+   "changed": false,
+   "photo": true,
+   "day": "12/28 15:40",
+   "channels": []
+  },
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
