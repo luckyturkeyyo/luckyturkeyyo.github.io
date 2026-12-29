@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-29T19:29:37+09:00",
+ "updated": "2026-12-29T19:30:29+09:00",
  "items": [
+  {
+   "commission_pct": 18.0,
+   "estimated_commission_krw": 4986,
+   "id": "83ae7acca2",
+   "name": "밀대걸레",
+   "price": 27700,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1033036931659172?channelProductNo=13688050931&ac=crtshp&cid=1017768304082656&ctid=1033037052250624",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/29 19:29",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
@@ -275,28 +298,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 4986,
-   "id": "83ae7acca2",
-   "name": "밀대걸레",
-   "price": 27700,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brandconnect.naver.com/affiliates/1033036931659172?channelProductNo=13688050931&ac=crtshp&cid=1017768304082656&ctid=1033037052250624",
-   "button": "네이버에서 보기",
-   "program": "naver_shopping_connect",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/29 09:05",
-   "channels": [
-    "fb",
-    "ig",
-    "yt"
    ]
   },
   {
