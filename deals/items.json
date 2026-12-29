@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-29T11:33:58+09:00",
+ "updated": "2026-12-29T11:37:27+09:00",
  "items": [
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 266,
-   "id": "209ce231d0",
-   "name": "순샘 베이킹소다 피톤치드향 주방세제 리필, 1.4L, 3개",
-   "price": 8850,
-   "label": "",
-   "was": 20700,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jRJu27Vzpc",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/29 11:33",
-   "channels": []
-  },
   {
    "commission_pct": 5.0,
    "estimated_commission_krw": 1308,
@@ -34,11 +16,30 @@
    "overseas": null,
    "changed": false,
    "photo": true,
-   "day": "12/29 11:14",
+   "day": "12/29 11:36",
    "channels": [
+    "fb",
     "ig",
     "yt"
    ]
+  },
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 266,
+   "id": "209ce231d0",
+   "name": "순샘 베이킹소다 피톤치드향 주방세제 리필, 1.4L, 3개",
+   "price": 8850,
+   "label": "",
+   "was": 20700,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jRJu27Vzpc",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": true,
+   "photo": true,
+   "day": "12/29 11:33",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -2362,7 +2363,6 @@
    "photo": false,
    "day": "12/22 12:30",
    "channels": [
-    "fb",
     "tt"
    ]
   },
