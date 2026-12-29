@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:12:02+09:00",
+ "updated": "2026-12-30T00:45:03+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -1803,24 +1803,6 @@
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
-   "id": "0cd9a175b0",
-   "name": "국내산 한돈 목살 1kg",
-   "price": 19900,
-   "label": "",
-   "was": 33900,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/thankyoufarmers/products/13629146365",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/25 13:13",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
    "id": "9dc4c7ca47",
    "name": "블랙야크 퀄팅 하이넥 구스다운 자켓",
    "price": 65860,
@@ -2065,24 +2047,6 @@
     "tt",
     "yt"
    ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "2084ebc2ec",
-   "name": "페레로 로쉐 콜렉션 T24",
-   "price": 24900,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/maeil/products/6050460350",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/24 14:32",
-   "channels": []
   },
   {
    "commission_pct": 1.4,
@@ -2394,30 +2358,11 @@
    "program": "affiliate",
    "overseas": null,
    "changed": false,
-   "photo": true,
+   "photo": false,
    "day": "12/23 09:04",
    "channels": [
-    "ig",
-    "yt"
+    "ig"
    ]
-  },
-  {
-   "commission_pct": 0.6,
-   "estimated_commission_krw": 77,
-   "id": "dcbcc1cd26",
-   "name": "아이깨끗해 핸드워시 본품 용기 490ml 본품 용...",
-   "price": 12900,
-   "label": "쿠폰가",
-   "was": 20840,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4646524115",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/23 00:32",
-   "channels": []
   }
  ]
 }
