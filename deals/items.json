@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:19:24+09:00",
+ "updated": "2026-12-29T21:33:07+09:00",
  "items": [
   {
    "commission_pct": 1.4,
@@ -2391,26 +2391,6 @@
    "day": "12/22 22:40",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "c581bfe654",
-   "name": "비타500 이온킥 제로 이온음료 240ml 30개 (11,59...",
-   "price": 15190,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/9334645786?itemId=27678934353&vendorItemId=94640960410",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": false,
-   "day": "12/22 21:31",
-   "channels": [
-    "tt"
    ]
   }
  ]
