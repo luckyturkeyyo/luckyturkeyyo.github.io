@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-29T19:30:29+09:00",
+ "updated": "2026-12-29T19:47:04+09:00",
  "items": [
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 392,
+   "id": "d13262569a",
+   "name": "암바사 제로 by 환타, 345ml, 24개",
+   "price": 13050,
+   "label": "",
+   "was": 20900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jSjMoKgBfo",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/29 19:47",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "commission_pct": 18.0,
    "estimated_commission_krw": 4986,
@@ -2390,26 +2411,6 @@
    "day": "12/22 21:02",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "46370a24ec",
-   "name": "크리오 덴티메이트 시즌2 초극세모 칫솔 30개입...",
-   "price": 12900,
-   "label": "",
-   "was": null,
-   "mall": "카카오톡딜",
-   "url": "https://store.kakao.com/drclio/products/60203840",
-   "button": "카카오톡딜에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/22 19:33",
-   "channels": [
-    "tt"
    ]
   }
  ]
