@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-29T14:07:39+09:00",
+ "updated": "2026-12-29T14:09:47+09:00",
  "items": [
+  {
+   "commission_pct": 8.0,
+   "estimated_commission_krw": 792,
+   "id": "12fb011b1c",
+   "name": "스푼 양념통",
+   "price": 9900,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1033036931659169?channelProductNo=9881934301&ac=crtshp&cid=1017768304082656&ctid=1033037052250624",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/29 14:09",
+   "channels": []
+  },
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
