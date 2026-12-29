@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:14:03+09:00",
+ "updated": "2026-12-29T12:33:37+09:00",
  "items": [
   {
    "commission_pct": 3,
@@ -2383,26 +2383,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "e694f3da26",
-   "name": "허글리 새부리형 KF94 마스크 50매",
-   "price": 3400,
-   "label": "",
-   "was": null,
-   "mall": "카카오톡딜",
-   "url": "https://store.kakao.com/huggly/products/807494697",
-   "button": "카카오톡딜에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": false,
-   "day": "12/22 12:30",
-   "channels": [
-    "tt"
    ]
   }
  ]
