@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:07:56+09:00",
+ "updated": "2026-12-29T16:10:40+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -16,8 +16,10 @@
    "overseas": null,
    "changed": false,
    "photo": true,
-   "day": "12/29 16:07",
-   "channels": []
+   "day": "12/29 16:10",
+   "channels": [
+    "yt"
+   ]
   },
   {
    "commission_pct": null,
