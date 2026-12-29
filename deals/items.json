@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-29T21:37:45+09:00",
+ "updated": "2026-12-29T21:47:13+09:00",
  "items": [
+  {
+   "commission_pct": 18.0,
+   "estimated_commission_krw": 4986,
+   "id": "mungchi-1",
+   "name": "1화 · 스프레이 밀대",
+   "price": 27700,
+   "label": "",
+   "delivery": "배송비 별도",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1033036931659172?channelProductNo=13688050931&ac=crtshp&cid=1017768304082656",
+   "button": "상품 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/29 19:29",
+   "channels": [
+    "mungchi"
+   ],
+   "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 3749,
+   "id": "fed4fa4a79",
+   "name": "틴도우 강력한 8000pa 스마트 물걸레 로봇청소기+자동충전 2.0, 화이트, T12S",
+   "price": 124980,
+   "label": "",
+   "was": 246900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jSsm0kqQWy",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/29 21:47",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
   {
    "commission_pct": 1.4,
    "estimated_commission_krw": 518,
@@ -79,7 +123,7 @@
    "was": null,
    "mall": "네이버",
    "url": "https://brandconnect.naver.com/affiliates/1033036931659172?channelProductNo=13688050931&ac=crtshp&cid=1017768304082656",
-   "button": "네이버에서 보기",
+   "button": "상품 보기",
    "program": "naver_shopping_connect",
    "overseas": null,
    "changed": false,
