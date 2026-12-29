@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:44:59+09:00",
+ "updated": "2026-12-29T23:12:02+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -2435,27 +2435,6 @@
    "day": "12/22 23:13",
    "channels": [
     "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 564,
-   "id": "68fa97f917",
-   "name": "페레로로쉐 바 초콜릿 90g 6개+3개 골라담기",
-   "price": 40260,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2384056988",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/22 22:47",
-   "channels": [
     "threads",
     "x"
    ]
