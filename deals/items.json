@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-29T11:45:58+09:00",
+ "updated": "2026-12-29T12:14:03+09:00",
  "items": [
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 188,
+   "id": "209ce231d0",
+   "name": "순샘 베이킹소다 피톤치드향 주방세제 리필, 1.4L, 3개",
+   "price": 6280,
+   "label": "",
+   "was": 20700,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jRJu27Vzpc",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/29 12:14",
+   "channels": [
+    "threads",
+    "x"
+   ]
+  },
   {
    "commission_pct": 3,
    "estimated_commission_krw": 228,
@@ -14,7 +35,7 @@
    "button": "쿠팡에서 보기",
    "program": "coupang",
    "overseas": null,
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/29 11:45",
    "channels": []
@@ -40,24 +61,6 @@
     "ig",
     "yt"
    ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 266,
-   "id": "209ce231d0",
-   "name": "순샘 베이킹소다 피톤치드향 주방세제 리필, 1.4L, 3개",
-   "price": 8850,
-   "label": "",
-   "was": 20700,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jRJu27Vzpc",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": true,
-   "photo": true,
-   "day": "12/29 11:33",
-   "channels": []
   },
   {
    "commission_pct": null,
@@ -2261,6 +2264,24 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 510,
+   "id": "b4bbe4560c",
+   "name": "코카콜라 오리지널 무라벨, 370ml, 24개",
+   "price": 16990,
+   "label": "",
+   "was": 28600,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jF7arNdSBo",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": true,
+   "photo": true,
+   "day": "12/22 18:01",
+   "channels": []
+  },
+  {
    "commission_pct": 1.4,
    "estimated_commission_krw": 595,
    "id": "612aab327c",
@@ -2382,27 +2403,6 @@
    "day": "12/22 12:30",
    "channels": [
     "tt"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 510,
-   "id": "b4bbe4560c",
-   "name": "코카콜라 오리지널 무라벨, 370ml, 24개",
-   "price": 16990,
-   "label": "",
-   "was": 28600,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jF7arNdSBo",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": true,
-   "photo": true,
-   "day": "12/22 12:13",
-   "channels": [
-    "threads",
-    "x"
    ]
   }
  ]
