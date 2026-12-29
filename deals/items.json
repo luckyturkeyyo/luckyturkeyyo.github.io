@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:12:38+09:00",
+ "updated": "2026-12-29T19:14:46+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -2022,17 +2022,17 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 3,
+   "estimated_commission_krw": 140,
    "id": "cfbf946f0d",
    "name": "포카칩 오리온 황치즈, 60g, 3개",
    "price": 4660,
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/9702148649?itemId=29028525542",
+   "url": "https://link.coupang.com/a/jSjROFGfdc",
    "button": "쿠팡에서 보기",
-   "program": "seller",
+   "program": "coupang",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -2103,17 +2103,17 @@
    "channels": []
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 3,
+   "estimated_commission_krw": 1176,
    "id": "009b5a8cc4",
    "name": "메이지 가르보 알알이 으깬 딸기 파우치, 58g, 1...",
    "price": 39200,
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/8079964724?itemId=25382387780",
+   "url": "https://link.coupang.com/a/jSjTBMDW3w",
    "button": "쿠팡에서 보기",
-   "program": "seller",
+   "program": "coupang",
    "overseas": null,
    "changed": false,
    "photo": true,
