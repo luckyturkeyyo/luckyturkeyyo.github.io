@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-29T15:06:13+09:00",
+ "updated": "2026-12-29T16:03:50+09:00",
  "items": [
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "4d29e692b3",
+   "name": "걸이형 접이식 주방 쓰레기통",
+   "price": 17900,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/13062087171",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/29 16:03",
+   "channels": []
+  },
   {
    "commission_pct": 8.0,
    "estimated_commission_krw": 792,
@@ -40,24 +58,6 @@
    "changed": false,
    "photo": true,
    "day": "12/29 14:07",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "4d29e692b3",
-   "name": "걸이형 접이식 주방 쓰레기통",
-   "price": 17900,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/13062087171",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/29 14:04",
    "channels": []
   },
   {
@@ -1865,6 +1865,24 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "2084ebc2ec",
+   "name": "페레로 로쉐 콜렉션 T24",
+   "price": 24900,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/maeil/products/6050460350",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/24 14:32",
+   "channels": []
+  },
+  {
    "commission_pct": 1.4,
    "estimated_commission_krw": 980,
    "id": "b94b7a9a6c",
@@ -2401,29 +2419,7 @@
    "photo": true,
    "day": "12/22 16:12",
    "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "2084ebc2ec",
-   "name": "페레로 로쉐 콜렉션 T24",
-   "price": 24900,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/maeil/products/6050460350",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/22 15:34",
-   "channels": [
-    "yt"
+    "blog"
    ]
   }
  ]
