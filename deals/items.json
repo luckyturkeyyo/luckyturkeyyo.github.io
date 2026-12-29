@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-29T13:07:12+09:00",
+ "updated": "2026-12-29T13:08:29+09:00",
  "items": [
+  {
+   "commission_pct": 18.0,
+   "estimated_commission_krw": 1170,
+   "id": "31b49fa9b1",
+   "name": "고양이 장난감",
+   "price": 6500,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1033036931659171?channelProductNo=11581439034&ac=crtshp&cid=1017768304082656&ctid=1033037052250624",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/29 13:08",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
   {
    "commission_pct": 3,
    "estimated_commission_krw": 188,
@@ -149,28 +172,6 @@
    "day": "12/29 00:36",
    "channels": [
     "fb",
-    "yt"
-   ]
-  },
-  {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 1170,
-   "id": "31b49fa9b1",
-   "name": "고양이 장난감",
-   "price": 6500,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brandconnect.naver.com/affiliates/1033036931659171?channelProductNo=11581439034&ac=crtshp&cid=1017768304082656&ctid=1033037052250624",
-   "button": "네이버에서 보기",
-   "program": "naver_shopping_connect",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/28 22:42",
-   "channels": [
-    "fb",
-    "tt",
     "yt"
    ]
   },
