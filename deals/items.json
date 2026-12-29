@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-29T21:34:00+09:00",
+ "updated": "2026-12-29T21:37:45+09:00",
  "items": [
+  {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 518,
+   "id": "ac19f9763b",
+   "name": "펩시콜라 제로슈거 라임/제로카페인 355ml 48캔 (2...",
+   "price": 37000,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2795052715",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/29 21:36",
+   "channels": [
+    "fb",
+    "ig",
+    "threads",
+    "x",
+    "yt"
+   ]
+  },
   {
    "commission_pct": 5.0,
    "estimated_commission_krw": 1308,
@@ -21,29 +45,6 @@
     "fb",
     "ig",
     "tt",
-    "yt"
-   ]
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 518,
-   "id": "ac19f9763b",
-   "name": "펩시콜라 제로슈거 라임/제로카페인 355ml 48캔 (2...",
-   "price": 37000,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2795052715",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/29 21:04",
-   "channels": [
-    "ig",
-    "threads",
-    "x",
     "yt"
    ]
   },
