@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-29T14:04:26+09:00",
+ "updated": "2026-12-29T14:07:39+09:00",
  "items": [
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "1e950746cd",
+   "name": "미끄럼방지플라스틱발판 다용도실바닥 샤워실바닥 목욕탕매트",
+   "price": 1680,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/7247184000",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/29 14:07",
+   "channels": []
+  },
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
@@ -2383,26 +2401,6 @@
    "day": "12/22 15:34",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "785ab99b10",
-   "name": "TCL 27C2A QD-MiniLED 게이밍 모니터",
-   "price": 466570,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/9520112754?itemId=28378925981&vendorItemId=95330650796",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/22 14:04",
-   "channels": [
-    "ig"
    ]
   }
  ]
