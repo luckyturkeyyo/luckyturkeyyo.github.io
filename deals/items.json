@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T23:37:15+09:00",
+ "updated": "2026-12-30T00:05:54+09:00",
  "items": [
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 4986,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "mungchi-1",
    "name": "1화 · 스프레이 밀대",
    "price": 27700,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "1b6939403f",
+   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
+   "price": 35900,
+   "label": "",
+   "was": null,
+   "mall": "무신사",
+   "url": "https://www.musinsa.com/products/8061057",
+   "button": "무신사에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 00:05",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -112,8 +130,8 @@
    ]
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 1308,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "2e00271789",
    "name": "샤워기 헤드",
    "price": 26150,
@@ -156,8 +174,8 @@
    ]
   },
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 4986,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "83ae7acca2",
    "name": "밀대걸레",
    "price": 27700,
@@ -222,8 +240,8 @@
    ]
   },
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 5051,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "c70de8dc92",
    "name": "머그 워머",
    "price": 28060,
@@ -303,8 +321,8 @@
    "channels": []
   },
   {
-   "commission_pct": 8.0,
-   "estimated_commission_krw": 792,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "12fb011b1c",
    "name": "스푼 양념통",
    "price": 9900,
@@ -348,8 +366,8 @@
    ]
   },
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 1170,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "31b49fa9b1",
    "name": "고양이 장난감",
    "price": 6500,
@@ -868,8 +886,8 @@
    ]
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 195,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "a39d434e64",
    "name": "데일리원 칼마디 영양제 30정",
    "price": 3900,
@@ -901,24 +919,6 @@
    "changed": false,
    "photo": true,
    "day": "12/27 16:07",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "1b6939403f",
-   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
-   "price": 35900,
-   "label": "",
-   "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/8061057",
-   "button": "무신사에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/27 16:05",
    "channels": []
   },
   {
@@ -2352,9 +2352,8 @@
    "overseas": null,
    "changed": false,
    "photo": true,
-   "day": "12/23 11:16",
+   "day": "12/23 11:15",
    "channels": [
-    "blog",
     "threads",
     "x"
    ]
