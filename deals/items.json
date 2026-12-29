@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-29T16:47:18+09:00",
+ "updated": "2026-12-29T17:07:50+09:00",
  "items": [
+  {
+   "commission_pct": 18.0,
+   "estimated_commission_krw": 5051,
+   "id": "c70de8dc92",
+   "name": "머그 워머",
+   "price": 28060,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1033036931659170?channelProductNo=13921343861&ac=crtshp&cid=1017768304082656&ctid=1033037052250624",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/29 17:07",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
   {
    "commission_pct": 3,
    "estimated_commission_krw": 210,
@@ -21,28 +44,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 5051,
-   "id": "c70de8dc92",
-   "name": "머그 워머",
-   "price": 28060,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brandconnect.naver.com/affiliates/1033036931659170?channelProductNo=13921343861&ac=crtshp&cid=1017768304082656&ctid=1033037052250624",
-   "button": "네이버에서 보기",
-   "program": "naver_shopping_connect",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/29 16:37",
-   "channels": [
-    "fb",
-    "tt",
-    "yt"
    ]
   },
   {
