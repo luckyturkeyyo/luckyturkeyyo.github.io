@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-29T21:33:07+09:00",
+ "updated": "2026-12-29T21:34:00+09:00",
  "items": [
+  {
+   "commission_pct": 5.0,
+   "estimated_commission_krw": 1308,
+   "id": "2e00271789",
+   "name": "샤워기 헤드",
+   "price": 26150,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1033036931659168?channelProductNo=13758005810&ac=crtshp&cid=1017768304082656",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/29 21:33",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
   {
    "commission_pct": 1.4,
    "estimated_commission_krw": 518,
@@ -299,28 +322,6 @@
    "photo": true,
    "day": "12/29 11:45",
    "channels": []
-  },
-  {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 1308,
-   "id": "2e00271789",
-   "name": "샤워기 헤드",
-   "price": 26150,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brandconnect.naver.com/affiliates/1033036931659168?channelProductNo=13758005810&ac=crtshp&cid=1017768304082656",
-   "button": "네이버에서 보기",
-   "program": "naver_shopping_connect",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/29 11:36",
-   "channels": [
-    "fb",
-    "ig",
-    "yt"
-   ]
   },
   {
    "commission_pct": 1.26,
