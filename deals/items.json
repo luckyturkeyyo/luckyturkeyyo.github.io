@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:38:04+09:00",
+ "updated": "2026-12-29T13:45:03+09:00",
  "items": [
   {
    "commission_pct": 1.26,
@@ -2386,27 +2386,6 @@
    "channels": [
     "ig",
     "yt"
-   ]
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 1792,
-   "id": "b1d7c8f8b0",
-   "name": "컬롬비아 인터체인지 3IN1 방수 자켓 WE6198 127,300원/무료",
-   "price": 127970,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLE1222992565%3FsitmNo%3DLE1222992565_1339836355",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/22 13:42",
-   "channels": [
-    "threads",
-    "x"
    ]
   }
  ]
