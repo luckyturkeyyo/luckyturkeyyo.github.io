@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:05:12+09:00",
+ "updated": "2026-12-30T11:06:43+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -38,8 +38,9 @@
    "overseas": null,
    "changed": false,
    "photo": true,
-   "day": "12/30 11:05",
+   "day": "12/30 11:06",
    "channels": [
+    "ig",
     "yt"
    ]
   },
@@ -1693,6 +1694,24 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 500,
+   "id": "7aab7df955",
+   "name": "파워에이드 마운틴블라스트 무라벨 355ml 20개 (12,...",
+   "price": 16650,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jR6Z9U0W1k",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/25 20:05",
+   "channels": []
+  },
+  {
    "commission_pct": 1.4,
    "estimated_commission_krw": 417,
    "id": "26447de014",
@@ -2347,26 +2366,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 500,
-   "id": "7aab7df955",
-   "name": "파워에이드 마운틴블라스트 무라벨 355ml 20개 (12,...",
-   "price": 16650,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jR6Z9U0W1k",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/23 11:05",
-   "channels": [
-    "yt"
    ]
   }
  ]
