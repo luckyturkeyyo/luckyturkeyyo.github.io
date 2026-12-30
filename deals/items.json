@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:04:06+09:00",
+ "updated": "2026-12-30T09:05:42+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,28 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "ebb8c8cae0",
+   "name": "암바사 제로 밀크소다 345ml 24캔",
+   "price": 13050,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://dealbago.com/deal/15154225",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 09:05",
+   "channels": [
+    "fb",
+    "ig",
+    "yt"
+   ]
   },
   {
    "commission_pct": 0.6,
@@ -78,27 +100,6 @@
    "photo": true,
    "day": "12/30 00:05",
    "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "ebb8c8cae0",
-   "name": "암바사 제로 밀크소다 345ml 24캔",
-   "price": 13050,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://dealbago.com/deal/15154225",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/29 23:36",
-   "channels": [
-    "fb",
-    "yt"
-   ]
   },
   {
    "commission_pct": 1.4,
@@ -2342,26 +2343,6 @@
    "day": "12/23 11:05",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 672,
-   "id": "bedd01db35",
-   "name": "아워홈 온더고 10팩 세트 골라담기",
-   "price": 48000,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2692521082",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": false,
-   "day": "12/23 09:04",
-   "channels": [
-    "ig"
    ]
   }
  ]
