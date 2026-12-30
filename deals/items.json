@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:33:07+09:00",
+ "updated": "2026-12-30T12:33:41+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -24,6 +24,29 @@
    "link_check": "OK"
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "4d29e692b3",
+   "name": "걸이형 접이식 주방 쓰레기통",
+   "price": 17900,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/13062087171",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 12:33",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
+  {
    "commission_pct": 3,
    "estimated_commission_krw": 533,
    "id": "4a7fee01aa",
@@ -42,28 +65,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "4d29e692b3",
-   "name": "걸이형 접이식 주방 쓰레기통",
-   "price": 17900,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/13062087171",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/30 11:36",
-   "channels": [
-    "fb",
-    "ig",
-    "yt"
    ]
   },
   {
