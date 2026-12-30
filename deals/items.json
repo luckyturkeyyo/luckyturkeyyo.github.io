@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:13:33+09:00",
+ "updated": "2026-12-30T14:15:14+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "953233d00f",
+   "name": "질레트 프로쉴드 칠 면도날 16입 + 면도기...",
+   "price": 69900,
+   "label": "",
+   "was": null,
+   "mall": "오늘의집",
+   "url": "https://store.ohou.se/goods/2873035",
+   "button": "오늘의집에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 14:15",
+   "channels": []
   },
   {
    "commission_pct": null,
