@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:06:29+09:00",
+ "updated": "2026-12-30T23:06:55+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -25,10 +25,28 @@
   },
   {
    "commission_pct": 1.4,
-   "estimated_commission_krw": 420,
+   "estimated_commission_krw": 8068,
+   "id": "0f96c82e75",
+   "name": "한샘 아임빅 수납침대SS 일반헤드형(컬러8종)+노뜨 컴포트",
+   "price": 576300,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO1263605103",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 23:06",
+   "channels": []
+  },
+  {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 658,
    "id": "fdd1b17057",
    "name": "이용대의 스매시카츠(왕치즈돈까스) 400g 5팩",
-   "price": 29990,
+   "price": 47020,
    "label": "",
    "was": 49000,
    "mall": "롯데온",
@@ -36,7 +54,7 @@
    "button": "롯데온에서 보기",
    "program": "affiliate",
    "overseas": null,
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/30 23:06",
    "channels": []
