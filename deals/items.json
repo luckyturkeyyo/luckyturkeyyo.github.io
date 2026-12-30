@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:13:38+09:00",
+ "updated": "2026-12-31T01:15:56+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": 10.5,
+   "estimated_commission_krw": 2825,
+   "id": "ae06acd229",
+   "name": "뉴케어 스포식스 프로틴 쉐이크 고소율무 1박스",
+   "price": 26900,
+   "label": "",
+   "was": null,
+   "mall": "대상웰라이프",
+   "url": "https://click.linkprice.com/click.php?m=dswellife&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.wellife.co.kr%2Fproducts%2Fview%2FG2001004153",
+   "button": "대상웰라이프에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 01:15",
+   "channels": []
   },
   {
    "commission_pct": 0.6,
