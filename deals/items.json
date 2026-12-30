@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:08:34+09:00",
+ "updated": "2026-12-31T01:09:40+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "2f9c9892aa",
+   "name": "이금기 저당굴소스, 290g, 1개",
+   "price": 6700,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/9784001078?itemId=29292463102&vendorItemId=96208538292",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 01:09",
+   "channels": []
   },
   {
    "commission_pct": 0.6,
