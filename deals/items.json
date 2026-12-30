@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:07:34+09:00",
+ "updated": "2026-12-31T01:08:34+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -24,12 +24,30 @@
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 95,
+   "id": "f905d76742",
+   "name": "동원 고등어 300g 5캔",
+   "price": 15860,
+   "label": "쿠폰가",
+   "was": null,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1587637525",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 01:08",
+   "channels": []
+  },
+  {
    "commission_pct": 1.4,
-   "estimated_commission_krw": 516,
+   "estimated_commission_krw": 587,
    "id": "937e247634",
-   "name": "우거지 접짝뼈감자탕 2.3kg x 4팩",
-   "price": 36840,
-   "label": "",
+   "name": "우거지 접짝뼈 감자탕 2.3kg x 4팩",
+   "price": 41900,
+   "label": "판매가",
    "was": null,
    "mall": "롯데온",
    "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2826194918",
