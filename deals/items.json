@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:45:03+09:00",
+ "updated": "2026-12-30T14:02:49+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "da8c142543",
+   "name": "수동 회전채칼 손잡이형 야채슬라이서 당근 오이 채썰기 채소 손질 주방도구",
+   "price": 71800,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/13895899644",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 14:02",
+   "channels": []
   },
   {
    "commission_pct": 1.4,
