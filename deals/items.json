@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:12:02+09:00",
+ "updated": "2026-12-30T22:35:42+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,27 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 235,
+   "id": "7dfc9c6011",
+   "name": "스페클로 기모 롱드로즈 3장세트 (/무료)",
+   "price": 16780,
+   "label": "",
+   "was": 33000,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2838775259",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 22:35",
+   "channels": [
+    "threads",
+    "x"
+   ]
   },
   {
    "commission_pct": 3,
@@ -2504,26 +2525,6 @@
    "day": "12/23 22:42",
    "channels": [
     "yt"
-   ]
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 558,
-   "id": "1f85b17e40",
-   "name": "네파 남녀공용 컴포워크 패딩 슬립온 방한화 7MG7685",
-   "price": 39870,
-   "label": "",
-   "was": 59500,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fm%2Fproduct%2FPD73493954",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/23 22:33",
-   "channels": [
-    "threads"
    ]
   }
  ]
