@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:18:07+09:00",
+ "updated": "2026-12-31T04:35:24+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -26,9 +26,27 @@
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
+   "id": "0cd7fc8de2",
+   "name": "삼성전자 갤럭시 A57 5G 글로벌판 128G",
+   "price": 604897,
+   "label": "",
+   "was": null,
+   "mall": "신세계몰",
+   "url": "https://mall.shinsegae.com/item/itemView.ssg?itemId=1000822560709",
+   "button": "신세계몰에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 04:35",
+   "channels": []
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "b9e12e6576",
    "name": "샤오미 미지아 대용량 가습기 4L",
-   "price": 18470,
+   "price": 20250,
    "label": "",
    "was": null,
    "mall": "쿠팡",
@@ -36,7 +54,7 @@
    "button": "쿠팡에서 보기",
    "program": "seller",
    "overseas": null,
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/31 04:18",
    "channels": []
