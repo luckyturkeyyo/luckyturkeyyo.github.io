@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:45:59+09:00",
+ "updated": "2026-12-30T22:46:27+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 5.0,
+   "estimated_commission_krw": 195,
+   "id": "a39d434e64",
+   "name": "데일리원 칼마디 영양제 30정",
+   "price": 3900,
+   "label": "",
+   "was": 10000,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1032815776388419?channelProductNo=13364325539&ac=crtshp&cid=1017768304082656",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 22:46",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -1350,24 +1368,6 @@
     "threads",
     "x"
    ]
-  },
-  {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 195,
-   "id": "a39d434e64",
-   "name": "데일리원 칼마디 영양제 30정",
-   "price": 3900,
-   "label": "",
-   "was": 10000,
-   "mall": "네이버",
-   "url": "https://brandconnect.naver.com/affiliates/1032815776388419?channelProductNo=13364325539&ac=crtshp&cid=1017768304082656",
-   "button": "네이버에서 보기",
-   "program": "naver_shopping_connect",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/27 16:08",
-   "channels": []
   },
   {
    "commission_pct": 3,
