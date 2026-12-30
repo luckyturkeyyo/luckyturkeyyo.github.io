@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:34:50+09:00",
+ "updated": "2026-12-30T17:37:49+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,27 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 356,
+   "id": "5bcffeb3e9",
+   "name": "본죽 대용량 부추 꼬막무침 500g 2팩 (22,900원)...",
+   "price": 25440,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2602632821",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 17:37",
+   "channels": [
+    "threads",
+    "x"
+   ]
   },
   {
    "commission_pct": null,
