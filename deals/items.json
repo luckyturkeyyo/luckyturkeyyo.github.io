@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:05:57+09:00",
+ "updated": "2026-12-30T18:07:27+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 18.0,
+   "estimated_commission_krw": 5292,
+   "id": "90e8677c70",
+   "name": "지니몰 물걸레 스프레이 먼지 밀대걸레 집청소 바닥 대걸레",
+   "price": 29400,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1033390813022660?channelProductNo=13161364419&ac=crtshp&cid=1017768304082656",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 18:07",
+   "channels": []
   },
   {
    "commission_pct": null,
