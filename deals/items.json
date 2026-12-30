@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:12:20+09:00",
+ "updated": "2026-12-30T21:14:07+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -2463,17 +2463,17 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 3,
+   "estimated_commission_krw": 140,
    "id": "cfbf946f0d",
    "name": "포카칩 오리온 황치즈, 60g, 3개",
    "price": 4660,
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/9702148649?itemId=29028525542",
+   "url": "https://link.coupang.com/a/jT7kjOWjuK",
    "button": "쿠팡에서 보기",
-   "program": "seller",
+   "program": "coupang",
    "overseas": null,
    "changed": false,
    "photo": true,
