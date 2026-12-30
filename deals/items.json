@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:09:34+09:00",
+ "updated": "2026-12-31T05:10:28+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -24,11 +24,29 @@
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
   },
   {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 376,
+   "id": "8b46cc84f7",
+   "name": "가시제거연구소 통 순살 가자미 밥상 생선까스 550g 2개",
+   "price": 26870,
+   "label": "",
+   "was": 42640,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2826132697",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 05:10",
+   "channels": []
+  },
+  {
    "commission_pct": null,
    "estimated_commission_krw": null,
    "id": "1ef56da6e4",
    "name": "가나 초코바 아몬드 43g 15개",
-   "price": 9020,
+   "price": 9270,
    "label": "",
    "was": null,
    "mall": "쿠팡",
@@ -36,7 +54,7 @@
    "button": "쿠팡에서 보기",
    "program": "seller",
    "overseas": null,
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/31 05:09",
    "channels": []
