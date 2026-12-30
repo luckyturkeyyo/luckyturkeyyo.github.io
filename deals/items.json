@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:37:04+09:00",
+ "updated": "2026-12-31T04:38:06+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -24,11 +24,29 @@
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "661748db36",
+   "name": "씨그램 레몬 무라벨, 350ml, 24개",
+   "price": 10010,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/8609383737?itemId=24969418996&vendorItemId=91587649353",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 04:38",
+   "channels": []
+  },
+  {
    "commission_pct": 1.4,
-   "estimated_commission_krw": 115,
+   "estimated_commission_krw": 125,
    "id": "907e903b49",
    "name": "트라이 프리컷 동내의 상하의세트",
-   "price": 8180,
+   "price": 8940,
    "label": "",
    "was": 39900,
    "mall": "롯데온",
@@ -36,7 +54,7 @@
    "button": "롯데온에서 보기",
    "program": "affiliate",
    "overseas": null,
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/31 04:37",
    "channels": []
