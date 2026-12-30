@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:43:58+09:00",
+ "updated": "2026-12-31T05:48:37+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "108a5cafb8",
+   "name": "사보텐 일본 정통 수제 등심 돈까스 15팩",
+   "price": 46500,
+   "label": "",
+   "was": null,
+   "mall": "카카오톡딜",
+   "url": "https://store.kakao.com/sabotenkorea/products/439602881?area=mainp&impression_id=air_store_talkdeal_main&big_ordnum=6",
+   "button": "카카오톡딜에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 05:48",
+   "channels": []
   },
   {
    "commission_pct": 1.4,
