@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:41:37+09:00",
+ "updated": "2026-12-30T22:42:42+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 18.0,
+   "estimated_commission_krw": 2725,
+   "id": "46945cd160",
+   "name": "앞유리 차량용 햇빛 가리개 우산 자동차 햇빛 자외선 차단",
+   "price": 15140,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1033390813022658?channelProductNo=13923038186&ac=crtshp&cid=1017768304082656",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 22:42",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -2504,26 +2522,6 @@
     "fb",
     "ig",
     "tt",
-    "yt"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 140,
-   "id": "cfbf946f0d",
-   "name": "포카칩 오리온 황치즈, 60g, 3개",
-   "price": 4660,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jT7kjOWjuK",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/23 22:42",
-   "channels": [
     "yt"
    ]
   }
