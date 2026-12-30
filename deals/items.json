@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:33:41+09:00",
+ "updated": "2026-12-30T12:45:26+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -24,6 +24,28 @@
    "link_check": "OK"
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 533,
+   "id": "4a7fee01aa",
+   "name": "코카콜라 제로 무라벨, 370ml, 24개",
+   "price": 17750,
+   "label": "",
+   "was": 28600,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jToo7FdQQ0",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 12:45",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
+  {
    "commission_pct": null,
    "estimated_commission_krw": null,
    "id": "4d29e692b3",
@@ -44,27 +66,6 @@
     "ig",
     "tt",
     "yt"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 533,
-   "id": "4a7fee01aa",
-   "name": "코카콜라 제로 무라벨, 370ml, 24개",
-   "price": 17750,
-   "label": "",
-   "was": 28600,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jToo7FdQQ0",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/30 12:13",
-   "channels": [
-    "threads",
-    "x"
    ]
   },
   {
