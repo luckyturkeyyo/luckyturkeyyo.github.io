@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:07:27+09:00",
+ "updated": "2026-12-30T18:10:53+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "060b84257e",
+   "name": "제주 서귀포 레드향 로얄과 2kg",
+   "price": 15900,
+   "label": "",
+   "was": null,
+   "mall": "카카오톡딜",
+   "url": "https://store.kakao.com/sinsundammarket/products/832673259",
+   "button": "카카오톡딜에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 18:10",
+   "channels": []
   },
   {
    "commission_pct": 18.0,
