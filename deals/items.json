@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:44:41+09:00",
+ "updated": "2026-12-31T03:47:18+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "09d1ef164a",
+   "name": "모도리 스텐 칼블럭 5종 세트",
+   "price": 165000,
+   "label": "",
+   "was": null,
+   "mall": "오늘의집",
+   "url": "https://store.ohou.se/goods/1055072",
+   "button": "오늘의집에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 03:47",
+   "channels": []
   },
   {
    "commission_pct": 1.4,
