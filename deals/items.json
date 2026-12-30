@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:42:42+09:00",
+ "updated": "2026-12-30T22:45:44+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "a42212e3c9",
+   "name": "CX PRO 매직타워 N 자동먼지비움 무선청소기",
+   "price": 299000,
+   "label": "",
+   "was": null,
+   "mall": "오늘의집",
+   "url": "https://store.ohou.se/goods/1404699",
+   "button": "오늘의집에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 22:45",
+   "channels": []
   },
   {
    "commission_pct": 18.0,
