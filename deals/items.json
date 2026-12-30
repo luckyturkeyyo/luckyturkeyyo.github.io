@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:12:02+09:00",
+ "updated": "2026-12-30T17:34:50+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -24,6 +24,29 @@
    "link_check": "OK"
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "fc0ceac468",
+   "name": "필드웰/까스텔바작 남성 플리스 반집업 외 겨울의류 모음",
+   "price": 11600,
+   "label": "",
+   "was": null,
+   "mall": "카카오톡딜",
+   "url": "https://store.kakao.com/ablecorp12/products/828569230",
+   "button": "카카오톡딜에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 17:34",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
+  {
    "commission_pct": 3,
    "estimated_commission_krw": 605,
    "id": "9c152c18b4",
@@ -43,28 +66,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "fc0ceac468",
-   "name": "필드웰/까스텔바작 남성 플리스 반집업 외 겨울의류 모음",
-   "price": 11600,
-   "label": "",
-   "was": null,
-   "mall": "카카오톡딜",
-   "url": "https://store.kakao.com/ablecorp12/products/828569230",
-   "button": "카카오톡딜에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/30 15:04",
-   "channels": [
-    "fb",
-    "ig",
-    "yt"
    ]
   },
   {
