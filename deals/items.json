@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:02:59+09:00",
+ "updated": "2026-12-30T18:05:57+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "d742232eee",
+   "name": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 오키드...",
+   "price": 36480,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/6792297030?itemId=19539274222&vendorItemId=86701661687",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 18:05",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -123,24 +141,6 @@
    "changed": false,
    "photo": true,
    "day": "12/30 14:15",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "d742232eee",
-   "name": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 오키드...",
-   "price": 36480,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/6792297030?itemId=19539274222&vendorItemId=86701661687",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/30 14:13",
    "channels": []
   },
   {
@@ -2479,27 +2479,6 @@
    "photo": true,
    "day": "12/23 21:05",
    "channels": []
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 1176,
-   "id": "009b5a8cc4",
-   "name": "메이지 가르보 알알이 으깬 딸기 파우치, 58g, 1...",
-   "price": 39200,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jSjTBMDW3w",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/23 18:05",
-   "channels": [
-    "ig",
-    "yt"
-   ]
   }
  ]
 }
