@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:38:57+09:00",
+ "updated": "2026-12-31T01:43:07+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -26,9 +26,45 @@
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
+   "id": "67cecfb2e7",
+   "name": "버티고 욕실코너선반 2개 무타공 원터치 화장실선반",
+   "price": 29800,
+   "label": "",
+   "was": null,
+   "mall": "GS SHOP",
+   "url": "https://m.gsshop.com/prd/prd.gs?prdid=55857300",
+   "button": "GS SHOP에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 01:43",
+   "channels": []
+  },
+  {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 261,
+   "id": "e5b2ac41bc",
+   "name": "크로커다일 베이직 옴므 드로즈 5종세트 (16,840...",
+   "price": 18650,
+   "label": "",
+   "was": 219000,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2761778114",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 01:39",
+   "channels": []
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "38a27e2a59",
    "name": "한일 풀구성 유리 및 스텐 전동 멀티다지기 HSGC-400 마늘박피기",
-   "price": 46900,
+   "price": 49900,
    "label": "",
    "was": null,
    "mall": "GS SHOP",
@@ -36,7 +72,7 @@
    "button": "GS SHOP에서 보기",
    "program": "seller",
    "overseas": null,
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/31 01:38",
    "channels": []
