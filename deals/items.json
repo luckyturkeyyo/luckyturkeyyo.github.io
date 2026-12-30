@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:45:03+09:00",
+ "updated": "2026-12-31T01:04:54+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "1b6939403f",
+   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
+   "price": 35900,
+   "label": "",
+   "was": null,
+   "mall": "무신사",
+   "url": "https://www.musinsa.com/products/8061057",
+   "button": "무신사에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 01:04",
+   "channels": []
   },
   {
    "commission_pct": 0.6,
@@ -149,24 +167,6 @@
    "changed": false,
    "photo": true,
    "day": "12/30 22:42",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "1b6939403f",
-   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
-   "price": 35900,
-   "label": "",
-   "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/8061057",
-   "button": "무신사에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/30 22:41",
    "channels": []
   },
   {
