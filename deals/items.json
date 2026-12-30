@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:38:06+09:00",
+ "updated": "2026-12-31T04:39:16+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -24,11 +24,29 @@
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 8381,
+   "id": "6fa70cb4ae",
+   "name": "PowerColor RX 9070 XT Reaper 16GB 대...",
+   "price": 1396770,
+   "label": "쿠폰가",
+   "was": null,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4846569895",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 04:39",
+   "channels": []
+  },
+  {
    "commission_pct": null,
    "estimated_commission_krw": null,
    "id": "661748db36",
    "name": "씨그램 레몬 무라벨, 350ml, 24개",
-   "price": 10010,
+   "price": 13240,
    "label": "",
    "was": null,
    "mall": "쿠팡",
@@ -36,7 +54,7 @@
    "button": "쿠팡에서 보기",
    "program": "seller",
    "overseas": null,
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/31 04:38",
    "channels": []
