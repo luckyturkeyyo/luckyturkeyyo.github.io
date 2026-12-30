@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:31:13+09:00",
+ "updated": "2026-12-30T19:47:07+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,27 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 328,
+   "id": "12a9c9c436",
+   "name": "잘풀리는집 맥스 다용도 천연펄프 롤키친타올, 250매, 12개",
+   "price": 10940,
+   "label": "",
+   "was": 17900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jTYETnL0to",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 19:47",
+   "channels": [
+    "threads",
+    "x"
+   ]
   },
   {
    "commission_pct": null,
