@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:35:42+09:00",
+ "updated": "2026-12-30T22:40:16+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "1101113f40",
+   "name": "무탠다드 오버사이즈 스웨트셔츠",
+   "price": 11890,
+   "label": "",
+   "was": null,
+   "mall": "무신사",
+   "url": "https://www.musinsa.com/products/2705749",
+   "button": "무신사에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 22:40",
+   "channels": []
   },
   {
    "commission_pct": 1.4,
@@ -1378,24 +1396,6 @@
    "channels": [
     "yt"
    ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "1101113f40",
-   "name": "무탠다드 오버사이즈 스웨트셔츠",
-   "price": 11890,
-   "label": "",
-   "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/2705749",
-   "button": "무신사에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/27 14:04",
-   "channels": []
   },
   {
    "commission_pct": 0.6,
