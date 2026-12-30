@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:12:03+09:00",
+ "updated": "2026-12-31T00:45:03+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -77,24 +77,6 @@
    "changed": true,
    "photo": true,
    "day": "12/30 23:06",
-   "channels": []
-  },
-  {
-   "commission_pct": 0.6,
-   "estimated_commission_krw": 56,
-   "id": "b3f2b40bd9",
-   "name": "통증완화 사임당 자석패치 2박스",
-   "price": 9410,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2723813493",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/30 22:47",
    "channels": []
   },
   {
@@ -2116,42 +2098,6 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "7aab7df955",
-   "name": "파워에이드 마운틴블라스트 무라벨 355ml 20개 (12,...",
-   "price": 16650,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/8308528685?itemId=27308950254&vendorItemId=91742261291",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/25 20:05",
-   "channels": []
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 211,
-   "id": "11bb28a995",
-   "name": "100% 국내산 염통꼬치 800g (40개입)+꼬치소스 33...",
-   "price": 15040,
-   "label": "",
-   "was": 23800,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2831007992",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/25 20:05",
-   "channels": []
-  },
-  {
    "commission_pct": 1.4,
    "estimated_commission_krw": 417,
    "id": "26447de014",
@@ -2523,13 +2469,11 @@
    "program": "seller",
    "overseas": null,
    "changed": false,
-   "photo": true,
+   "photo": false,
    "day": "12/24 14:33",
    "channels": [
-    "fb",
     "ig",
-    "tt",
-    "yt"
+    "tt"
    ]
   },
   {
