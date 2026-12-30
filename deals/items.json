@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:14:25+09:00",
+ "updated": "2026-12-30T19:31:13+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -38,10 +38,11 @@
    "overseas": null,
    "changed": false,
    "photo": true,
-   "day": "12/30 19:04",
+   "day": "12/30 19:30",
    "channels": [
     "fb",
     "ig",
+    "tt",
     "yt"
    ]
   },
@@ -300,17 +301,17 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 5.0,
+   "estimated_commission_krw": 895,
    "id": "4d29e692b3",
    "name": "걸이형 접이식 주방 쓰레기통",
    "price": 17900,
    "label": "",
    "was": null,
    "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/13062087171",
+   "url": "https://brandconnect.naver.com/affiliates/1033523406317860?channelProductNo=13062087171&ac=crtshp&cid=1017768304082656",
    "button": "네이버에서 보기",
-   "program": "seller",
+   "program": "naver_shopping_connect",
    "overseas": null,
    "changed": false,
    "photo": true,
