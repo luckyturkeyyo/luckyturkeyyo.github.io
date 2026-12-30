@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:09:55+09:00",
+ "updated": "2026-12-30T14:13:33+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "d742232eee",
+   "name": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 오키드...",
+   "price": 36480,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/6792297030?itemId=19539274222&vendorItemId=86701661687",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 14:13",
+   "channels": []
   },
   {
    "commission_pct": null,
