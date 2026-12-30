@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:16:11+09:00",
+ "updated": "2026-12-31T01:38:57+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "38a27e2a59",
+   "name": "한일 풀구성 유리 및 스텐 전동 멀티다지기 HSGC-400 마늘박피기",
+   "price": 46900,
+   "label": "",
+   "was": null,
+   "mall": "GS SHOP",
+   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1004350844",
+   "button": "GS SHOP에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 01:38",
+   "channels": []
   },
   {
    "commission_pct": null,
