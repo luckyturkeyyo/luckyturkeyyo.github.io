@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:15:23+09:00",
+ "updated": "2026-12-31T04:16:32+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -26,6 +26,24 @@
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
+   "id": "7903396d04",
+   "name": "웅진 티즐 제로 피치우롱티, 500ml, 20개 (12,100...",
+   "price": 12100,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/6468147369?itemId=2780098324&vendorItemId=89609523257",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 04:16",
+   "channels": []
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "a12da58e5d",
    "name": "아이패드 에어 6세대 M2 13인치 WiFi 256gb",
    "price": 1264410,
@@ -36,7 +54,7 @@
    "button": "신세계몰에서 보기",
    "program": "seller",
    "overseas": null,
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/31 04:15",
    "channels": []
