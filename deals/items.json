@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:07:47+09:00",
+ "updated": "2026-12-31T04:11:28+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "44e37a4e02",
+   "name": "바에리 캐비어 30g",
+   "price": 25900,
+   "label": "",
+   "was": 65000,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/gorgeouscowofficial/products/6972970745",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 04:11",
+   "channels": []
   },
   {
    "commission_pct": null,
