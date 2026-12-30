@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:16:03+09:00",
+ "updated": "2026-12-30T13:40:10+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,28 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 2201,
+   "id": "8a513f5d90",
+   "name": "지이크 남성 프리미엄 울 정장세트 PLJ2000 (/무료배송)",
+   "price": 157210,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fm%2Fproduct%2FLE1222514467%3FsitmNo%3DLE1222514467_1336869552",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": false,
+   "day": "12/30 13:40",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
   },
   {
    "commission_pct": 3,
@@ -2349,26 +2371,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "a7ad1a803f",
-   "name": "마이쮸 포도 44g 15개",
-   "price": 8360,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/21010172?itemId=82026111&vendorItemId=3068758502",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/23 13:31",
-   "channels": [
-    "tt"
    ]
   }
  ]
