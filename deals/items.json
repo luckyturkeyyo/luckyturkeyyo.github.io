@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:05:16+09:00",
+ "updated": "2026-12-30T15:14:01+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,27 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 605,
+   "id": "9c152c18b4",
+   "name": "조지아 저당라떼 커피, 470ml, 24개",
+   "price": 20170,
+   "label": "",
+   "was": 46000,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jTot3PWObY",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/30 15:13",
+   "channels": [
+    "threads",
+    "x"
+   ]
   },
   {
    "commission_pct": null,
