@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:45:17+09:00",
+ "updated": "2026-12-31T19:48:08+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -26,9 +26,27 @@
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
+   "id": "cb26e5dc84",
+   "name": "신의주찹쌀순대 순대국 오리지널 600g 4팩",
+   "price": 21900,
+   "label": "",
+   "was": 33900,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/sinuijumall/products/13675272569",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 19:48",
+   "channels": []
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "d904716c1a",
    "name": "동아오츠카 나랑드사이다 제로 파인애플 캔 ...",
-   "price": 10950,
+   "price": 12600,
    "label": "",
    "was": null,
    "mall": "쿠팡",
@@ -36,7 +54,7 @@
    "button": "쿠팡에서 보기",
    "program": "seller",
    "overseas": null,
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/31 19:45",
    "channels": []
