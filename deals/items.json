@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:03:42+09:00",
+ "updated": "2026-12-31T21:06:01+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,42 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 18.0,
+   "estimated_commission_krw": 2725,
+   "id": "46945cd160",
+   "name": "앞유리 차량용 햇빛 가리개 우산 자동차 햇빛 자외선 차단",
+   "price": 15140,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1033390813022658?channelProductNo=13923038186&ac=crtshp&cid=1017768304082656",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 21:06",
+   "channels": []
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "1b6939403f",
+   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
+   "price": 35900,
+   "label": "",
+   "was": null,
+   "mall": "무신사",
+   "url": "https://www.musinsa.com/products/8061057",
+   "button": "무신사에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 21:03",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -1062,24 +1098,6 @@
    "channels": []
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "1b6939403f",
-   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
-   "price": 35900,
-   "label": "",
-   "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/8061057",
-   "button": "무신사에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 01:04",
-   "channels": []
-  },
-  {
    "commission_pct": 0.6,
    "estimated_commission_krw": 425,
    "id": "4348d27840",
@@ -1187,24 +1205,6 @@
    "changed": false,
    "photo": true,
    "day": "12/30 22:45",
-   "channels": []
-  },
-  {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 2725,
-   "id": "46945cd160",
-   "name": "앞유리 차량용 햇빛 가리개 우산 자동차 햇빛 자외선 차단",
-   "price": 15140,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brandconnect.naver.com/affiliates/1033390813022658?channelProductNo=13923038186&ac=crtshp&cid=1017768304082656",
-   "button": "네이버에서 보기",
-   "program": "naver_shopping_connect",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/30 22:42",
    "channels": []
   },
   {
@@ -3274,7 +3274,6 @@
    "day": "12/24 22:31",
    "channels": [
     "fb",
-    "ig",
     "tt"
    ]
   },
