@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:09:11+09:00",
+ "updated": "2026-12-31T19:11:31+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "f4101460a8",
+   "name": "크리에이티브 XF1",
+   "price": 189000,
+   "label": "",
+   "was": 299000,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/creative/products/13733901963",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 19:11",
+   "channels": []
   },
   {
    "commission_pct": 1.4,
