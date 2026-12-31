@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:36:45+09:00",
+ "updated": "2026-12-31T14:37:28+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "0cd7fc8de2",
+   "name": "삼성전자 갤럭시 A57 5G 글로벌판 128G",
+   "price": 604897,
+   "label": "",
+   "was": null,
+   "mall": "신세계몰",
+   "url": "https://mall.shinsegae.com/item/itemView.ssg?itemId=1000822560709",
+   "button": "신세계몰에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 14:37",
+   "channels": []
   },
   {
    "commission_pct": 0.6,
@@ -347,24 +365,6 @@
    "changed": true,
    "photo": true,
    "day": "12/31 04:37",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "0cd7fc8de2",
-   "name": "삼성전자 갤럭시 A57 5G 글로벌판 128G",
-   "price": 604897,
-   "label": "",
-   "was": null,
-   "mall": "신세계몰",
-   "url": "https://mall.shinsegae.com/item/itemView.ssg?itemId=1000822560709",
-   "button": "신세계몰에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 04:35",
    "channels": []
   },
   {
