@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:11:48+09:00",
+ "updated": "2026-12-31T19:14:11+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "94ebc80b79",
+   "name": "26년산 임실농협 행복드림 새청무 특등급 10kg",
+   "price": 32400,
+   "label": "",
+   "was": null,
+   "mall": "오늘의집",
+   "url": "https://store.ohou.se/goods/3942620",
+   "button": "오늘의집에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 19:14",
+   "channels": []
   },
   {
    "commission_pct": 10.5,
@@ -2947,17 +2965,17 @@
    ]
   },
   {
-   "commission_pct": 3,
-   "estimated_commission_krw": 756,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "02fe7d13a7",
    "name": "샤오미 미지아 s500 3헤드 전기면도기 (26,390원) ...",
    "price": 25200,
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jTYKdmH300",
+   "url": "https://www.coupang.com/vp/products/7544122968?itemId=19838912278&vendorItemId=86940491531",
    "button": "쿠팡에서 보기",
-   "program": "coupang",
+   "program": "seller",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -3229,28 +3247,6 @@
    "day": "12/24 20:31",
    "channels": [
     "tt"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 288,
-   "id": "323aee6e35",
-   "name": "곰곰 아메리카노 헤이즐넛, 100개입, 1개, 1g",
-   "price": 9590,
-   "label": "",
-   "was": 17500,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jJq8eP5hV6",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/24 19:13",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
    ]
   }
  ]
