@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:15:32+09:00",
+ "updated": "2026-12-31T11:05:59+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -21,7 +21,25 @@
    "channels": [
     "mungchi"
    ],
-   "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+   "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "1e950746cd",
+   "name": "미끄럼방지플라스틱발판 다용도실바닥 샤워실바닥 목욕탕매트",
+   "price": 1680,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/7247184000",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 11:05",
+   "channels": []
   },
   {
    "commission_pct": 1.4,
@@ -431,17 +449,17 @@
    "channels": []
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 12.0,
+   "estimated_commission_krw": 1176,
    "id": "c214ccad7e",
    "name": "무타공 화장실선반 접착식 욕실 일자 세면대 선반 정리대",
    "price": 9800,
    "label": "",
    "was": null,
    "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/6446144146",
+   "url": "https://brandconnect.naver.com/affiliates/1033744708537315?channelProductNo=6446144146&ac=crtshp&cid=1017768304082656",
    "button": "네이버에서 보기",
-   "program": "seller",
+   "program": "naver_shopping_connect",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -924,24 +942,6 @@
    "channels": []
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "1e950746cd",
-   "name": "미끄럼방지플라스틱발판 다용도실바닥 샤워실바닥 목욕탕매트",
-   "price": 1680,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/7247184000",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/30 18:02",
-   "channels": []
-  },
-  {
    "commission_pct": 1.4,
    "estimated_commission_krw": 356,
    "id": "5bcffeb3e9",
@@ -1062,17 +1062,17 @@
    "channels": []
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 5.0,
+   "estimated_commission_krw": 990,
    "id": "b7de5551e9",
    "name": "프리미엄 스탠드형 빗자루 쓰레받기 세트",
    "price": 19800,
    "label": "",
    "was": null,
    "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/11644241094",
+   "url": "https://brandconnect.naver.com/affiliates/1033744708537312?channelProductNo=11644241094&ac=crtshp&cid=1017768304082656",
    "button": "네이버에서 보기",
-   "program": "seller",
+   "program": "naver_shopping_connect",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -2881,12 +2881,9 @@
    "photo": true,
    "day": "12/24 22:31",
    "channels": [
-    "blog",
     "fb",
     "ig",
-    "threads",
     "tt",
-    "x",
     "yt"
    ]
   },
