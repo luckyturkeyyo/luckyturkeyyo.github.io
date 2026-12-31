@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:36:04+09:00",
+ "updated": "2026-12-31T12:45:41+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,28 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 296,
+   "id": "19a1689580",
+   "name": "이롬 황성주 박사의 국산콩 두유 검은콩, 190ml, 24개",
+   "price": 9860,
+   "label": "",
+   "was": 26900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jU3ji4QW29",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 12:45",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
   },
   {
    "commission_pct": 1.26,
@@ -47,27 +69,6 @@
     "tt",
     "x",
     "yt"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 296,
-   "id": "19a1689580",
-   "name": "이롬 황성주 박사의 국산콩 두유 검은콩, 190ml, 24개",
-   "price": 9860,
-   "label": "",
-   "was": 26900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jU3ji4QW29",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 12:13",
-   "channels": [
-    "threads",
-    "x"
    ]
   },
   {
