@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:48:08+09:00",
+ "updated": "2026-12-31T21:02:42+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "22ee16e6e8",
+   "name": "오뚜기 고소한 참기름, 500ml, 1개 (8,190원) (와...",
+   "price": 10500,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/7038376320?itemId=17397523742&vendorItemId=84566981630",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 21:02",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -93,24 +111,6 @@
    "changed": false,
    "photo": true,
    "day": "12/31 19:18",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "22ee16e6e8",
-   "name": "오뚜기 고소한 참기름, 500ml, 1개 (8,190원) (와...",
-   "price": 10500,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/7038376320?itemId=17397523742&vendorItemId=84566981630",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 19:16",
    "channels": []
   },
   {
@@ -208,7 +208,7 @@
    "estimated_commission_krw": null,
    "id": "84d692851f",
    "name": "마루짱 거친 한창 때기쓰네 우동108g 12개 (14,43...",
-   "price": 14430,
+   "price": 31240,
    "label": "",
    "was": null,
    "mall": "쿠팡",
@@ -216,7 +216,7 @@
    "button": "쿠팡에서 보기",
    "program": "seller",
    "overseas": null,
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/31 18:45",
    "channels": []
@@ -3293,8 +3293,7 @@
    "channels": [
     "fb",
     "ig",
-    "tt",
-    "yt"
+    "tt"
    ]
   },
   {
@@ -3317,26 +3316,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "c06ac8d361",
-   "name": "물걸레청소포 대형 청소 먼지 물티슈 4팩+밀대 ...",
-   "price": 10900,
-   "label": "",
-   "was": null,
-   "mall": "GS샵",
-   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1103672629",
-   "button": "GS샵에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/24 20:31",
-   "channels": [
-    "tt"
    ]
   }
  ]
