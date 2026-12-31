@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:36:31+09:00",
+ "updated": "2026-12-31T22:38:20+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,27 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "67cecfb2e7",
+   "name": "버티고 욕실코너선반 2개 무타공 원터치 화장실선반",
+   "price": 29800,
+   "label": "",
+   "was": null,
+   "mall": "GS SHOP",
+   "url": "https://m.gsshop.com/prd/prd.gs?prdid=55857300",
+   "button": "GS SHOP에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 22:37",
+   "channels": [
+    "fb",
+    "yt"
+   ]
   },
   {
    "commission_pct": 3,
@@ -62,26 +83,6 @@
    "channels": [
     "blog",
     "threads"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "67cecfb2e7",
-   "name": "버티고 욕실코너선반 2개 무타공 원터치 화장실선반",
-   "price": 29800,
-   "label": "",
-   "was": null,
-   "mall": "GS SHOP",
-   "url": "https://m.gsshop.com/prd/prd.gs?prdid=55857300",
-   "button": "GS SHOP에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 22:06",
-   "channels": [
-    "yt"
    ]
   },
   {
