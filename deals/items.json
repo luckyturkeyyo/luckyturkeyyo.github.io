@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:13:32+09:00",
+ "updated": "2026-12-31T22:36:31+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,26 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 348,
+   "id": "9b725038cf",
+   "name": "토레타 제로 이온음료, 900ml, 12개",
+   "price": 11600,
+   "label": "",
+   "was": 18100,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jU3tapGIrQ",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 22:36",
+   "channels": [
+    "threads"
+   ]
   },
   {
    "commission_pct": 3,
@@ -3296,26 +3316,6 @@
    "channels": [
     "fb",
     "yt"
-   ]
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 192,
-   "id": "96f86a8ef1",
-   "name": "스파오 릴랙스핏 셔츠",
-   "price": 13740,
-   "label": "",
-   "was": 19900,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2813916305",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/24 22:31",
-   "channels": [
-    "tt"
    ]
   }
  ]
