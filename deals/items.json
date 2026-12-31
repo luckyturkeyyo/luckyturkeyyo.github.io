@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:02:42+09:00",
+ "updated": "2026-12-31T21:03:42+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -26,24 +26,6 @@
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
-   "id": "22ee16e6e8",
-   "name": "오뚜기 고소한 참기름, 500ml, 1개 (8,190원) (와...",
-   "price": 10500,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/7038376320?itemId=17397523742&vendorItemId=84566981630",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 21:02",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
    "id": "cb26e5dc84",
    "name": "신의주찹쌀순대 순대국 오리지널 600g 4팩",
    "price": 21900,
@@ -56,7 +38,25 @@
    "overseas": null,
    "changed": false,
    "photo": true,
-   "day": "12/31 19:48",
+   "day": "12/31 21:03",
+   "channels": []
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "557b875b1f",
+   "name": "켈로그 프로틴 그래놀라 제로슈거 다크초코 350g...",
+   "price": 12400,
+   "label": "",
+   "was": 22960,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/kellogg/products/13750151940",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 21:02",
    "channels": []
   },
   {
@@ -291,24 +291,6 @@
    "changed": true,
    "photo": true,
    "day": "12/31 18:16",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "557b875b1f",
-   "name": "켈로그 프로틴 그래놀라 제로슈거 다크초코 350g...",
-   "price": 12400,
-   "label": "",
-   "was": 22960,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/kellogg/products/13750151940",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 18:09",
    "channels": []
   },
   {
