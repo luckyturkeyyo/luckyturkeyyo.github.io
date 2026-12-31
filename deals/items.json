@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:33:52+09:00",
+ "updated": "2026-12-31T21:43:27+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "5fcf5b682b",
+   "name": "내셔널지오그래픽 쿠온 아웃포켓 구스다운 N244UDW100 D BEIGE",
+   "price": 199000,
+   "label": "",
+   "was": null,
+   "mall": "무신사",
+   "url": "https://www.musinsa.com/products/4569028",
+   "button": "무신사에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 21:43",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -934,24 +952,6 @@
    "changed": true,
    "photo": true,
    "day": "12/31 04:15",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "5fcf5b682b",
-   "name": "내셔널지오그래픽 쿠온 아웃포켓 구스다운 N244UDW100 D BEIGE",
-   "price": 199000,
-   "label": "",
-   "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/4569028",
-   "button": "무신사에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 04:07",
    "channels": []
   },
   {
@@ -3274,7 +3274,6 @@
    "photo": true,
    "day": "12/24 22:31",
    "channels": [
-    "fb",
     "tt"
    ]
   },
