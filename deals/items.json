@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:45:11+09:00",
+ "updated": "2026-12-31T14:31:19+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "44e37a4e02",
+   "name": "바에리 캐비어 30g",
+   "price": 25900,
+   "label": "",
+   "was": 65000,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/gorgeouscowofficial/products/6972970745",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 14:31",
+   "channels": []
   },
   {
    "commission_pct": 3,
@@ -401,24 +419,6 @@
    "changed": false,
    "photo": true,
    "day": "12/31 04:12",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "44e37a4e02",
-   "name": "바에리 캐비어 30g",
-   "price": 25900,
-   "label": "",
-   "was": 65000,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/gorgeouscowofficial/products/6972970745",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 04:11",
    "channels": []
   },
   {
@@ -3020,9 +3020,7 @@
    "photo": true,
    "day": "12/24 17:30",
    "channels": [
-    "ig",
-    "tt",
-    "yt"
+    "tt"
    ]
   },
   {
@@ -3065,28 +3063,6 @@
    "day": "12/24 14:33",
    "channels": [
     "tt"
-   ]
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 980,
-   "id": "b94b7a9a6c",
-   "name": "아워홈 온더고 10팩+김치800g",
-   "price": 70000,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2834946287",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/24 14:10",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
    ]
   }
  ]
