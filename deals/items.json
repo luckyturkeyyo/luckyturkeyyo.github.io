@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:42:17+09:00",
+ "updated": "2026-12-31T19:45:17+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "d904716c1a",
+   "name": "동아오츠카 나랑드사이다 제로 파인애플 캔 ...",
+   "price": 10950,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/6987907142?itemId=17093078748&vendorItemId=84216258869",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 19:45",
+   "channels": []
   },
   {
    "commission_pct": null,
