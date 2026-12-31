@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:12:02+09:00",
+ "updated": "2027-01-01T01:40:12+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "1cf7b8b2d2",
+   "name": "수전 물받이 매트",
+   "price": 18560,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/13904680633",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/01 01:40",
+   "channels": []
   },
   {
    "commission_pct": 1.4,
