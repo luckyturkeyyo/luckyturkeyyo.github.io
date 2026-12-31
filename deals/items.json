@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:44:09+09:00",
+ "updated": "2026-12-31T22:06:54+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,44 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "67cecfb2e7",
+   "name": "버티고 욕실코너선반 2개 무타공 원터치 화장실선반",
+   "price": 29800,
+   "label": "",
+   "was": null,
+   "mall": "GS SHOP",
+   "url": "https://m.gsshop.com/prd/prd.gs?prdid=55857300",
+   "button": "GS SHOP에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 22:06",
+   "channels": [
+    "yt"
+   ]
+  },
+  {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 8569,
+   "id": "6fa70cb4ae",
+   "name": "PowerColor RX 9070 XT Reaper 16GB 대...",
+   "price": 1428130,
+   "label": "쿠폰가",
+   "was": null,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4846569895",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": true,
+   "photo": true,
+   "day": "12/31 21:44",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -865,24 +903,6 @@
    "channels": []
   },
   {
-   "commission_pct": 0.6,
-   "estimated_commission_krw": 8381,
-   "id": "6fa70cb4ae",
-   "name": "PowerColor RX 9070 XT Reaper 16GB 대...",
-   "price": 1396770,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4846569895",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 04:39",
-   "channels": []
-  },
-  {
    "commission_pct": null,
    "estimated_commission_krw": null,
    "id": "661748db36",
@@ -1006,24 +1026,6 @@
    "changed": false,
    "photo": true,
    "day": "12/31 03:44",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "67cecfb2e7",
-   "name": "버티고 욕실코너선반 2개 무타공 원터치 화장실선반",
-   "price": 29800,
-   "label": "",
-   "was": null,
-   "mall": "GS SHOP",
-   "url": "https://m.gsshop.com/prd/prd.gs?prdid=55857300",
-   "button": "GS SHOP에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 01:43",
    "channels": []
   },
   {
@@ -3293,28 +3295,6 @@
    "day": "12/24 22:31",
    "channels": [
     "tt"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 510,
-   "id": "090c7d7897",
-   "name": "농협안심한우 숙성등심 1등급 구이용 (냉장), 200g, 1개",
-   "price": 16990,
-   "label": "",
-   "was": 31760,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jJ9Oo1ypNc",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/24 21:46",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
    ]
   }
  ]
