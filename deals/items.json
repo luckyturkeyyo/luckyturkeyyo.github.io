@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T23:46:21+09:00",
+ "updated": "2027-01-01T00:05:53+09:00",
  "items": [
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 4986,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "mungchi-1",
    "name": "1화 · 스프레이 밀대",
    "price": 27700,
@@ -21,7 +21,45 @@
    "channels": [
     "mungchi"
    ],
-   "link_check": "OK"
+   "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 261,
+   "id": "e5b2ac41bc",
+   "name": "크로커다일 베이직 옴므 드로즈 5종세트 (16,840...",
+   "price": 18650,
+   "label": "",
+   "was": 219000,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2761778114",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/01 00:05",
+   "channels": [
+    "yt"
+   ]
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "1b6939403f",
+   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
+   "price": 35900,
+   "label": "",
+   "was": null,
+   "mall": "무신사",
+   "url": "https://www.musinsa.com/products/8061057",
+   "button": "무신사에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 23:46",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -78,8 +116,8 @@
    "channels": []
   },
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 2725,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "46945cd160",
    "name": "앞유리 차량용 햇빛 가리개 우산 자동차 햇빛 자외선 차단",
    "price": 15140,
@@ -347,8 +385,8 @@
    ]
   },
   {
-   "commission_pct": 12.0,
-   "estimated_commission_krw": 1176,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "c214ccad7e",
    "name": "무타공 화장실선반 접착식 욕실 일자 세면대 선반 정리대",
    "price": 9800,
@@ -434,24 +472,6 @@
    "changed": false,
    "photo": true,
    "day": "12/31 21:07",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "1b6939403f",
-   "name": "코듀로이 원턱 와이드 밴딩 팬츠 2팩",
-   "price": 35900,
-   "label": "",
-   "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/8061057",
-   "button": "무신사에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 21:03",
    "channels": []
   },
   {
@@ -653,8 +673,8 @@
    "channels": []
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 885,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "9494f08e58",
    "name": "다용도 여행용 파우치 8종 세트",
    "price": 17700,
@@ -1111,24 +1131,6 @@
    "channels": []
   },
   {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 261,
-   "id": "e5b2ac41bc",
-   "name": "크로커다일 베이직 옴므 드로즈 5종세트 (16,840...",
-   "price": 18650,
-   "label": "",
-   "was": 219000,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2761778114",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 01:39",
-   "channels": []
-  },
-  {
    "commission_pct": null,
    "estimated_commission_krw": null,
    "id": "38a27e2a59",
@@ -1257,8 +1259,8 @@
    "channels": []
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 345,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "a39d434e64",
    "name": "데일리원 칼마디 영양제 30정",
    "price": 6900,
@@ -1372,8 +1374,8 @@
    ]
   },
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 5292,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "90e8677c70",
    "name": "지니몰 물걸레 스프레이 먼지 밀대걸레 집청소 바닥 대걸레",
    "price": 29400,
@@ -1541,8 +1543,8 @@
    "channels": []
   },
   {
-   "commission_pct": 12.0,
-   "estimated_commission_krw": 1548,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "cf70f5474b",
    "name": "변기솔",
    "price": 12900,
@@ -1559,8 +1561,8 @@
    "channels": []
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 990,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "b7de5551e9",
    "name": "프리미엄 스탠드형 빗자루 쓰레받기 세트",
    "price": 19800,
@@ -1639,8 +1641,8 @@
    ]
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 895,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "4d29e692b3",
    "name": "걸이형 접이식 주방 쓰레기통",
    "price": 17900,
@@ -1793,8 +1795,8 @@
    ]
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 1308,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "2e00271789",
    "name": "샤워기 헤드",
    "price": 26150,
@@ -1837,8 +1839,8 @@
    ]
   },
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 4986,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "83ae7acca2",
    "name": "밀대걸레",
    "price": 27700,
@@ -1903,8 +1905,8 @@
    ]
   },
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 5051,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "c70de8dc92",
    "name": "머그 워머",
    "price": 28060,
@@ -1948,8 +1950,8 @@
    ]
   },
   {
-   "commission_pct": 8.0,
-   "estimated_commission_krw": 792,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "12fb011b1c",
    "name": "스푼 양념통",
    "price": 9900,
@@ -1993,8 +1995,8 @@
    ]
   },
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 1170,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "31b49fa9b1",
    "name": "고양이 장난감",
    "price": 6500,
@@ -2903,9 +2905,8 @@
    "overseas": null,
    "changed": false,
    "photo": true,
-   "day": "12/26 13:37",
+   "day": "12/26 13:36",
    "channels": [
-    "blog",
     "threads",
     "x"
    ]
