@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:09:34+09:00",
+ "updated": "2026-12-31T21:14:10+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -24,11 +24,29 @@
    "link_check": "OK"
   },
   {
+   "commission_pct": 0.6,
+   "estimated_commission_krw": 95,
+   "id": "f905d76742",
+   "name": "동원 고등어 300g 5캔",
+   "price": 15860,
+   "label": "쿠폰가",
+   "was": null,
+   "mall": "G마켓",
+   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1587637525",
+   "button": "G마켓에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 21:14",
+   "channels": []
+  },
+  {
    "commission_pct": null,
    "estimated_commission_krw": null,
    "id": "30deefe2de",
    "name": "바프 허니버터 아몬드, 40g, 6개",
-   "price": 5940,
+   "price": 9720,
    "label": "",
    "was": null,
    "mall": "쿠팡",
@@ -36,7 +54,7 @@
    "button": "쿠팡에서 보기",
    "program": "seller",
    "overseas": null,
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "12/31 21:09",
    "channels": []
@@ -951,24 +969,6 @@
    "changed": false,
    "photo": true,
    "day": "12/31 03:33",
-   "channels": []
-  },
-  {
-   "commission_pct": 0.6,
-   "estimated_commission_krw": 95,
-   "id": "f905d76742",
-   "name": "동원 고등어 300g 5캔",
-   "price": 15860,
-   "label": "쿠폰가",
-   "was": null,
-   "mall": "G마켓",
-   "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1587637525",
-   "button": "G마켓에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 03:32",
    "channels": []
   },
   {
