@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:12:03+09:00",
+ "updated": "2026-12-31T23:38:03+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,46 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 1526,
+   "id": "e856438d0b",
+   "name": "27년형 신일 욕실 온풍기",
+   "price": 109000,
+   "label": "",
+   "was": null,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2839646714",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 23:38",
+   "channels": [
+    "threads"
+   ]
+  },
+  {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 601,
+   "id": "e1e1157860",
+   "name": "지리산마천농협 생력침향환 22% 100환",
+   "price": 42900,
+   "label": "",
+   "was": 450000,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2537040295",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 23:36",
+   "channels": [
+    "threads"
+   ]
   },
   {
    "commission_pct": null,
