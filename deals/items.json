@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:10:50+09:00",
+ "updated": "2026-12-31T16:16:14+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "bf40a36e61",
+   "name": "메디힐 에센셜 마스크팩 7종 30매",
+   "price": 30000,
+   "label": "",
+   "was": null,
+   "mall": "지그재그",
+   "url": "https://zigzag.kr/catalog/products/170559365",
+   "button": "지그재그에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 16:16",
+   "channels": []
   },
   {
    "commission_pct": 5.0,
@@ -3055,26 +3073,6 @@
    "day": "12/24 17:30",
    "channels": [
     "tt"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 1964,
-   "id": "87e17821d3",
-   "name": "2026년형 NICESUN 고온 스팀청소기 1300W 7in1 멀티 스팀클리너 바닥 욕실 주방 살균 청소, 화이트, STM200",
-   "price": 65450,
-   "label": "",
-   "was": 148000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jJq3djxPLU",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/24 16:12",
-   "channels": [
-    "blog"
    ]
   }
  ]
