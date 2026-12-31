@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:07:46+09:00",
+ "updated": "2026-12-31T21:09:34+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "30deefe2de",
+   "name": "바프 허니버터 아몬드, 40g, 6개",
+   "price": 5940,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/5760666804?itemId=8070073056&vendorItemId=75358523213",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 21:09",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -753,24 +771,6 @@
    "changed": true,
    "photo": true,
    "day": "12/31 05:09",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "30deefe2de",
-   "name": "바프 허니버터 아몬드, 40g, 6개",
-   "price": 5940,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/5760666804?itemId=8070073056&vendorItemId=75358523213",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 04:45",
    "channels": []
   },
   {
