@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:05:59+09:00",
+ "updated": "2026-12-31T11:09:28+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -38,8 +38,10 @@
    "overseas": null,
    "changed": false,
    "photo": true,
-   "day": "12/31 11:05",
-   "channels": []
+   "day": "12/31 11:09",
+   "channels": [
+    "yt"
+   ]
   },
   {
    "commission_pct": 1.4,
@@ -55,7 +57,7 @@
    "program": "affiliate",
    "overseas": null,
    "changed": false,
-   "photo": false,
+   "photo": true,
    "day": "12/31 09:36",
    "channels": [
     "blog",
@@ -3102,9 +3104,7 @@
    "day": "12/24 12:31",
    "channels": [
     "fb",
-    "ig",
-    "tt",
-    "yt"
+    "tt"
    ]
   }
  ]
