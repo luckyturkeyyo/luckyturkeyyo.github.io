@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:05:51+09:00",
+ "updated": "2026-12-31T18:09:06+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "557b875b1f",
+   "name": "켈로그 프로틴 그래놀라 제로슈거 다크초코 350g...",
+   "price": 12400,
+   "label": "",
+   "was": 22960,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/kellogg/products/13750151940",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 18:09",
+   "channels": []
   },
   {
    "commission_pct": 5.0,
@@ -122,24 +140,6 @@
     "blog",
     "threads"
    ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "557b875b1f",
-   "name": "켈로그 프로틴 그래놀라 제로슈거 다크초코 350g...",
-   "price": 12400,
-   "label": "",
-   "was": 22960,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/kellogg/products/13750151940",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 16:20",
-   "channels": []
   },
   {
    "commission_pct": null,
