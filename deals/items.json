@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:18:04+09:00",
+ "updated": "2026-12-31T19:42:17+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "4c89b94cf6",
+   "name": "동원샘물 무라벨 생수 2L 24병+500ml 20병 증정...",
+   "price": 17400,
+   "label": "",
+   "was": 43200,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/dongwon/products/10244886683",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 19:42",
+   "channels": []
   },
   {
    "commission_pct": 1.4,
