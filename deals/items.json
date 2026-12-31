@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:38:20+09:00",
+ "updated": "2026-12-31T22:45:02+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -2572,9 +2572,7 @@
    "channels": [
     "fb",
     "ig",
-    "threads",
     "tt",
-    "x",
     "yt"
    ]
   },
@@ -3315,8 +3313,7 @@
    "photo": true,
    "day": "12/25 09:37",
    "channels": [
-    "fb",
-    "yt"
+    "fb"
    ]
   }
  ]
