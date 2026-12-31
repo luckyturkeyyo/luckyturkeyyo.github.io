@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:32:07+09:00",
+ "updated": "2026-12-31T21:32:57+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,29 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "1e950746cd",
+   "name": "미끄럼방지플라스틱발판 다용도실바닥 샤워실바닥 목욕탕매트",
+   "price": 1680,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/7247184000",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 21:32",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
   },
   {
    "commission_pct": 12.0,
@@ -654,28 +677,6 @@
     "threads",
     "tt",
     "x",
-    "yt"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "1e950746cd",
-   "name": "미끄럼방지플라스틱발판 다용도실바닥 샤워실바닥 목욕탕매트",
-   "price": 1680,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/7247184000",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 11:36",
-   "channels": [
-    "fb",
-    "ig",
     "yt"
    ]
   },
