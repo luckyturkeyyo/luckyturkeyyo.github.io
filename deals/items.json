@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:05:28+09:00",
+ "updated": "2026-12-31T16:10:50+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 5.0,
+   "estimated_commission_krw": 885,
+   "id": "9494f08e58",
+   "name": "다용도 여행용 파우치 8종 세트",
+   "price": 17700,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1033744708537313?channelProductNo=10134731749&ac=crtshp&cid=1017768304082656",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 16:10",
+   "channels": []
   },
   {
    "commission_pct": null,
