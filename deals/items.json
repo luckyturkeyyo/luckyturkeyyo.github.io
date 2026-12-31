@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:20:10+09:00",
+ "updated": "2026-12-31T16:46:52+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,27 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 208,
+   "id": "aaf833b46e",
+   "name": "펑크린 배수구세정제, 2L, 2개",
+   "price": 6920,
+   "label": "",
+   "was": 10900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jU3of7p2w8",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 16:46",
+   "channels": [
+    "blog",
+    "threads"
+   ]
   },
   {
    "commission_pct": null,
@@ -3025,7 +3046,6 @@
    "photo": true,
    "day": "12/24 20:31",
    "channels": [
-    "fb",
     "tt"
    ]
   },
