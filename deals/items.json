@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:45:07+09:00",
+ "updated": "2026-12-31T18:02:09+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "b6308de853",
+   "name": "방수 캐리어 정리 파우치 압축 여행용 정리함 의류 속옷 다용도",
+   "price": 1260,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/13786701103",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 18:02",
+   "channels": []
   },
   {
    "commission_pct": 1.4,
@@ -139,24 +157,6 @@
    "changed": false,
    "photo": true,
    "day": "12/31 16:10",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "b6308de853",
-   "name": "방수 캐리어 정리 파우치 압축 여행용 정리함 의류 속옷 다용도",
-   "price": 1260,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/13786701103",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 16:05",
    "channels": []
   },
   {
