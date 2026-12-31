@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:38:03+09:00",
+ "updated": "2026-12-31T23:45:11+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,42 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "83c522b0e4",
+   "name": "초록매실 제로 1.5Lx12개",
+   "price": 20900,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://m.brand.naver.com/woongjinfood/products/13041357921?site_preference=device",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 23:45",
+   "channels": []
+  },
+  {
+   "commission_pct": 18.0,
+   "estimated_commission_krw": 2725,
+   "id": "46945cd160",
+   "name": "앞유리 차량용 햇빛 가리개 우산 자동차 햇빛 자외선 차단",
+   "price": 15140,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1033390813022658?channelProductNo=13923038186&ac=crtshp&cid=1017768304082656",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 23:40",
+   "channels": []
   },
   {
    "commission_pct": 1.4,
@@ -365,24 +401,6 @@
    "channels": []
   },
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 2725,
-   "id": "46945cd160",
-   "name": "앞유리 차량용 햇빛 가리개 우산 자동차 햇빛 자외선 차단",
-   "price": 15140,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brandconnect.naver.com/affiliates/1033390813022658?channelProductNo=13923038186&ac=crtshp&cid=1017768304082656",
-   "button": "네이버에서 보기",
-   "program": "naver_shopping_connect",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 21:06",
-   "channels": []
-  },
-  {
    "commission_pct": null,
    "estimated_commission_krw": null,
    "id": "1b6939403f",
@@ -578,24 +596,6 @@
    "changed": true,
    "photo": true,
    "day": "12/31 18:45",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "83c522b0e4",
-   "name": "초록매실 제로 1.5Lx12개",
-   "price": 20900,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://m.brand.naver.com/woongjinfood/products/13041357921?site_preference=device",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 18:44",
    "channels": []
   },
   {
