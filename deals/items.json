@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:44:55+09:00",
+ "updated": "2026-12-31T18:45:41+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "84d692851f",
+   "name": "마루짱 거친 한창 때기쓰네 우동108g 12개 (14,43...",
+   "price": 14430,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/8294201194?itemId=24153265456&vendorItemId=91171952327",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 18:45",
+   "channels": []
   },
   {
    "commission_pct": null,
