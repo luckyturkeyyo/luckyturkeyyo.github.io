@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:46:06+09:00",
+ "updated": "2026-12-31T23:46:21+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "cb26e5dc84",
+   "name": "신의주찹쌀순대 순대국 오리지널 600g 4팩",
+   "price": 21900,
+   "label": "",
+   "was": 33900,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/sinuijumall/products/13675272569",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/31 23:46",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -429,24 +447,6 @@
    "mall": "무신사",
    "url": "https://www.musinsa.com/products/8061057",
    "button": "무신사에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 21:03",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "cb26e5dc84",
-   "name": "신의주찹쌀순대 순대국 오리지널 600g 4팩",
-   "price": 21900,
-   "label": "",
-   "was": 33900,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/sinuijumall/products/13675272569",
-   "button": "네이버에서 보기",
    "program": "seller",
    "overseas": null,
    "changed": false,
