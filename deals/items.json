@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:45:02+09:00",
+ "updated": "2027-01-01T11:05:51+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -24,6 +24,24 @@
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "c7c3ebcf65",
+   "name": "변기솔",
+   "price": 14350,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/13984636763",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/01 11:05",
+   "channels": []
+  },
+  {
    "commission_pct": 1.4,
    "estimated_commission_krw": 1658,
    "id": "752d64fffd",
@@ -37,7 +55,7 @@
    "program": "affiliate",
    "overseas": null,
    "changed": false,
-   "photo": false,
+   "photo": true,
    "day": "01/01 09:36",
    "channels": [
     "blog",
