@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:08:43+09:00",
+ "updated": "2027-01-02T01:11:48+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "1b16d9f83e",
+   "name": "미끄럼 방지 매트",
+   "price": 28880,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/13850098238",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 01:11",
+   "channels": []
   },
   {
    "commission_pct": null,
