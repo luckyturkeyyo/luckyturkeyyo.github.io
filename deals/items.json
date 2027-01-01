@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:45:03+09:00",
+ "updated": "2027-01-01T14:06:28+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "5119fe7c82",
+   "name": "탁상용 청소기",
+   "price": 12900,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/11519184043",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/01 14:06",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -59,7 +77,7 @@
    "button": "쿠팡에서 보기",
    "program": "coupang",
    "overseas": null,
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "01/01 12:13",
    "channels": [
@@ -3195,9 +3213,7 @@
    "day": "12/25 21:31",
    "channels": [
     "fb",
-    "ig",
-    "tt",
-    "yt"
+    "tt"
    ]
   },
   {
@@ -3347,28 +3363,6 @@
    "changed": false,
    "photo": true,
    "day": "12/25 16:12",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 366,
-   "id": "4f2a73837b",
-   "name": "락앤락 비스프리 모듈러 플러스 6종 세트",
-   "price": 26170,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2835532638",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/25 13:34",
    "channels": [
     "blog",
     "threads",
