@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:45:03+09:00",
+ "updated": "2027-01-01T17:59:41+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "47956ae642",
+   "name": "슬라이딩 계란 보관함 32홀 투명 달걀 보관함 냉장고 적층",
+   "price": 8050,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/13758738782",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/01 17:59",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -3367,47 +3385,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 2985,
-   "id": "5298022b35",
-   "name": "노스페이스 무브 라이트 EX 하이브리드 다운 코트 NC1DS52A BLK",
-   "price": 213190,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLE1222750610",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/25 17:38",
-   "channels": [
-    "threads",
-    "x"
-   ]
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 679,
-   "id": "57746e3ce0",
-   "name": "동원 덴마크 아기치즈 3종 1단계/2단계/고칼슘 17g 90매",
-   "price": 48510,
-   "label": "",
-   "was": null,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2654341804",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/25 17:35",
-   "channels": [
-    "tt"
    ]
   }
  ]
