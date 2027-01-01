@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:08:18+09:00",
+ "updated": "2027-01-01T15:14:59+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,28 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 367,
+   "id": "06eaf1c2b7",
+   "name": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 본품, 1개, 2.5L",
+   "price": 12240,
+   "label": "",
+   "was": 31900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jWIigWTE8O",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/01 15:14",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
   },
   {
    "commission_pct": null,
@@ -3407,9 +3429,7 @@
    "photo": true,
    "day": "12/25 16:12",
    "channels": [
-    "blog",
-    "threads",
-    "x"
+    "blog"
    ]
   }
  ]
