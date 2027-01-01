@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:12:03+09:00",
+ "updated": "2027-01-02T06:45:02+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -2161,7 +2161,7 @@
    "program": "affiliate",
    "overseas": null,
    "changed": false,
-   "photo": true,
+   "photo": false,
    "day": "12/30 00:07",
    "channels": [
     "yt"
@@ -2693,24 +2693,6 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "91ebcf6672",
-   "name": "크리오 퍼펙션 초극세모 30개",
-   "price": 12900,
-   "label": "",
-   "was": 23000,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/clio/products/8078447396",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/28 15:04",
-   "channels": []
-  },
-  {
    "commission_pct": 0.6,
    "estimated_commission_krw": 894,
    "id": "fb84bf23de",
@@ -2918,7 +2900,7 @@
    "program": "affiliate",
    "overseas": null,
    "changed": false,
-   "photo": true,
+   "photo": false,
    "day": "12/27 19:05",
    "channels": [
     "fb",
@@ -2983,7 +2965,7 @@
    "program": "seller",
    "overseas": null,
    "changed": false,
-   "photo": true,
+   "photo": false,
    "day": "12/27 14:11",
    "channels": [
     "fb",
@@ -3064,7 +3046,7 @@
    "program": "affiliate",
    "overseas": null,
    "changed": false,
-   "photo": true,
+   "photo": false,
    "day": "12/27 13:28",
    "channels": [
     "tt"
