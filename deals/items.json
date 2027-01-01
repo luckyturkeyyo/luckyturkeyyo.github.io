@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:33:06+09:00",
+ "updated": "2027-01-01T16:34:26+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,29 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "048a18910d",
+   "name": "플마제 원적외선 히터 Y010 베이지 외 겨울가전 모음전",
+   "price": 34900,
+   "label": "",
+   "was": null,
+   "mall": "시코몰",
+   "url": "https://cicomall.com/product/detail.html?product_no=271",
+   "button": "시코몰에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/01 16:33",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
   },
   {
    "commission_pct": 3,
@@ -921,28 +944,6 @@
    "channels": [
     "blog",
     "threads"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "048a18910d",
-   "name": "플마제 원적외선 히터 Y010 베이지 외 겨울가전 모음전",
-   "price": 34900,
-   "label": "",
-   "was": null,
-   "mall": "시코몰",
-   "url": "https://cicomall.com/product/detail.html?product_no=271",
-   "button": "시코몰에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 17:12",
-   "channels": [
-    "fb",
-    "ig",
-    "yt"
    ]
   },
   {
