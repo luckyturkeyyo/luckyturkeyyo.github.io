@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:03:45+09:00",
+ "updated": "2027-01-01T21:08:28+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "cfa579f657",
+   "name": "마켓오 브라우니, 120g, 2개",
+   "price": 5180,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/7313597928?itemId=20574701056",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/01 21:08",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -3384,27 +3402,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 756,
-   "id": "02fe7d13a7",
-   "name": "샤오미 미지아 s500 3헤드 전기면도기 (26,390원) ...",
-   "price": 25200,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jXizNzvSTI",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/25 21:05",
-   "channels": [
-    "ig",
-    "yt"
    ]
   }
  ]
