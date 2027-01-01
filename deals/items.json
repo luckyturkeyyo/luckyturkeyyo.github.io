@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:12:38+09:00",
+ "updated": "2027-01-01T19:14:20+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -3325,17 +3325,17 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 3,
+   "estimated_commission_krw": 756,
    "id": "02fe7d13a7",
    "name": "샤오미 미지아 s500 3헤드 전기면도기 (26,390원) ...",
    "price": 25200,
    "label": "",
    "was": null,
    "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/7544122968?itemId=19838912278&vendorItemId=86940491531",
+   "url": "https://link.coupang.com/a/jXizNzvSTI",
    "button": "쿠팡에서 보기",
-   "program": "seller",
+   "program": "coupang",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -3363,28 +3363,6 @@
    "day": "12/25 19:31",
    "channels": [
     "tt"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 480,
-   "id": "d79c152670",
-   "name": "오랄비 크로스액션 탁월한 세정력 칫솔, 6개입, 2개",
-   "price": 15990,
-   "label": "",
-   "was": 28500,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jLajApFlW9",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/25 19:13",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
    ]
   }
  ]
