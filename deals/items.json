@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:17:36+09:00",
+ "updated": "2027-01-01T14:34:56+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -24,6 +24,27 @@
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "bff704319a",
+   "name": "속옷 정리함",
+   "price": 2500,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/6581140628",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/01 14:34",
+   "channels": [
+    "tt",
+    "yt"
+   ]
+  },
+  {
    "commission_pct": 1.4,
    "estimated_commission_krw": 593,
    "id": "3aa3da2717",
@@ -41,26 +62,6 @@
    "day": "01/01 14:17",
    "channels": [
     "threads"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "bff704319a",
-   "name": "속옷 정리함",
-   "price": 2500,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/6581140628",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "01/01 14:14",
-   "channels": [
-    "yt"
    ]
   },
   {
