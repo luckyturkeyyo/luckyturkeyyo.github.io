@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:12:03+09:00",
+ "updated": "2027-01-01T16:33:06+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -3408,26 +3408,6 @@
    "channels": [
     "fb",
     "tt"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 201,
-   "id": "8df12d9e09",
-   "name": "데니그리스 유기농 사과식초, 500ml, 2개",
-   "price": 6700,
-   "label": "",
-   "was": 12000,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jLaflg5dRs",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/25 16:12",
-   "channels": [
-    "blog"
    ]
   }
  ]
