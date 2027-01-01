@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:39:46+09:00",
+ "updated": "2027-01-02T01:40:36+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -26,9 +26,27 @@
   {
    "commission_pct": null,
    "estimated_commission_krw": null,
+   "id": "a291a7838a",
+   "name": "세제넣는 손잡이수세미 클리너뿌리는 설거지브러쉬",
+   "price": 7300,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/11788498180",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 01:40",
+   "channels": []
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "962353c066",
    "name": "푸마 클럽 2 에라 화이트/블랙",
-   "price": 55990,
+   "price": 46990,
    "label": "",
    "was": null,
    "mall": "무신사",
@@ -36,7 +54,7 @@
    "button": "무신사에서 보기",
    "program": "seller",
    "overseas": null,
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "01/02 01:39",
    "channels": []
