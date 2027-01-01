@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:09:09+09:00",
+ "updated": "2027-01-01T12:13:45+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,27 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 533,
+   "id": "3b74a113b9",
+   "name": "외갓집 진심 갈비탕 (냉동), 650g, 4개",
+   "price": 17760,
+   "label": "",
+   "was": 29000,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jWIdgf7qnI",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/01 12:13",
+   "channels": [
+    "blog",
+    "threads"
+   ]
   },
   {
    "commission_pct": null,
@@ -3390,9 +3411,7 @@
    "photo": true,
    "day": "12/25 12:13",
    "channels": [
-    "blog",
-    "threads",
-    "x"
+    "blog"
    ]
   }
  ]
