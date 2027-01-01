@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:36:37+09:00",
+ "updated": "2027-01-01T19:47:11+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,27 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 596,
+   "id": "df657259d5",
+   "name": "QCY 블루투스 이어폰 QCY-T13 APP 블랙 8시간",
+   "price": 19880,
+   "label": "",
+   "was": 80670,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jXiuzPF0Wy",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/01 19:47",
+   "channels": [
+    "threads",
+    "x"
+   ]
   },
   {
    "commission_pct": 1.4,
