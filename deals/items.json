@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:13:33+09:00",
+ "updated": "2027-01-02T00:45:04+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -3330,64 +3330,8 @@
    "photo": false,
    "day": "12/26 09:05",
    "channels": [
-    "fb",
-    "ig",
-    "yt"
+    "ig"
    ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "7e894ab4de",
-   "name": "펩시 제로슈거 라임향 355ml*24개+펩시 제로슈거 라임향 제로카페인 355ml*24개",
-   "price": 37900,
-   "label": "",
-   "was": null,
-   "mall": "오늘의집",
-   "url": "https://store.ohou.se/goods/4072072",
-   "button": "오늘의집에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/26 00:35",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "0970e844f8",
-   "name": "(역대가) 샤오미 Xiaomi 레드미 스마트워치 6 (103...",
-   "price": 127840,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/9616110980?itemId=28712578960&vendorItemId=95653309497",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": true,
-   "photo": true,
-   "day": "12/26 00:33",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "0f25ef8b4e",
-   "name": "빈츠 204g, 1개(24봉지)",
-   "price": 3290,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/4590016491?itemId=7025226635&vendorItemId=3000027021",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/26 00:32",
-   "channels": []
   }
  ]
 }
