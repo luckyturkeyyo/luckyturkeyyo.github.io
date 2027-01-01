@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T23:14:59+09:00",
+ "updated": "2027-01-02T00:13:33+09:00",
  "items": [
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 4986,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "mungchi-1",
    "name": "1화 · 스프레이 밀대",
    "price": 27700,
@@ -21,7 +21,7 @@
    "channels": [
     "mungchi"
    ],
-   "link_check": "OK"
+   "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
   },
   {
    "commission_pct": 1.4,
@@ -151,8 +151,8 @@
    ]
   },
   {
-   "commission_pct": 16.0,
-   "estimated_commission_krw": 1288,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "47956ae642",
    "name": "슬라이딩 계란 보관함 32홀 투명 달걀 보관함 냉장고 적층",
    "price": 8050,
@@ -218,8 +218,8 @@
    ]
   },
   {
-   "commission_pct": 12.0,
-   "estimated_commission_krw": 300,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "bff704319a",
    "name": "속옷 정리함",
    "price": 2500,
@@ -482,8 +482,8 @@
    "channels": []
   },
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 2725,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "46945cd160",
    "name": "앞유리 차량용 햇빛 가리개 우산 자동차 햇빛 자외선 차단",
    "price": 15140,
@@ -728,8 +728,8 @@
    "channels": []
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 84,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "1e950746cd",
    "name": "미끄럼방지플라스틱발판 다용도실바닥 샤워실바닥 목욕탕매트",
    "price": 1680,
@@ -751,8 +751,8 @@
    ]
   },
   {
-   "commission_pct": 12.0,
-   "estimated_commission_krw": 1176,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "c214ccad7e",
    "name": "무타공 화장실선반 접착식 욕실 일자 세면대 선반 정리대",
    "price": 9800,
@@ -1039,8 +1039,8 @@
    "channels": []
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 885,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "9494f08e58",
    "name": "다용도 여행용 파우치 8종 세트",
    "price": 17700,
@@ -1603,8 +1603,8 @@
    "channels": []
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 345,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "a39d434e64",
    "name": "데일리원 칼마디 영양제 30정",
    "price": 6900,
@@ -1718,8 +1718,8 @@
    ]
   },
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 5292,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "90e8677c70",
    "name": "지니몰 물걸레 스프레이 먼지 밀대걸레 집청소 바닥 대걸레",
    "price": 29400,
@@ -1887,8 +1887,8 @@
    "channels": []
   },
   {
-   "commission_pct": 12.0,
-   "estimated_commission_krw": 1548,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "cf70f5474b",
    "name": "변기솔",
    "price": 12900,
@@ -1905,8 +1905,8 @@
    "channels": []
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 990,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "b7de5551e9",
    "name": "프리미엄 스탠드형 빗자루 쓰레받기 세트",
    "price": 19800,
@@ -1923,8 +1923,8 @@
    "channels": []
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 3590,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "da8c142543",
    "name": "수동 회전채칼 손잡이형 야채슬라이서 당근 오이 채썰기 채소 손질 주방도구",
    "price": 71800,
@@ -1985,8 +1985,8 @@
    ]
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 895,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "4d29e692b3",
    "name": "걸이형 접이식 주방 쓰레기통",
    "price": 17900,
@@ -2139,8 +2139,8 @@
    ]
   },
   {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 1308,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "2e00271789",
    "name": "샤워기 헤드",
    "price": 26150,
@@ -2183,8 +2183,8 @@
    ]
   },
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 4986,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "83ae7acca2",
    "name": "밀대걸레",
    "price": 27700,
@@ -2215,7 +2215,7 @@
    "was": null,
    "mall": "네이버",
    "url": "https://smartstore.naver.com/main/products/13822030925",
-   "button": "네이버에서 보기",
+   "button": "판매처 보기",
    "program": "seller",
    "overseas": null,
    "changed": false,
@@ -2249,8 +2249,8 @@
    ]
   },
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 5051,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "c70de8dc92",
    "name": "머그 워머",
    "price": 28060,
@@ -2294,8 +2294,8 @@
    ]
   },
   {
-   "commission_pct": 8.0,
-   "estimated_commission_krw": 792,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "12fb011b1c",
    "name": "스푼 양념통",
    "price": 9900,
@@ -2339,8 +2339,8 @@
    ]
   },
   {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 1170,
+   "commission_pct": null,
+   "estimated_commission_krw": null,
    "id": "31b49fa9b1",
    "name": "고양이 장난감",
    "price": 6500,
