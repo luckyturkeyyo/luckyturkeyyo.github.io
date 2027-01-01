@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:45:04+09:00",
+ "updated": "2027-01-02T01:08:43+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "5119fe7c82",
+   "name": "탁상용 청소기",
+   "price": 12900,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/11519184043",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 01:08",
+   "channels": []
   },
   {
    "commission_pct": 1.4,
@@ -260,24 +278,6 @@
     "threads",
     "x"
    ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "5119fe7c82",
-   "name": "탁상용 청소기",
-   "price": 12900,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/11519184043",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "01/01 14:06",
-   "channels": []
   },
   {
    "commission_pct": null,
