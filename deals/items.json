@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:45:03+09:00",
+ "updated": "2027-01-01T23:07:08+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "06820eb984",
+   "name": "고향만두 종로 할머니도 모르는 고추지짐 맛의 ...",
+   "price": 9780,
+   "label": "",
+   "was": null,
+   "mall": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/5379056754?itemId=11873038025&vendorItemId=79146108019",
+   "button": "쿠팡에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/01 23:07",
+   "channels": []
   },
   {
    "commission_pct": 3,
@@ -65,24 +83,6 @@
     "tt",
     "yt"
    ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "06820eb984",
-   "name": "고향만두 종로 할머니도 모르는 고추지짐 맛의 ...",
-   "price": 9780,
-   "label": "",
-   "was": null,
-   "mall": "쿠팡",
-   "url": "https://www.coupang.com/vp/products/5379056754?itemId=11873038025&vendorItemId=79146108019",
-   "button": "쿠팡에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "01/01 21:03",
-   "channels": []
   },
   {
    "commission_pct": 3,
@@ -2574,6 +2574,24 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "91ebcf6672",
+   "name": "크리오 퍼펙션 초극세모 30개",
+   "price": 12900,
+   "label": "",
+   "was": 23000,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/clio/products/8078447396",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/28 15:04",
+   "channels": []
+  },
+  {
    "commission_pct": 0.6,
    "estimated_commission_krw": 894,
    "id": "fb84bf23de",
@@ -3347,26 +3365,6 @@
    "photo": true,
    "day": "12/26 00:32",
    "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "91ebcf6672",
-   "name": "크리오 퍼펙션 초극세모 30개",
-   "price": 12900,
-   "label": "",
-   "was": 23000,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/clio/products/8078447396",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/25 22:46",
-   "channels": [
-    "yt"
-   ]
   }
  ]
 }
