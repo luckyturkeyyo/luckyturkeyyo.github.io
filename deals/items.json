@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:36:41+09:00",
+ "updated": "2027-01-01T09:45:02+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -3374,26 +3374,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "7302a878a1",
-   "name": "필립스 5000 시리즈 전기면도기 딥블랙 S5898/33",
-   "price": 129000,
-   "label": "",
-   "was": null,
-   "mall": "오늘의집",
-   "url": "https://store.ohou.se/goods/3999860",
-   "button": "오늘의집에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": false,
-   "day": "12/25 09:37",
-   "channels": [
-    "fb"
    ]
   }
  ]
