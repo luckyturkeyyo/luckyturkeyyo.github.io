@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:16:36+09:00",
+ "updated": "2027-01-02T01:39:46+09:00",
  "items": [
   {
    "commission_pct": null,
@@ -22,6 +22,42 @@
     "mungchi"
    ],
    "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "962353c066",
+   "name": "푸마 클럽 2 에라 화이트/블랙",
+   "price": 55990,
+   "label": "",
+   "was": null,
+   "mall": "무신사",
+   "url": "https://www.musinsa.com/products/4240660",
+   "button": "무신사에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 01:39",
+   "channels": []
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "46945cd160",
+   "name": "앞유리 차량용 햇빛 가리개 우산 자동차 햇빛 자외선 차단",
+   "price": 15140,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1033390813022658?channelProductNo=13923038186&ac=crtshp&cid=1017768304082656",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 01:16",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -518,24 +554,6 @@
    "channels": []
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "46945cd160",
-   "name": "앞유리 차량용 햇빛 가리개 우산 자동차 햇빛 자외선 차단",
-   "price": 15140,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brandconnect.naver.com/affiliates/1033390813022658?channelProductNo=13923038186&ac=crtshp&cid=1017768304082656",
-   "button": "네이버에서 보기",
-   "program": "naver_shopping_connect",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 23:40",
-   "channels": []
-  },
-  {
    "commission_pct": 1.4,
    "estimated_commission_krw": 1526,
    "id": "e856438d0b",
@@ -856,24 +874,6 @@
    "changed": true,
    "photo": true,
    "day": "12/31 21:09",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "962353c066",
-   "name": "푸마 클럽 2 에라 화이트/블랙",
-   "price": 55990,
-   "label": "",
-   "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/4240660",
-   "button": "무신사에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/31 21:07",
    "channels": []
   },
   {
