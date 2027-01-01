@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:14:20+09:00",
+ "updated": "2027-01-01T19:30:36+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -21,20 +21,20 @@
    "channels": [
     "mungchi"
    ],
-   "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+   "link_check": "OK"
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 16.0,
+   "estimated_commission_krw": 1288,
    "id": "47956ae642",
    "name": "슬라이딩 계란 보관함 32홀 투명 달걀 보관함 냉장고 적층",
    "price": 8050,
    "label": "",
    "was": null,
    "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/13758738782",
+   "url": "https://brandconnect.naver.com/affiliates/1034231334853604?channelProductNo=13758738782&ac=crtshp&cid=1017768304082656",
    "button": "네이버에서 보기",
-   "program": "seller",
+   "program": "naver_shopping_connect",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -90,17 +90,17 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 12.0,
+   "estimated_commission_krw": 300,
    "id": "bff704319a",
    "name": "속옷 정리함",
    "price": 2500,
    "label": "",
    "was": null,
    "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/6581140628",
+   "url": "https://brandconnect.naver.com/affiliates/1034231334853603?channelProductNo=6581140628&ac=crtshp&cid=1017768304082656",
    "button": "네이버에서 보기",
-   "program": "seller",
+   "program": "naver_shopping_connect",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -600,17 +600,17 @@
    "channels": []
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 5.0,
+   "estimated_commission_krw": 84,
    "id": "1e950746cd",
    "name": "미끄럼방지플라스틱발판 다용도실바닥 샤워실바닥 목욕탕매트",
    "price": 1680,
    "label": "",
    "was": null,
    "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/7247184000",
+   "url": "https://brandconnect.naver.com/affiliates/1034231334853602?channelProductNo=7247184000&ac=crtshp&cid=1017768304082656",
    "button": "네이버에서 보기",
-   "program": "seller",
+   "program": "naver_shopping_connect",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -1795,17 +1795,17 @@
    "channels": []
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 5.0,
+   "estimated_commission_krw": 3590,
    "id": "da8c142543",
    "name": "수동 회전채칼 손잡이형 야채슬라이서 당근 오이 채썰기 채소 손질 주방도구",
    "price": 71800,
    "label": "",
    "was": null,
    "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/13895899644",
+   "url": "https://brandconnect.naver.com/affiliates/1034231334853600?channelProductNo=13895899644&ac=crtshp&cid=1017768304082656",
    "button": "네이버에서 보기",
-   "program": "seller",
+   "program": "naver_shopping_connect",
    "overseas": null,
    "changed": false,
    "photo": true,
