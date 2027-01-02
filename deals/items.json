@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:34:02+09:00",
+ "updated": "2027-01-02T12:45:26+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -24,6 +24,28 @@
    "link_check": "OK"
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 660,
+   "id": "8250f54513",
+   "name": "코카콜라 오리지널, 490ml, 24개",
+   "price": 21990,
+   "label": "",
+   "was": 37200,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jYm7lb7Ulg",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 12:45",
+   "channels": [
+    "blog",
+    "threads",
+    "x"
+   ]
+  },
+  {
    "commission_pct": 5.0,
    "estimated_commission_krw": 1444,
    "id": "1b16d9f83e",
@@ -44,27 +66,6 @@
     "ig",
     "tt",
     "yt"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 660,
-   "id": "8250f54513",
-   "name": "코카콜라 오리지널, 490ml, 24개",
-   "price": 21990,
-   "label": "",
-   "was": 37200,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jYm7lb7Ulg",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "01/02 12:14",
-   "channels": [
-    "threads",
-    "x"
    ]
   },
   {
