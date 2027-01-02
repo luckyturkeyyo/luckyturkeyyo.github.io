@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:15:29+09:00",
+ "updated": "2027-01-02T11:04:22+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -21,7 +21,25 @@
    "channels": [
     "mungchi"
    ],
-   "link_check": "판매 중·제휴·상품번호 확인, 브라우저 도착 미확인"
+   "link_check": "OK"
+  },
+  {
+   "commission_pct": 5.0,
+   "estimated_commission_krw": 1444,
+   "id": "1b16d9f83e",
+   "name": "미끄럼 방지 매트",
+   "price": 28880,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1034452532513795?channelProductNo=13850098238&ac=crtshp&cid=1017768304082656",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 11:04",
+   "channels": []
   },
   {
    "commission_pct": 1.4,
@@ -46,17 +64,17 @@
    ]
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 5.0,
+   "estimated_commission_krw": 365,
    "id": "a291a7838a",
    "name": "세제넣는 손잡이수세미 클리너뿌리는 설거지브러쉬",
    "price": 7300,
    "label": "",
    "was": null,
    "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/11788498180",
+   "url": "https://brandconnect.naver.com/affiliates/1034452532513796?channelProductNo=11788498180&ac=crtshp&cid=1017768304082656",
    "button": "네이버에서 보기",
-   "program": "seller",
+   "program": "naver_shopping_connect",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -86,17 +104,17 @@
    "channels": []
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 5.0,
+   "estimated_commission_krw": 385,
    "id": "7644a9d1a5",
    "name": "계란 보관함",
    "price": 7700,
    "label": "",
    "was": null,
    "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/11743564614",
+   "url": "https://brandconnect.naver.com/affiliates/1034452532513794?channelProductNo=11743564614&ac=crtshp&cid=1017768304082656",
    "button": "네이버에서 보기",
-   "program": "seller",
+   "program": "naver_shopping_connect",
    "overseas": null,
    "changed": false,
    "photo": true,
@@ -194,24 +212,6 @@
    "changed": false,
    "photo": true,
    "day": "01/02 01:14",
-   "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "1b16d9f83e",
-   "name": "미끄럼 방지 매트",
-   "price": 28880,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/13850098238",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "01/02 01:11",
    "channels": []
   },
   {
@@ -1194,17 +1194,17 @@
    "channels": []
   },
   {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
+   "commission_pct": 5.0,
+   "estimated_commission_krw": 63,
    "id": "b6308de853",
    "name": "방수 캐리어 정리 파우치 압축 여행용 정리함 의류 속옷 다용도",
    "price": 1260,
    "label": "",
    "was": null,
    "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/13786701103",
+   "url": "https://brandconnect.naver.com/affiliates/1034452532513793?channelProductNo=13786701103&ac=crtshp&cid=1017768304082656",
    "button": "네이버에서 보기",
-   "program": "seller",
+   "program": "naver_shopping_connect",
    "overseas": null,
    "changed": false,
    "photo": true,
