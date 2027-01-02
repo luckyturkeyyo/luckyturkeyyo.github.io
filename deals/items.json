@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T18:03:00+09:00",
+ "updated": "2027-01-02T18:07:55+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 18.0,
+   "estimated_commission_krw": 2479,
+   "id": "9c6ab83f5e",
+   "name": "접착식 현관방 방충망 무타공 자석 방충망 모기장 방문",
+   "price": 13770,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1034231334853601?channelProductNo=12600703027&ac=crtshp&cid=1017768304082656",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 18:07",
+   "channels": []
   },
   {
    "commission_pct": null,
@@ -309,24 +327,6 @@
    "changed": false,
    "photo": true,
    "day": "01/02 01:16",
-   "channels": []
-  },
-  {
-   "commission_pct": 18.0,
-   "estimated_commission_krw": 2479,
-   "id": "9c6ab83f5e",
-   "name": "접착식 현관방 방충망 무타공 자석 방충망 모기장 방문",
-   "price": 13770,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brandconnect.naver.com/affiliates/1034231334853601?channelProductNo=12600703027&ac=crtshp&cid=1017768304082656",
-   "button": "네이버에서 보기",
-   "program": "naver_shopping_connect",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "01/02 01:14",
    "channels": []
   },
   {
@@ -3384,7 +3384,6 @@
    "day": "12/26 20:37",
    "channels": [
     "fb",
-    "ig",
     "tt"
    ]
   },
