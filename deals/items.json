@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T19:45:20+09:00",
+ "updated": "2027-01-02T20:17:47+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,27 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 270,
+   "id": "b295fd4771",
+   "name": "담백한 소고기 미역국, 500g, 4개",
+   "price": 8990,
+   "label": "",
+   "was": 15960,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jYZJuR2lmS",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 20:17",
+   "channels": [
+    "threads",
+    "x"
+   ]
   },
   {
    "commission_pct": null,
@@ -88,10 +109,10 @@
   },
   {
    "commission_pct": 1.4,
-   "estimated_commission_krw": 2514,
+   "estimated_commission_krw": 3352,
    "id": "c4029b39cf",
    "name": "후드형 미드 다운자켓",
-   "price": 179550,
+   "price": 239400,
    "label": "",
    "was": null,
    "mall": "롯데온",
@@ -99,7 +120,7 @@
    "button": "롯데온에서 보기",
    "program": "affiliate",
    "overseas": null,
-   "changed": false,
+   "changed": true,
    "photo": true,
    "day": "01/02 17:37",
    "channels": [
