@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T23:12:02+09:00",
+ "updated": "2027-01-02T23:37:29+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -25,6 +25,27 @@
   },
   {
    "commission_pct": 1.4,
+   "estimated_commission_krw": 224,
+   "id": "9a9a2c161b",
+   "name": "BYC 모달/폴리스판 드로즈 3매입",
+   "price": 15980,
+   "label": "",
+   "was": 41500,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2473494258",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 23:36",
+   "channels": [
+    "fb",
+    "yt"
+   ]
+  },
+  {
+   "commission_pct": 1.4,
    "estimated_commission_krw": 200,
    "id": "2069957b8b",
    "name": "푸마 바디웨어 남녀 웜웨어 상하의 세트 (/무료)",
@@ -42,26 +63,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": 1.4,
-   "estimated_commission_krw": 224,
-   "id": "9a9a2c161b",
-   "name": "BYC 모달/폴리스판 드로즈 3매입",
-   "price": 15980,
-   "label": "",
-   "was": 41500,
-   "mall": "롯데온",
-   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2473494258",
-   "button": "롯데온에서 보기",
-   "program": "affiliate",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "01/02 23:03",
-   "channels": [
-    "yt"
    ]
   },
   {
@@ -3234,7 +3235,6 @@
    "photo": false,
    "day": "12/27 14:11",
    "channels": [
-    "fb",
     "ig"
    ]
   },
