@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T20:17:47+09:00",
+ "updated": "2027-01-02T20:45:03+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -3391,26 +3391,6 @@
    "photo": true,
    "day": "12/26 21:01",
    "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "cd524ab585",
-   "name": "구디푸디 [체험특가] 1P+1P 다용도 틈새 청소솔 창틀 청소 틈새브러쉬",
-   "price": 5520,
-   "label": "",
-   "was": null,
-   "mall": "GS샵",
-   "url": "https://m.gsshop.com/prd/prd.gs?prdid=1066709878",
-   "button": "GS샵에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/26 20:37",
-   "channels": [
-    "tt"
-   ]
   }
  ]
 }
