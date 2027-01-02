@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:37:25+09:00",
+ "updated": "2027-01-02T12:14:08+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,27 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 660,
+   "id": "8250f54513",
+   "name": "코카콜라 오리지널, 490ml, 24개",
+   "price": 21990,
+   "label": "",
+   "was": 37200,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jYm7lb7Ulg",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 12:14",
+   "channels": [
+    "threads",
+    "x"
+   ]
   },
   {
    "commission_pct": 5.0,
@@ -3352,6 +3373,24 @@
    ]
   },
   {
+   "commission_pct": 3,
+   "estimated_commission_krw": 687,
+   "id": "d0b6b12c4d",
+   "name": "브라운 프리미엄 옐로우 도톰한 아기 물티슈 캡형, 73g, 72매, 10개",
+   "price": 22900,
+   "label": "",
+   "was": 34900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jMO4MLbfAy",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": true,
+   "photo": true,
+   "day": "12/26 14:08",
+   "channels": []
+  },
+  {
    "commission_pct": null,
    "estimated_commission_krw": null,
    "id": "fc70677223",
@@ -3368,30 +3407,7 @@
    "photo": true,
    "day": "12/26 12:31",
    "channels": [
-    "ig",
     "tt"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 567,
-   "id": "d0b6b12c4d",
-   "name": "브라운 프리미엄 옐로우 도톰한 아기 물티슈 캡형, 73g, 72매, 10개",
-   "price": 18900,
-   "label": "",
-   "was": 34900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jMO4MLbfAy",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": true,
-   "photo": true,
-   "day": "12/26 12:13",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
    ]
   }
  ]
