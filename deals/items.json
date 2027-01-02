@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T16:45:02+09:00",
+ "updated": "2027-01-02T17:07:01+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,28 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "325cc0a319",
+   "name": "한촌 왕갈비탕 1kg 2팩",
+   "price": 23000,
+   "label": "",
+   "was": null,
+   "mall": "카카오톡딜",
+   "url": "https://store.kakao.com/hanchon1982/products/245758521",
+   "button": "카카오톡딜에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 17:06",
+   "channels": [
+    "fb",
+    "ig",
+    "yt"
+   ]
   },
   {
    "commission_pct": 3,
@@ -212,27 +234,6 @@
    "photo": true,
    "day": "01/02 03:35",
    "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "325cc0a319",
-   "name": "한촌 왕갈비탕 1kg 2팩",
-   "price": 23000,
-   "label": "",
-   "was": null,
-   "mall": "카카오톡딜",
-   "url": "https://store.kakao.com/hanchon1982/products/245758521",
-   "button": "카카오톡딜에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "01/02 01:44",
-   "channels": [
-    "fb",
-    "yt"
-   ]
   },
   {
    "commission_pct": null,
