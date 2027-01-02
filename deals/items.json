@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:33:19+09:00",
+ "updated": "2027-01-02T12:34:02+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -24,6 +24,29 @@
    "link_check": "OK"
   },
   {
+   "commission_pct": 5.0,
+   "estimated_commission_krw": 1444,
+   "id": "1b16d9f83e",
+   "name": "미끄럼 방지 매트",
+   "price": 28880,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://brandconnect.naver.com/affiliates/1034452532513795?channelProductNo=13850098238&ac=crtshp&cid=1017768304082656",
+   "button": "네이버에서 보기",
+   "program": "naver_shopping_connect",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 12:33",
+   "channels": [
+    "fb",
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
+  {
    "commission_pct": 3,
    "estimated_commission_krw": 660,
    "id": "8250f54513",
@@ -42,28 +65,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": 5.0,
-   "estimated_commission_krw": 1444,
-   "id": "1b16d9f83e",
-   "name": "미끄럼 방지 매트",
-   "price": 28880,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://brandconnect.naver.com/affiliates/1034452532513795?channelProductNo=13850098238&ac=crtshp&cid=1017768304082656",
-   "button": "네이버에서 보기",
-   "program": "naver_shopping_connect",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "01/02 11:36",
-   "channels": [
-    "fb",
-    "ig",
-    "yt"
    ]
   },
   {
