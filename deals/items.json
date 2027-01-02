@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T21:20:23+09:00",
+ "updated": "2027-01-02T21:35:42+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -24,6 +24,28 @@
    "link_check": "OK"
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "3341477569",
+   "name": "세제 주입가능한 냄비 손상방지 만능 세척솔 앤유브",
+   "price": 16000,
+   "label": "",
+   "was": null,
+   "mall": "네이버",
+   "url": "https://smartstore.naver.com/main/products/13626710933",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 21:35",
+   "channels": [
+    "ig",
+    "tt",
+    "yt"
+   ]
+  },
+  {
    "commission_pct": 3,
    "estimated_commission_krw": 395,
    "id": "7acdf87dd4",
@@ -42,27 +64,6 @@
    "channels": [
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "3341477569",
-   "name": "세제 주입가능한 냄비 손상방지 만능 세척솔 앤유브",
-   "price": 16000,
-   "label": "",
-   "was": null,
-   "mall": "네이버",
-   "url": "https://smartstore.naver.com/main/products/13626710933",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "01/02 21:05",
-   "channels": [
-    "ig",
-    "yt"
    ]
   },
   {
