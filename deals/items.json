@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:14:16+09:00",
+ "updated": "2027-01-02T15:36:27+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -2805,6 +2805,24 @@
    ]
   },
   {
+   "commission_pct": null,
+   "estimated_commission_krw": null,
+   "id": "ae15d4f6c5",
+   "name": "듀얼 손난로",
+   "price": 10000,
+   "label": "",
+   "was": 32000,
+   "mall": "네이버",
+   "url": "https://brand.naver.com/nuart/products/12633191035",
+   "button": "네이버에서 보기",
+   "program": "seller",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "12/28 15:04",
+   "channels": []
+  },
+  {
    "commission_pct": 0.6,
    "estimated_commission_krw": 894,
    "id": "fb84bf23de",
@@ -3411,26 +3429,6 @@
     "blog",
     "threads",
     "x"
-   ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "ae15d4f6c5",
-   "name": "듀얼 손난로",
-   "price": 10000,
-   "label": "",
-   "was": 32000,
-   "mall": "네이버",
-   "url": "https://brand.naver.com/nuart/products/12633191035",
-   "button": "네이버에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/26 15:36",
-   "channels": [
-    "yt"
    ]
   }
  ]
