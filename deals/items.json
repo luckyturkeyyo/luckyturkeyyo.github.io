@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T22:40:13+09:00",
+ "updated": "2027-01-02T22:43:55+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,24 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 1.4,
+   "estimated_commission_krw": 224,
+   "id": "9a9a2c161b",
+   "name": "BYC 모달/폴리스판 드로즈 3매입",
+   "price": 15980,
+   "label": "",
+   "was": 41500,
+   "mall": "롯데온",
+   "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710155&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2473494258",
+   "button": "롯데온에서 보기",
+   "program": "affiliate",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 22:43",
+   "channels": []
   },
   {
    "commission_pct": null,
