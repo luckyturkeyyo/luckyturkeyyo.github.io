@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T19:12:26+09:00",
+ "updated": "2027-01-02T19:30:18+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -3388,28 +3388,6 @@
    "day": "12/26 20:37",
    "channels": [
     "tt"
-   ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 386,
-   "id": "08bff058dc",
-   "name": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필, 2.3L, 1개",
-   "price": 12850,
-   "label": "",
-   "was": 30900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jMPdQe1BPo",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/26 19:13",
-   "channels": [
-    "blog",
-    "threads",
-    "x"
    ]
   }
  ]
