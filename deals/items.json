@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:14:08+09:00",
+ "updated": "2027-01-02T12:33:19+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -3389,26 +3389,6 @@
    "photo": true,
    "day": "12/26 14:08",
    "channels": []
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "fc70677223",
-   "name": "[리본제이]무디타 마그넷 스테인리스 슬라이서 멀티 만능채칼 / 채칼 6종 안전커버 채칼보관함 포함",
-   "price": 19400,
-   "label": "",
-   "was": null,
-   "mall": "GS샵",
-   "url": "https://m.gsshop.com/prd/prd.gs?prdid=67962249",
-   "button": "GS샵에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "12/26 12:31",
-   "channels": [
-    "tt"
-   ]
   }
  ]
 }
