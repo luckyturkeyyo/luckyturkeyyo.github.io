@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:04:49+09:00",
+ "updated": "2027-01-02T14:14:02+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -38,8 +38,10 @@
    "overseas": null,
    "changed": false,
    "photo": true,
-   "day": "01/02 14:04",
-   "channels": []
+   "day": "01/02 14:13",
+   "channels": [
+    "yt"
+   ]
   },
   {
    "commission_pct": null,
@@ -3427,24 +3429,6 @@
    "channels": [
     "yt"
    ]
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 687,
-   "id": "d0b6b12c4d",
-   "name": "브라운 프리미엄 옐로우 도톰한 아기 물티슈 캡형, 73g, 72매, 10개",
-   "price": 22900,
-   "label": "",
-   "was": 34900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jMO4MLbfAy",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": true,
-   "photo": true,
-   "day": "12/26 14:08",
-   "channels": []
   }
  ]
 }
