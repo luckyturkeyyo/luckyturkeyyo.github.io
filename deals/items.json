@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:05:36+09:00",
+ "updated": "2027-01-02T15:14:16+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -22,6 +22,27 @@
     "mungchi"
    ],
    "link_check": "OK"
+  },
+  {
+   "commission_pct": 3,
+   "estimated_commission_krw": 369,
+   "id": "3e7344d8b0",
+   "name": "피지 모락셀라 냄새제거 세탁세제 코튼향, 2.1L, 1개입, 1개",
+   "price": 12300,
+   "label": "",
+   "was": 30900,
+   "mall": "쿠팡",
+   "url": "https://link.coupang.com/a/jYnbFt3S1I",
+   "button": "쿠팡에서 보기",
+   "program": "coupang",
+   "overseas": null,
+   "changed": false,
+   "photo": true,
+   "day": "01/02 15:14",
+   "channels": [
+    "threads",
+    "x"
+   ]
   },
   {
    "commission_pct": 5.0,
@@ -58,24 +79,6 @@
    "program": "seller",
    "overseas": null,
    "changed": false,
-   "photo": true,
-   "day": "01/02 14:02",
-   "channels": []
-  },
-  {
-   "commission_pct": 3,
-   "estimated_commission_krw": 479,
-   "id": "3e7344d8b0",
-   "name": "피지 모락셀라 냄새제거 세탁세제 코튼향, 2.1L, 1개입, 1개",
-   "price": 15950,
-   "label": "",
-   "was": 30900,
-   "mall": "쿠팡",
-   "url": "https://link.coupang.com/a/jYnbFt3S1I",
-   "button": "쿠팡에서 보기",
-   "program": "coupang",
-   "overseas": null,
-   "changed": true,
    "photo": true,
    "day": "01/02 14:02",
    "channels": []
