@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T21:15:00+09:00",
+ "updated": "2027-01-02T21:20:23+09:00",
  "items": [
   {
    "commission_pct": 18.0,
@@ -324,24 +324,6 @@
     "ig",
     "yt"
    ]
-  },
-  {
-   "commission_pct": null,
-   "estimated_commission_krw": null,
-   "id": "1101113f40",
-   "name": "무탠다드 오버사이즈 스웨트셔츠",
-   "price": 11890,
-   "label": "",
-   "was": null,
-   "mall": "무신사",
-   "url": "https://www.musinsa.com/products/2705749",
-   "button": "무신사에서 보기",
-   "program": "seller",
-   "overseas": null,
-   "changed": false,
-   "photo": true,
-   "day": "01/02 03:35",
-   "channels": []
   },
   {
    "commission_pct": null,
